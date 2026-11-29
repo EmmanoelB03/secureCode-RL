@@ -1,0 +1,8869 @@
+{
+  "exploratory": true,
+  "post_hoc": true,
+  "note": "Existing test folds were already inspected; no production selection from this probe.",
+  "dataset_sha256": "ff1e8fecc04323b4d34f2452d176871654b1c4c0382839451594a4988051d379",
+  "fold_manifest_sha256": "a745195bc62d216e7838bff0ffed0843cc0136ad0d34185d03859100677c439c",
+  "python": "3.14.7",
+  "sklearn": "1.9.1",
+  "folds": [
+    {
+      "fold": 0,
+      "family": "deployed_linearsvc",
+      "selected": "C=1, balanced",
+      "train": {
+        "examples": 262,
+        "precision": 0.8737864077669902,
+        "recall": 1.0,
+        "f1_positive": 0.9326424870466321,
+        "macro_f1": 0.9466837812876665,
+        "balanced_accuracy": 0.9622093023255813,
+        "accuracy": 0.950381679389313,
+        "confusion": {
+          "tn": 159,
+          "fp": 13,
+          "fn": 0,
+          "tp": 90
+        }
+      },
+      "validation": {
+        "examples": 96,
+        "precision": 0.8536585365853658,
+        "recall": 1.0,
+        "f1_positive": 0.9210526315789473,
+        "macro_f1": 0.9346642468239564,
+        "balanced_accuracy": 0.9508196721311475,
+        "accuracy": 0.9375,
+        "confusion": {
+          "tn": 55,
+          "fp": 6,
+          "fn": 0,
+          "tp": 35
+        }
+      },
+      "test": {
+        "examples": 96,
+        "precision": 0.8372093023255814,
+        "recall": 1.0,
+        "f1_positive": 0.9113924050632911,
+        "macro_f1": 0.924722751204212,
+        "balanced_accuracy": 0.9416666666666667,
+        "accuracy": 0.9270833333333334,
+        "confusion": {
+          "tn": 53,
+          "fp": 7,
+          "fn": 0,
+          "tp": 36
+        }
+      },
+      "test_predictions": [
+        {
+          "id": "BenchmarkTest00028",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00032",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00034",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00042",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00044",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00045",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00047",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00050",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00052",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00073",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00075",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00100",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00117",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00122",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00128",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00130",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00136",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00139",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00159",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00163",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00165",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00233",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00238",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00243",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00305",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00306",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00308",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00311",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00315",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00347",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00350",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00381",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00384",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00399",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00424",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00432",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00454",
+          "y": 1,
+          "pred": 1,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00479",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00503",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00504",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00511",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00557",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00562",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00563",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00573",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00574",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00595",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00599",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00624",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00628",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00633",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00651",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00653",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00690",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00692",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00693",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00699",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00701",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00736",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00755",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00766",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00772",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00778",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00780",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00789",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00790",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00791",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00792",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00794",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00808",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00818",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00820",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00859",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00861",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00865",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00870",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01021",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest01041",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01044",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01045",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01047",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01049",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01050",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01054",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01056",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01063",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01086",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01090",
+          "y": 0,
+          "pred": 0,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01126",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01129",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01136",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01138",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01141",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01142",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01167",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01173",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        }
+      ]
+    },
+    {
+      "fold": 0,
+      "family": "strong_regularization",
+      "selected": "C=0.1, balanced",
+      "train": {
+        "examples": 262,
+        "precision": 0.8155339805825242,
+        "recall": 0.9333333333333333,
+        "f1_positive": 0.8704663212435233,
+        "macro_f1": 0.8974688101685895,
+        "balanced_accuracy": 0.9114341085271318,
+        "accuracy": 0.9045801526717557,
+        "confusion": {
+          "tn": 153,
+          "fp": 19,
+          "fn": 6,
+          "tp": 84
+        }
+      },
+      "validation": {
+        "examples": 96,
+        "precision": 0.8048780487804879,
+        "recall": 0.9428571428571428,
+        "f1_positive": 0.868421052631579,
+        "macro_f1": 0.8911070780399275,
+        "balanced_accuracy": 0.9058548009367682,
+        "accuracy": 0.8958333333333334,
+        "confusion": {
+          "tn": 53,
+          "fp": 8,
+          "fn": 2,
+          "tp": 33
+        }
+      },
+      "test": {
+        "examples": 96,
+        "precision": 0.7608695652173914,
+        "recall": 0.9722222222222222,
+        "f1_positive": 0.8536585365853658,
+        "macro_f1": 0.8722838137472284,
+        "balanced_accuracy": 0.8944444444444444,
+        "accuracy": 0.875,
+        "confusion": {
+          "tn": 49,
+          "fp": 11,
+          "fn": 1,
+          "tp": 35
+        }
+      },
+      "test_predictions": [
+        {
+          "id": "BenchmarkTest00028",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00032",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00034",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00042",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00044",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00045",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00047",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00050",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00052",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00073",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00075",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00100",
+          "y": 0,
+          "pred": 1,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00117",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00122",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00128",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00130",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00136",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00139",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00159",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00163",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00165",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00233",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00238",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00243",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00305",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00306",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00308",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00311",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00315",
+          "y": 0,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00347",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00350",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00381",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00384",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00399",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00424",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00432",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00454",
+          "y": 1,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00479",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00503",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00504",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00511",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00557",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00562",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00563",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00573",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00574",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00595",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00599",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00624",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00628",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00633",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00651",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00653",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00690",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00692",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00693",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00699",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00701",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00736",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00755",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00766",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00772",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00778",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00780",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00789",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00790",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00791",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00792",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00794",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00808",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00818",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00820",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00859",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00861",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00865",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00870",
+          "y": 0,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01021",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest01041",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01044",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01045",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01047",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01049",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01050",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01054",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01056",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01063",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01086",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01090",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01126",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01129",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01136",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01138",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01141",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01142",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01167",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01173",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        }
+      ]
+    },
+    {
+      "fold": 0,
+      "family": "complement_nb",
+      "selected": "alpha=0.1",
+      "train": {
+        "examples": 262,
+        "precision": 0.8372093023255814,
+        "recall": 0.8,
+        "f1_positive": 0.8181818181818182,
+        "macro_f1": 0.8631138975966562,
+        "balanced_accuracy": 0.8593023255813954,
+        "accuracy": 0.8778625954198473,
+        "confusion": {
+          "tn": 158,
+          "fp": 14,
+          "fn": 18,
+          "tp": 72
+        }
+      },
+      "validation": {
+        "examples": 96,
+        "precision": 0.8235294117647058,
+        "recall": 0.8,
+        "f1_positive": 0.8115942028985508,
+        "macro_f1": 0.8529515729939908,
+        "balanced_accuracy": 0.8508196721311476,
+        "accuracy": 0.8645833333333334,
+        "confusion": {
+          "tn": 55,
+          "fp": 6,
+          "fn": 7,
+          "tp": 28
+        }
+      },
+      "test": {
+        "examples": 96,
+        "precision": 0.6521739130434783,
+        "recall": 0.8333333333333334,
+        "f1_positive": 0.7317073170731707,
+        "macro_f1": 0.7658536585365854,
+        "balanced_accuracy": 0.7833333333333333,
+        "accuracy": 0.7708333333333334,
+        "confusion": {
+          "tn": 44,
+          "fp": 16,
+          "fn": 6,
+          "tp": 30
+        }
+      },
+      "test_predictions": [
+        {
+          "id": "BenchmarkTest00028",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00032",
+          "y": 0,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00034",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00042",
+          "y": 0,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00044",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00045",
+          "y": 0,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00047",
+          "y": 0,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00050",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00052",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00073",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00075",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00100",
+          "y": 0,
+          "pred": 1,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00117",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00122",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00128",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00130",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00136",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00139",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00159",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00163",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00165",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00233",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00238",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00243",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00305",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00306",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00308",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00311",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00315",
+          "y": 0,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00347",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00350",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00381",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00384",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00399",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00424",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00432",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00454",
+          "y": 1,
+          "pred": 1,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00479",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00503",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00504",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00511",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00557",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00562",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00563",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00573",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00574",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00595",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00599",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00624",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00628",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00633",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00651",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00653",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00690",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00692",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00693",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00699",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00701",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00736",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00755",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00766",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00772",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00778",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00780",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00789",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00790",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00791",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00792",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00794",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00808",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00818",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00820",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00859",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00861",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00865",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00870",
+          "y": 0,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01021",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest01041",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01044",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01045",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01047",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01049",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01050",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01054",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01056",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01063",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01086",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01090",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01126",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01129",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01136",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01138",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01141",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01142",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01167",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01173",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "family": "deployed_linearsvc",
+      "selected": "C=1, balanced",
+      "train": {
+        "examples": 217,
+        "precision": 0.8953488372093024,
+        "recall": 0.9746835443037974,
+        "f1_positive": 0.9333333333333333,
+        "macro_f1": 0.9462205700123916,
+        "balanced_accuracy": 0.9547330764997248,
+        "accuracy": 0.9493087557603687,
+        "confusion": {
+          "tn": 129,
+          "fp": 9,
+          "fn": 2,
+          "tp": 77
+        }
+      },
+      "validation": {
+        "examples": 141,
+        "precision": 0.84,
+        "recall": 0.8936170212765957,
+        "f1_positive": 0.865979381443299,
+        "macro_f1": 0.8978545555865144,
+        "balanced_accuracy": 0.9042553191489362,
+        "accuracy": 0.9078014184397163,
+        "confusion": {
+          "tn": 86,
+          "fp": 8,
+          "fn": 5,
+          "tp": 42
+        }
+      },
+      "test": {
+        "examples": 96,
+        "precision": 0.8421052631578947,
+        "recall": 0.9142857142857143,
+        "f1_positive": 0.8767123287671232,
+        "macro_f1": 0.9005410383331415,
+        "balanced_accuracy": 0.9079625292740047,
+        "accuracy": 0.90625,
+        "confusion": {
+          "tn": 55,
+          "fp": 6,
+          "fn": 3,
+          "tp": 32
+        }
+      },
+      "test_predictions": [
+        {
+          "id": "BenchmarkTest00027",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00031",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00036",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00038",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00043",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00065",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00114",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00115",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00116",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00120",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00124",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00126",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00133",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00134",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00137",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00161",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00166",
+          "y": 1,
+          "pred": 0,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00221",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00222",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00224",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00228",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00231",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00235",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00239",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00240",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00241",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00267",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00283",
+          "y": 1,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00307",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00337",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00345",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00389",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00392",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00393",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00396",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00401",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00423",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00431",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00455",
+          "y": 1,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00475",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00478",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00494",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00556",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00561",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00565",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00567",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00570",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00572",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00575",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00578",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00603",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00606",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00622",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00623",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00631",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00634",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00640",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00652",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00688",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00691",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00695",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00697",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00698",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00704",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00705",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00721",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00769",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00771",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00775",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00777",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00779",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00782",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00784",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00785",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00786",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00787",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00809",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00811",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00813",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00819",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00822",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00863",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00871",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00872",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00885",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00890",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00893",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01043",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01052",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01065",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01069",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01087",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01089",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01127",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01132",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01139",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "family": "strong_regularization",
+      "selected": "C=0.1, balanced",
+      "train": {
+        "examples": 217,
+        "precision": 0.7613636363636364,
+        "recall": 0.8481012658227848,
+        "f1_positive": 0.8023952095808383,
+        "macro_f1": 0.8393998519814304,
+        "balanced_accuracy": 0.8479636763896532,
+        "accuracy": 0.847926267281106,
+        "confusion": {
+          "tn": 117,
+          "fp": 21,
+          "fn": 12,
+          "tp": 67
+        }
+      },
+      "validation": {
+        "examples": 141,
+        "precision": 0.8648648648648649,
+        "recall": 0.6808510638297872,
+        "f1_positive": 0.7619047619047619,
+        "macro_f1": 0.8304473304473304,
+        "balanced_accuracy": 0.8138297872340425,
+        "accuracy": 0.8581560283687943,
+        "confusion": {
+          "tn": 89,
+          "fp": 5,
+          "fn": 15,
+          "tp": 32
+        }
+      },
+      "test": {
+        "examples": 96,
+        "precision": 0.8235294117647058,
+        "recall": 0.8,
+        "f1_positive": 0.8115942028985508,
+        "macro_f1": 0.8529515729939908,
+        "balanced_accuracy": 0.8508196721311476,
+        "accuracy": 0.8645833333333334,
+        "confusion": {
+          "tn": 55,
+          "fp": 6,
+          "fn": 7,
+          "tp": 28
+        }
+      },
+      "test_predictions": [
+        {
+          "id": "BenchmarkTest00027",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00031",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00036",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00038",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00043",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00065",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00114",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00115",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00116",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00120",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00124",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00126",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00133",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00134",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00137",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00161",
+          "y": 1,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00166",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00221",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00222",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00224",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00228",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00231",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00235",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00239",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00240",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00241",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00267",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00283",
+          "y": 1,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00307",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00337",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00345",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00389",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00392",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00393",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00396",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00401",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00423",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00431",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00455",
+          "y": 1,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00475",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00478",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00494",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00556",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00561",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00565",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00567",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00570",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00572",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00575",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00578",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00603",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00606",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00622",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00623",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00631",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00634",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00640",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00652",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00688",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00691",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00695",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00697",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00698",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00704",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00705",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00721",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00769",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00771",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00775",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00777",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00779",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00782",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00784",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00785",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00786",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00787",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00809",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00811",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00813",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00819",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00822",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00863",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00871",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00872",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00885",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00890",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00893",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01043",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01052",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01065",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01069",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01087",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01089",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01127",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01132",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01139",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "family": "complement_nb",
+      "selected": "alpha=0.1",
+      "train": {
+        "examples": 217,
+        "precision": 0.7415730337078652,
+        "recall": 0.8354430379746836,
+        "f1_positive": 0.7857142857142857,
+        "macro_f1": 0.825187969924812,
+        "balanced_accuracy": 0.8343881856540085,
+        "accuracy": 0.8341013824884793,
+        "confusion": {
+          "tn": 115,
+          "fp": 23,
+          "fn": 13,
+          "tp": 66
+        }
+      },
+      "validation": {
+        "examples": 141,
+        "precision": 0.8787878787878788,
+        "recall": 0.6170212765957447,
+        "f1_positive": 0.725,
+        "macro_f1": 0.8080445544554455,
+        "balanced_accuracy": 0.7872340425531915,
+        "accuracy": 0.8439716312056738,
+        "confusion": {
+          "tn": 90,
+          "fp": 4,
+          "fn": 18,
+          "tp": 29
+        }
+      },
+      "test": {
+        "examples": 96,
+        "precision": 0.8064516129032258,
+        "recall": 0.7142857142857143,
+        "f1_positive": 0.7575757575757576,
+        "macro_f1": 0.8152958152958153,
+        "balanced_accuracy": 0.8079625292740047,
+        "accuracy": 0.8333333333333334,
+        "confusion": {
+          "tn": 55,
+          "fp": 6,
+          "fn": 10,
+          "tp": 25
+        }
+      },
+      "test_predictions": [
+        {
+          "id": "BenchmarkTest00027",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00031",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00036",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00038",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00043",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00065",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00114",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00115",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00116",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00120",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00124",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00126",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00133",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00134",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00137",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00161",
+          "y": 1,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00166",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00221",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00222",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00224",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00228",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00231",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00235",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00239",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00240",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00241",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00267",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00283",
+          "y": 1,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00307",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00337",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00345",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00389",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00392",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00393",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00396",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00401",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00423",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00431",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00455",
+          "y": 1,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00475",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00478",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00494",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00556",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00561",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00565",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00567",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00570",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00572",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00575",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00578",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00603",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00606",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00622",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00623",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00631",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00634",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00640",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00652",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00688",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00691",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00695",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00697",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00698",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00704",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00705",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00721",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00769",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00771",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00775",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00777",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00779",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00782",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00784",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00785",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00786",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00787",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00809",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00811",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00813",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00819",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00822",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00863",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00871",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00872",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00885",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00890",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00893",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01043",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01052",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01065",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01069",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01087",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01089",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01127",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01132",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01139",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "family": "deployed_linearsvc",
+      "selected": "C=1, balanced",
+      "train": {
+        "examples": 192,
+        "precision": 0.8765432098765432,
+        "recall": 1.0,
+        "f1_positive": 0.9342105263157895,
+        "macro_f1": 0.9455535390199636,
+        "balanced_accuracy": 0.9586776859504132,
+        "accuracy": 0.9479166666666666,
+        "confusion": {
+          "tn": 111,
+          "fp": 10,
+          "fn": 0,
+          "tp": 71
+        }
+      },
+      "validation": {
+        "examples": 121,
+        "precision": 0.875,
+        "recall": 0.9767441860465116,
+        "f1_positive": 0.9230769230769231,
+        "macro_f1": 0.9383596535914417,
+        "balanced_accuracy": 0.9499105545617174,
+        "accuracy": 0.9421487603305785,
+        "confusion": {
+          "tn": 72,
+          "fp": 6,
+          "fn": 1,
+          "tp": 42
+        }
+      },
+      "test": {
+        "examples": 141,
+        "precision": 0.8545454545454545,
+        "recall": 1.0,
+        "f1_positive": 0.9215686274509803,
+        "macro_f1": 0.938562091503268,
+        "balanced_accuracy": 0.9574468085106382,
+        "accuracy": 0.9432624113475178,
+        "confusion": {
+          "tn": 86,
+          "fp": 8,
+          "fn": 0,
+          "tp": 47
+        }
+      },
+      "test_predictions": [
+        {
+          "id": "BenchmarkTest00011",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00030",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00033",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00035",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00037",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00046",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00049",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00064",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00066",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00118",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00119",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00123",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00132",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00135",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00138",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00156",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00157",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00158",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00160",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00162",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00167",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00168",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00192",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00218",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00219",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00226",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00227",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00229",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00232",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00234",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00237",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00242",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00263",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00264",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00268",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00284",
+          "y": 1,
+          "pred": 1,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00287",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00310",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00312",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00313",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00314",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00316",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00317",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00318",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00343",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00385",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00386",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00387",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00394",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00397",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00398",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00403",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00404",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00405",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00406",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00407",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00415",
+          "y": 0,
+          "pred": 0,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00422",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00426",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00473",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00474",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00476",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00477",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00480",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00481",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00558",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00559",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00560",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00566",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00568",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00571",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00579",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00592",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00593",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00594",
+          "y": 0,
+          "pred": 0,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00600",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00601",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00621",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00629",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00630",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00636",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00637",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00650",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00689",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00694",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00696",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00700",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00702",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00720",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00728",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00730",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00765",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00768",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00773",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00781",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00783",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00788",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00793",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00795",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00810",
+          "y": 0,
+          "pred": 0,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00821",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00860",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00862",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00868",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00869",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00892",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00894",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00899",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest01040",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01051",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01055",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01057",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01059",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01060",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01062",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01064",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01066",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01068",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01085",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01097",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest01130",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01133",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01137",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01143",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01164",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01165",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01176",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01177",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01185",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01186",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01187",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01188",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01189",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01191",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest01194",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01199",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01203",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest01205",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01207",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01215",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01229",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "family": "strong_regularization",
+      "selected": "C=0.1, balanced",
+      "train": {
+        "examples": 192,
+        "precision": 0.7362637362637363,
+        "recall": 0.9436619718309859,
+        "f1_positive": 0.8271604938271605,
+        "macro_f1": 0.8505171838505172,
+        "balanced_accuracy": 0.8726574321964846,
+        "accuracy": 0.8541666666666666,
+        "confusion": {
+          "tn": 97,
+          "fp": 24,
+          "fn": 4,
+          "tp": 67
+        }
+      },
+      "validation": {
+        "examples": 121,
+        "precision": 0.7105263157894737,
+        "recall": 0.627906976744186,
+        "f1_positive": 0.6666666666666666,
+        "macro_f1": 0.7494824016563146,
+        "balanced_accuracy": 0.7434406678592724,
+        "accuracy": 0.7768595041322314,
+        "confusion": {
+          "tn": 67,
+          "fp": 11,
+          "fn": 16,
+          "tp": 27
+        }
+      },
+      "test": {
+        "examples": 141,
+        "precision": 0.7962962962962963,
+        "recall": 0.9148936170212766,
+        "f1_positive": 0.8514851485148515,
+        "macro_f1": 0.8843061101690279,
+        "balanced_accuracy": 0.898936170212766,
+        "accuracy": 0.8936170212765957,
+        "confusion": {
+          "tn": 83,
+          "fp": 11,
+          "fn": 4,
+          "tp": 43
+        }
+      },
+      "test_predictions": [
+        {
+          "id": "BenchmarkTest00011",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00030",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00033",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00035",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00037",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00046",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00049",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00064",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00066",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00118",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00119",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00123",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00132",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00135",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00138",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00156",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00157",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00158",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00160",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00162",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00167",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00168",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00192",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00218",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00219",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00226",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00227",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00229",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00232",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00234",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00237",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00242",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00263",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00264",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00268",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00284",
+          "y": 1,
+          "pred": 1,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00287",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00310",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00312",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00313",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00314",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00316",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00317",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00318",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00343",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00385",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00386",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00387",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00394",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00397",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00398",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00403",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00404",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00405",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00406",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00407",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00415",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00422",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00426",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00473",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00474",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00476",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00477",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00480",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00481",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00558",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00559",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00560",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00566",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00568",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00571",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00579",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00592",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00593",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00594",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00600",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00601",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00621",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00629",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00630",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00636",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00637",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00650",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00689",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00694",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00696",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00700",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00702",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00720",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00728",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00730",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00765",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00768",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00773",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00781",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00783",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00788",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00793",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00795",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00810",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00821",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00860",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00862",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00868",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00869",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00892",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00894",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00899",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest01040",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01051",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01055",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01057",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01059",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01060",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01062",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01064",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01066",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01068",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01085",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01097",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest01130",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01133",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01137",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01143",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01164",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01165",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01176",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01177",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01185",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01186",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01187",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01188",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01189",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01191",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest01194",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01199",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01203",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest01205",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01207",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01215",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01229",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "family": "complement_nb",
+      "selected": "alpha=0.1",
+      "train": {
+        "examples": 192,
+        "precision": 0.7790697674418605,
+        "recall": 0.9436619718309859,
+        "f1_positive": 0.8535031847133758,
+        "macro_f1": 0.8760907994051461,
+        "balanced_accuracy": 0.893318589221278,
+        "accuracy": 0.8802083333333334,
+        "confusion": {
+          "tn": 102,
+          "fp": 19,
+          "fn": 4,
+          "tp": 67
+        }
+      },
+      "validation": {
+        "examples": 121,
+        "precision": 0.6666666666666666,
+        "recall": 0.5116279069767442,
+        "f1_positive": 0.5789473684210527,
+        "macro_f1": 0.6930881420418517,
+        "balanced_accuracy": 0.6853011329755516,
+        "accuracy": 0.7355371900826446,
+        "confusion": {
+          "tn": 67,
+          "fp": 11,
+          "fn": 21,
+          "tp": 22
+        }
+      },
+      "test": {
+        "examples": 141,
+        "precision": 0.8108108108108109,
+        "recall": 0.6382978723404256,
+        "f1_positive": 0.7142857142857143,
+        "macro_f1": 0.7965367965367965,
+        "balanced_accuracy": 0.7819148936170213,
+        "accuracy": 0.8297872340425532,
+        "confusion": {
+          "tn": 87,
+          "fp": 7,
+          "fn": 17,
+          "tp": 30
+        }
+      },
+      "test_predictions": [
+        {
+          "id": "BenchmarkTest00011",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00030",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00033",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00035",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00037",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00046",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00049",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00064",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00066",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00118",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00119",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00123",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00132",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00135",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00138",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00156",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00157",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00158",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00160",
+          "y": 1,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00162",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00167",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00168",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00192",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00218",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00219",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00226",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00227",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00229",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00232",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00234",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00237",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00242",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00263",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00264",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00268",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00284",
+          "y": 1,
+          "pred": 1,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00287",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00310",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00312",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00313",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00314",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00316",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00317",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00318",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00343",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00385",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00386",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00387",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00394",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00397",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00398",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00403",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00404",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00405",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00406",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00407",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00415",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00422",
+          "y": 1,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00426",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00473",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00474",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00476",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00477",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00480",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00481",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00558",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00559",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00560",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00566",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00568",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00571",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00579",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00592",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00593",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00594",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00600",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00601",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00621",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00629",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00630",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00636",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00637",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00650",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00689",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00694",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00696",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00700",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00702",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00720",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00728",
+          "y": 1,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00730",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00765",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00768",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00773",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00781",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00783",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00788",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00793",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00795",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00810",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00821",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00860",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00862",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00868",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00869",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00892",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00894",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00899",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest01040",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01051",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01055",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01057",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01059",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01060",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01062",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01064",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01066",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01068",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01085",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01097",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest01130",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01133",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01137",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01143",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01164",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01165",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01176",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01177",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01185",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01186",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01187",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01188",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01189",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01191",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest01194",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01199",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01203",
+          "y": 0,
+          "pred": 1,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest01205",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01207",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01215",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01229",
+          "y": 0,
+          "pred": 1,
+          "cwe": 89
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "family": "deployed_linearsvc",
+      "selected": "C=1, balanced",
+      "train": {
+        "examples": 237,
+        "precision": 0.8541666666666666,
+        "recall": 1.0,
+        "f1_positive": 0.9213483146067416,
+        "macro_f1": 0.9370255086547221,
+        "balanced_accuracy": 0.9548387096774194,
+        "accuracy": 0.9409282700421941,
+        "confusion": {
+          "tn": 141,
+          "fp": 14,
+          "fn": 0,
+          "tp": 82
+        }
+      },
+      "validation": {
+        "examples": 96,
+        "precision": 0.8181818181818182,
+        "recall": 1.0,
+        "f1_positive": 0.9,
+        "macro_f1": 0.9142857142857144,
+        "balanced_accuracy": 0.9333333333333333,
+        "accuracy": 0.9166666666666666,
+        "confusion": {
+          "tn": 52,
+          "fp": 8,
+          "fn": 0,
+          "tp": 36
+        }
+      },
+      "test": {
+        "examples": 121,
+        "precision": 0.86,
+        "recall": 1.0,
+        "f1_positive": 0.9247311827956989,
+        "macro_f1": 0.9388756585119433,
+        "balanced_accuracy": 0.9551282051282051,
+        "accuracy": 0.9421487603305785,
+        "confusion": {
+          "tn": 71,
+          "fp": 7,
+          "fn": 0,
+          "tp": 43
+        }
+      },
+      "test_predictions": [
+        {
+          "id": "BenchmarkTest00012",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00025",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00026",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00029",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00039",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00040",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00041",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00048",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00051",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00053",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00074",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00099",
+          "y": 1,
+          "pred": 1,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00121",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00125",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00127",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00129",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00131",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00220",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00223",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00225",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00230",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00236",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00285",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00286",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00309",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00336",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00342",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00344",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00346",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00382",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00383",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00388",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00390",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00391",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00395",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00400",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00402",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00408",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00416",
+          "y": 0,
+          "pred": 0,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00425",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00512",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00564",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00569",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00576",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00577",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00602",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00607",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00625",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00626",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00627",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00632",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00635",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00638",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00639",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00703",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00706",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00718",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00719",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00729",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00767",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00770",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00774",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00776",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00812",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00864",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00866",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00867",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00886",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00891",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00900",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00945",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00946",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00947",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00948",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00949",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00950",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00951",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00952",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00953",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00954",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00955",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00956",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00957",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00958",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00959",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00960",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00961",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00962",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00963",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00964",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00965",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00966",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00967",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00968",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00969",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00970",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00971",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00972",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00980",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00981",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00986",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00987",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00988",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00989",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01042",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01046",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01048",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01053",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01058",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01061",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01067",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01088",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01098",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest01128",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01131",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01134",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01135",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01140",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01144",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01166",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01219",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "family": "strong_regularization",
+      "selected": "C=0.1, balanced",
+      "train": {
+        "examples": 237,
+        "precision": 0.797979797979798,
+        "recall": 0.9634146341463414,
+        "f1_positive": 0.8729281767955801,
+        "macro_f1": 0.897214941640111,
+        "balanced_accuracy": 0.9171911880409127,
+        "accuracy": 0.9029535864978903,
+        "confusion": {
+          "tn": 135,
+          "fp": 20,
+          "fn": 3,
+          "tp": 79
+        }
+      },
+      "validation": {
+        "examples": 96,
+        "precision": 0.6410256410256411,
+        "recall": 0.6944444444444444,
+        "f1_positive": 0.6666666666666666,
+        "macro_f1": 0.7264957264957265,
+        "balanced_accuracy": 0.7305555555555556,
+        "accuracy": 0.7395833333333334,
+        "confusion": {
+          "tn": 46,
+          "fp": 14,
+          "fn": 11,
+          "tp": 25
+        }
+      },
+      "test": {
+        "examples": 121,
+        "precision": 0.8181818181818182,
+        "recall": 0.8372093023255814,
+        "f1_positive": 0.8275862068965517,
+        "macro_f1": 0.8654060066740823,
+        "balanced_accuracy": 0.8673225998807395,
+        "accuracy": 0.8760330578512396,
+        "confusion": {
+          "tn": 70,
+          "fp": 8,
+          "fn": 7,
+          "tp": 36
+        }
+      },
+      "test_predictions": [
+        {
+          "id": "BenchmarkTest00012",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00025",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00026",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00029",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00039",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00040",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00041",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00048",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00051",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00053",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00074",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00099",
+          "y": 1,
+          "pred": 1,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00121",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00125",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00127",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00129",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00131",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00220",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00223",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00225",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00230",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00236",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00285",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00286",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00309",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00336",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00342",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00344",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00346",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00382",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00383",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00388",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00390",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00391",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00395",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00400",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00402",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00408",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00416",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00425",
+          "y": 1,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00512",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00564",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00569",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00576",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00577",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00602",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00607",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00625",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00626",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00627",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00632",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00635",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00638",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00639",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00703",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00706",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00718",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00719",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00729",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00767",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00770",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00774",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00776",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00812",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00864",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00866",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00867",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00886",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00891",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00900",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00945",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00946",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00947",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00948",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00949",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00950",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00951",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00952",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00953",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00954",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00955",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00956",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00957",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00958",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00959",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00960",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00961",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00962",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00963",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00964",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00965",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00966",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00967",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00968",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00969",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00970",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00971",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00972",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00980",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00981",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00986",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00987",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00988",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00989",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01042",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01046",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01048",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01053",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01058",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01061",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01067",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01088",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01098",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest01128",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01131",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01134",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01135",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01140",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01144",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01166",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01219",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "family": "complement_nb",
+      "selected": "alpha=0.1",
+      "train": {
+        "examples": 237,
+        "precision": 0.7183098591549296,
+        "recall": 0.6219512195121951,
+        "f1_positive": 0.6666666666666666,
+        "macro_f1": 0.7538940809968847,
+        "balanced_accuracy": 0.7464594807238395,
+        "accuracy": 0.7848101265822784,
+        "confusion": {
+          "tn": 135,
+          "fp": 20,
+          "fn": 31,
+          "tp": 51
+        }
+      },
+      "validation": {
+        "examples": 96,
+        "precision": 0.4666666666666667,
+        "recall": 0.3888888888888889,
+        "f1_positive": 0.42424242424242425,
+        "macro_f1": 0.5613275613275613,
+        "balanced_accuracy": 0.5611111111111111,
+        "accuracy": 0.6041666666666666,
+        "confusion": {
+          "tn": 44,
+          "fp": 16,
+          "fn": 22,
+          "tp": 14
+        }
+      },
+      "test": {
+        "examples": 121,
+        "precision": 0.8157894736842105,
+        "recall": 0.7209302325581395,
+        "f1_positive": 0.7654320987654321,
+        "macro_f1": 0.8237098382025918,
+        "balanced_accuracy": 0.8155933214072748,
+        "accuracy": 0.8429752066115702,
+        "confusion": {
+          "tn": 71,
+          "fp": 7,
+          "fn": 12,
+          "tp": 31
+        }
+      },
+      "test_predictions": [
+        {
+          "id": "BenchmarkTest00012",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00025",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00026",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00029",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00039",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00040",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00041",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00048",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00051",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00053",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00074",
+          "y": 1,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00099",
+          "y": 1,
+          "pred": 1,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00121",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00125",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00127",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00129",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00131",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00220",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00223",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00225",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00230",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00236",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00285",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00286",
+          "y": 0,
+          "pred": 0,
+          "cwe": 89
+        },
+        {
+          "id": "BenchmarkTest00309",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00336",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00342",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00344",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00346",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00382",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00383",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00388",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00390",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00391",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00395",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00400",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00402",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00408",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00416",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00425",
+          "y": 1,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00512",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00564",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00569",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00576",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00577",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00602",
+          "y": 0,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00607",
+          "y": 1,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00625",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00626",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00627",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00632",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00635",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00638",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00639",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00703",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00706",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00718",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00719",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00729",
+          "y": 1,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00767",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00770",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00774",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00776",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00812",
+          "y": 0,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00864",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00866",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00867",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00886",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00891",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00900",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest00945",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00946",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00947",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00948",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00949",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00950",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00951",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00952",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00953",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00954",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00955",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00956",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00957",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00958",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00959",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00960",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00961",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00962",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00963",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00964",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00965",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00966",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00967",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00968",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00969",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00970",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00971",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00972",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest00980",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00981",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest00986",
+          "y": 1,
+          "pred": 1,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00987",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00988",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest00989",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01042",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01046",
+          "y": 1,
+          "pred": 1,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01048",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01053",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01058",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01061",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01067",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01088",
+          "y": 1,
+          "pred": 1,
+          "cwe": 614
+        },
+        {
+          "id": "BenchmarkTest01098",
+          "y": 0,
+          "pred": 1,
+          "cwe": 78
+        },
+        {
+          "id": "BenchmarkTest01128",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01131",
+          "y": 1,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01134",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01135",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01140",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01144",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        },
+        {
+          "id": "BenchmarkTest01166",
+          "y": 0,
+          "pred": 0,
+          "cwe": 94
+        },
+        {
+          "id": "BenchmarkTest01219",
+          "y": 0,
+          "pred": 0,
+          "cwe": 330
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "deployed_linearsvc": {
+      "mean_train_f1": 0.9303836653256241,
+      "mean_validation_f1": 0.9025272340247924,
+      "mean_test_f1": 0.9086011360192734,
+      "pooled_test": {
+        "examples": 454,
+        "precision": 0.8494623655913979,
+        "recall": 0.9813664596273292,
+        "f1_positive": 0.9106628242074928,
+        "macro_f1": 0.92770217859216,
+        "balanced_accuracy": 0.9429016598477943,
+        "accuracy": 0.9317180616740088,
+        "confusion": {
+          "tn": 265,
+          "fp": 28,
+          "fn": 3,
+          "tp": 158
+        }
+      }
+    },
+    "strong_regularization": {
+      "mean_train_f1": 0.8432375503617755,
+      "mean_validation_f1": 0.7409147869674185,
+      "mean_test_f1": 0.83608102372383,
+      "pooled_test": {
+        "examples": 454,
+        "precision": 0.797752808988764,
+        "recall": 0.8819875776397516,
+        "f1_positive": 0.8377581120943953,
+        "macro_f1": 0.8705486518292715,
+        "balanced_accuracy": 0.8795603417208997,
+        "accuracy": 0.8788546255506607,
+        "confusion": {
+          "tn": 257,
+          "fp": 36,
+          "fn": 19,
+          "tp": 142
+        }
+      }
+    },
+    "complement_nb": {
+      "mean_train_f1": 0.7810164888190366,
+      "mean_validation_f1": 0.634945998890507,
+      "mean_test_f1": 0.7422502219250187,
+      "pooled_test": {
+        "examples": 454,
+        "precision": 0.7631578947368421,
+        "recall": 0.7204968944099379,
+        "f1_positive": 0.7412140575079872,
+        "macro_f1": 0.8025398018632373,
+        "balanced_accuracy": 0.7988150001059928,
+        "accuracy": 0.8215859030837004,
+        "confusion": {
+          "tn": 257,
+          "fp": 36,
+          "fn": 45,
+          "tp": 116
+        }
+      }
+    }
+  }
+}

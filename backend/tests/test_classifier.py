@@ -1,6 +1,7 @@
 import pytest
 from backend.app.analysis.classifier import classify, load_model
 from training.supervised import cleaned_source
+from backend.app.analysis.static import analyze
 from backend.app.main import app
 from fastapi.testclient import TestClient
 
@@ -35,3 +36,32 @@ def test_supervised_metrics_endpoint():
         policies={(r['representation'],r['policy']) for r in body['summary']}
         assert ('cleaned','linearsvc') in policies and ('raw','ast_rules') in policies
         assert all('predictions' not in f for f in body['fold_selection'])
+
+
+def test_unfamiliar_code_does_not_claim_safety():
+    result = classify('def one_off_widget(data):\n    return data[::-1]\n')
+    assert result['status'] == 'inconclusive'
+    assert 'positive' not in result
+
+
+def test_unfamiliar_injection_uses_static_evidence():
+    code = 'def sort_inventory(conn, column):\n    return conn.execute(f"SELECT * FROM items ORDER BY {column}", ())\n'
+    result = classify(code)
+    assert result['status'] == 'completed'
+    assert result['positive'] is True
+    assert 'AST' in result['model']
+
+
+def test_dynamic_sql_and_allowlisted_ordering():
+    vulnerable = '''def rows(conn, sort_key):
+    query = f"SELECT sku FROM stock ORDER BY {sort_key}"
+    return conn.execute(query, ())
+'''
+    safe = '''def rows(conn, sort_key):
+    columns = {"sku": "sku", "units": "units"}
+    column = columns[sort_key]
+    query = f"SELECT sku FROM stock ORDER BY {column}"
+    return conn.execute(query, ())
+'''
+    assert any(a['cwe'] == 89 for a in analyze(vulnerable)['alerts'])
+    assert not analyze(safe)['alerts']

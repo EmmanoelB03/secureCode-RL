@@ -1,0 +1,263 @@
+{
+  "exploratory": true,
+  "settings": {
+    "hidden": 32,
+    "alpha": 0.01
+  },
+  "seeds": [
+    {
+      "seed": 42,
+      "fit": {
+        "seconds": 0.4585598330013454,
+        "convergence_warning": true
+      },
+      "test": {
+        "OWASP": {
+          "examples": 53,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1_positive": 0.8888888888888888,
+          "macro_f1": 0.9158730158730158,
+          "balanced_accuracy": 0.9,
+          "accuracy": 0.9245283018867925,
+          "confusion": {
+            "tn": 33,
+            "fp": 0,
+            "fn": 4,
+            "tp": 16
+          }
+        },
+        "PyVul": {
+          "examples": 15,
+          "precision": 0.625,
+          "recall": 0.625,
+          "f1_positive": 0.625,
+          "macro_f1": 0.5982142857142857,
+          "balanced_accuracy": 0.5982142857142857,
+          "accuracy": 0.6,
+          "confusion": {
+            "tn": 4,
+            "fp": 3,
+            "fn": 3,
+            "tp": 5
+          }
+        },
+        "CodeDNA": {
+          "examples": 21,
+          "precision": 0.7,
+          "recall": 0.7777777777777778,
+          "f1_positive": 0.7368421052631579,
+          "macro_f1": 0.7597254004576659,
+          "balanced_accuracy": 0.7638888888888888,
+          "accuracy": 0.7619047619047619,
+          "confusion": {
+            "tn": 9,
+            "fp": 3,
+            "fn": 2,
+            "tp": 7
+          }
+        },
+        "CyberNative": {
+          "examples": 90,
+          "precision": 0.7058823529411765,
+          "recall": 0.8,
+          "f1_positive": 0.75,
+          "macro_f1": 0.7321428571428572,
+          "balanced_accuracy": 0.7333333333333334,
+          "accuracy": 0.7333333333333333,
+          "confusion": {
+            "tn": 30,
+            "fp": 15,
+            "fn": 9,
+            "tp": 36
+          }
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "fit": {
+        "seconds": 0.3902200839984289,
+        "convergence_warning": true
+      },
+      "test": {
+        "OWASP": {
+          "examples": 53,
+          "precision": 1.0,
+          "recall": 0.85,
+          "f1_positive": 0.918918918918919,
+          "macro_f1": 0.937720329024677,
+          "balanced_accuracy": 0.925,
+          "accuracy": 0.9433962264150944,
+          "confusion": {
+            "tn": 33,
+            "fp": 0,
+            "fn": 3,
+            "tp": 17
+          }
+        },
+        "PyVul": {
+          "examples": 15,
+          "precision": 0.5555555555555556,
+          "recall": 0.625,
+          "f1_positive": 0.5882352941176471,
+          "macro_f1": 0.5248868778280543,
+          "balanced_accuracy": 0.5267857142857143,
+          "accuracy": 0.5333333333333333,
+          "confusion": {
+            "tn": 3,
+            "fp": 4,
+            "fn": 3,
+            "tp": 5
+          }
+        },
+        "CodeDNA": {
+          "examples": 21,
+          "precision": 0.7,
+          "recall": 0.7777777777777778,
+          "f1_positive": 0.7368421052631579,
+          "macro_f1": 0.7597254004576659,
+          "balanced_accuracy": 0.7638888888888888,
+          "accuracy": 0.7619047619047619,
+          "confusion": {
+            "tn": 9,
+            "fp": 3,
+            "fn": 2,
+            "tp": 7
+          }
+        },
+        "CyberNative": {
+          "examples": 90,
+          "precision": 0.7346938775510204,
+          "recall": 0.8,
+          "f1_positive": 0.7659574468085106,
+          "macro_f1": 0.7550717466600693,
+          "balanced_accuracy": 0.7555555555555555,
+          "accuracy": 0.7555555555555555,
+          "confusion": {
+            "tn": 32,
+            "fp": 13,
+            "fn": 9,
+            "tp": 36
+          }
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "fit": {
+        "seconds": 0.38907449999896926,
+        "convergence_warning": true
+      },
+      "test": {
+        "OWASP": {
+          "examples": 53,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1_positive": 0.9473684210526315,
+          "macro_f1": 0.9589783281733746,
+          "balanced_accuracy": 0.95,
+          "accuracy": 0.9622641509433962,
+          "confusion": {
+            "tn": 33,
+            "fp": 0,
+            "fn": 2,
+            "tp": 18
+          }
+        },
+        "PyVul": {
+          "examples": 15,
+          "precision": 0.5555555555555556,
+          "recall": 0.625,
+          "f1_positive": 0.5882352941176471,
+          "macro_f1": 0.5248868778280543,
+          "balanced_accuracy": 0.5267857142857143,
+          "accuracy": 0.5333333333333333,
+          "confusion": {
+            "tn": 3,
+            "fp": 4,
+            "fn": 3,
+            "tp": 5
+          }
+        },
+        "CodeDNA": {
+          "examples": 21,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1_positive": 0.6666666666666666,
+          "macro_f1": 0.7083333333333333,
+          "balanced_accuracy": 0.7083333333333333,
+          "accuracy": 0.7142857142857143,
+          "confusion": {
+            "tn": 9,
+            "fp": 3,
+            "fn": 3,
+            "tp": 6
+          }
+        },
+        "CyberNative": {
+          "examples": 90,
+          "precision": 0.7058823529411765,
+          "recall": 0.8,
+          "f1_positive": 0.75,
+          "macro_f1": 0.7321428571428572,
+          "balanced_accuracy": 0.7333333333333334,
+          "accuracy": 0.7333333333333333,
+          "confusion": {
+            "tn": 30,
+            "fp": 15,
+            "fn": 9,
+            "tp": 36
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "OWASP": {
+      "f1_mean": 0.9183920762868131,
+      "f1_range": [
+        0.8888888888888888,
+        0.9473684210526315
+      ],
+      "fp_range": [
+        0,
+        0
+      ]
+    },
+    "PyVul": {
+      "f1_mean": 0.6004901960784313,
+      "f1_range": [
+        0.5882352941176471,
+        0.625
+      ],
+      "fp_range": [
+        3,
+        4
+      ]
+    },
+    "CodeDNA": {
+      "f1_mean": 0.7134502923976608,
+      "f1_range": [
+        0.6666666666666666,
+        0.7368421052631579
+      ],
+      "fp_range": [
+        3,
+        3
+      ]
+    },
+    "CyberNative": {
+      "f1_mean": 0.7553191489361702,
+      "f1_range": [
+        0.75,
+        0.7659574468085106
+      ],
+      "fp_range": [
+        13,
+        15
+      ]
+    }
+  },
+  "note": "Hyperparameters selected with seed 42 validation; tests previously inspected."
+}

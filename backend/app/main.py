@@ -9,6 +9,7 @@ from backend.app.analysis.static import analyze, bandit_scan
 from backend.app.datasets.core import ROOT
 from backend.app.environment.securecode import SecureCodeEnv, Rewards, STATE_SCHEMA
 from backend.app.transformations.general import repair_remaining
+from backend.app.transformations.registry import applicable
 
 app = FastAPI(title='SecureCode RL', version='0.1.0')
 
@@ -62,20 +63,24 @@ def analyze_code(body: CodeRequest):
 @app.post('/api/v1/repair')
 def repair(body: CodeRequest):
     agent, meta = policy()
-    env = SecureCodeEnv([{'code':body.code}], meta['config']['max_steps'], Rewards(**meta['config']['rewards']))
-    if env.observation_space.n != agent.q.shape[0] or meta.get('state_schema') != STATE_SCHEMA:
-        raise HTTPException(503, 'Política incompatível com o ambiente.')
-    state, _ = env.reset(seed=meta['seed'])
-    while not env.done:
-        state, *_ = env.step(agent.act(state, deterministic=True))
-    # A pending (unvalidated) policy edit is discarded; only validated text moves forward.
-    policy_code = env.before_pending if env.pending else env.code if env.security_verified else body.code
-    actions = [dict(t, source='Q-Learning') for t in env.trace]
+    policy_code, actions, policy_validation, policy_verified = body.code, [], None, False
+    # The trained policy only has restricted transformations for the patterns in applicable().
+    if applicable(body.code):
+        env = SecureCodeEnv([{'code':body.code}], meta['config']['max_steps'], Rewards(**meta['config']['rewards']))
+        if env.observation_space.n != agent.q.shape[0] or meta.get('state_schema') != STATE_SCHEMA:
+            raise HTTPException(503, 'Política incompatível com o ambiente.')
+        state, _ = env.reset(seed=meta['seed'])
+        while not env.done:
+            state, *_ = env.step(agent.act(state, deterministic=True))
+        # A pending (unvalidated) policy edit is discarded; only validated text moves forward.
+        policy_code = env.before_pending if env.pending else env.code if env.security_verified else body.code
+        actions = [dict(t, source='Q-Learning') for t in env.trace]
+        policy_validation, policy_verified = env.validation, env.security_verified
     # The tabular policy only knows the OWASP Benchmark shapes; general rules handle the rest.
     final, extra, unfixed, general = repair_remaining(policy_code)
     actions += extra
     remaining = analyze(final)['alerts']
-    fixed = env.security_verified or bool(general)
+    fixed = policy_verified or bool(general)
     if final == body.code:
         status = 'unsupported'
     elif fixed and not remaining and not unfixed:
@@ -85,7 +90,7 @@ def repair(body: CodeRequest):
     else:
         status = 'unverified'
     return dict(original=body.code, modified=final, changed=final != body.code, status=status,
-                validation=env.validation or (general[-1] if general else None),
+                validation=policy_validation or (general[-1] if general else None),
                 general_validations=general, unfixed=unfixed,
                 actions=actions, seed=meta['seed'], alerts=remaining,
                 notice='Validação AST restrita às expressões alteradas (o restante do código é idêntico). '

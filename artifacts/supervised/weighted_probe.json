@@ -1,0 +1,529 @@
+{
+  "exploratory": true,
+  "post_hoc": true,
+  "selection": "maximize minimum macro-F1 of OWASP and PyVul validation",
+  "pyvul_commit": "d62d9fa7297a1e300675a597cf69e625ca242ee2",
+  "codedna_commit": "1340dfb3f083a964aff2a613de6bfe0f7514c3d1",
+  "owasp_sha256": "ff1e8fecc04323b4d34f2452d176871654b1c4c0382839451594a4988051d379",
+  "trials": [
+    {
+      "kind": "word",
+      "external_weight": 0.5,
+      "threshold": 0.0,
+      "owasp_validation": {
+        "examples": 63,
+        "precision": 0.9473684210526315,
+        "recall": 0.8181818181818182,
+        "f1_positive": 0.8780487804878049,
+        "macro_f1": 0.9096126255380201,
+        "balanced_accuracy": 0.8968957871396896,
+        "accuracy": 0.9206349206349206,
+        "confusion": {
+          "tn": 40,
+          "fp": 1,
+          "fn": 4,
+          "tp": 18
+        }
+      },
+      "pyvul_validation": {
+        "examples": 15,
+        "precision": 0.5833333333333334,
+        "recall": 0.875,
+        "f1_positive": 0.7,
+        "macro_f1": 0.55,
+        "balanced_accuracy": 0.5803571428571428,
+        "accuracy": 0.6,
+        "confusion": {
+          "tn": 2,
+          "fp": 5,
+          "fn": 1,
+          "tp": 7
+        }
+      },
+      "selection_score": 0.55
+    },
+    {
+      "kind": "word",
+      "external_weight": 0.5,
+      "threshold": 0.2,
+      "owasp_validation": {
+        "examples": 63,
+        "precision": 0.9230769230769231,
+        "recall": 0.5454545454545454,
+        "f1_positive": 0.6857142857142857,
+        "macro_f1": 0.7824175824175824,
+        "balanced_accuracy": 0.7605321507760532,
+        "accuracy": 0.8253968253968254,
+        "confusion": {
+          "tn": 40,
+          "fp": 1,
+          "fn": 10,
+          "tp": 12
+        }
+      },
+      "pyvul_validation": {
+        "examples": 15,
+        "precision": 0.5714285714285714,
+        "recall": 0.5,
+        "f1_positive": 0.5333333333333333,
+        "macro_f1": 0.5333333333333333,
+        "balanced_accuracy": 0.5357142857142857,
+        "accuracy": 0.5333333333333333,
+        "confusion": {
+          "tn": 4,
+          "fp": 3,
+          "fn": 4,
+          "tp": 4
+        }
+      },
+      "selection_score": 0.5333333333333333
+    },
+    {
+      "kind": "word",
+      "external_weight": 1.0,
+      "threshold": 0.0,
+      "owasp_validation": {
+        "examples": 63,
+        "precision": 0.9473684210526315,
+        "recall": 0.8181818181818182,
+        "f1_positive": 0.8780487804878049,
+        "macro_f1": 0.9096126255380201,
+        "balanced_accuracy": 0.8968957871396896,
+        "accuracy": 0.9206349206349206,
+        "confusion": {
+          "tn": 40,
+          "fp": 1,
+          "fn": 4,
+          "tp": 18
+        }
+      },
+      "pyvul_validation": {
+        "examples": 15,
+        "precision": 0.6363636363636364,
+        "recall": 0.875,
+        "f1_positive": 0.7368421052631579,
+        "macro_f1": 0.6411483253588517,
+        "balanced_accuracy": 0.6517857142857143,
+        "accuracy": 0.6666666666666666,
+        "confusion": {
+          "tn": 3,
+          "fp": 4,
+          "fn": 1,
+          "tp": 7
+        }
+      },
+      "selection_score": 0.6411483253588517
+    },
+    {
+      "kind": "word",
+      "external_weight": 1.0,
+      "threshold": 0.2,
+      "owasp_validation": {
+        "examples": 63,
+        "precision": 0.9090909090909091,
+        "recall": 0.45454545454545453,
+        "f1_positive": 0.6060606060606061,
+        "macro_f1": 0.7331378299120235,
+        "balanced_accuracy": 0.7150776053215078,
+        "accuracy": 0.7936507936507936,
+        "confusion": {
+          "tn": 40,
+          "fp": 1,
+          "fn": 12,
+          "tp": 10
+        }
+      },
+      "pyvul_validation": {
+        "examples": 15,
+        "precision": 0.6666666666666666,
+        "recall": 0.5,
+        "f1_positive": 0.5714285714285714,
+        "macro_f1": 0.5982142857142857,
+        "balanced_accuracy": 0.6071428571428572,
+        "accuracy": 0.6,
+        "confusion": {
+          "tn": 5,
+          "fp": 2,
+          "fn": 4,
+          "tp": 4
+        }
+      },
+      "selection_score": 0.5982142857142857
+    },
+    {
+      "kind": "word",
+      "external_weight": 2.0,
+      "threshold": 0.0,
+      "owasp_validation": {
+        "examples": 63,
+        "precision": 0.9473684210526315,
+        "recall": 0.8181818181818182,
+        "f1_positive": 0.8780487804878049,
+        "macro_f1": 0.9096126255380201,
+        "balanced_accuracy": 0.8968957871396896,
+        "accuracy": 0.9206349206349206,
+        "confusion": {
+          "tn": 40,
+          "fp": 1,
+          "fn": 4,
+          "tp": 18
+        }
+      },
+      "pyvul_validation": {
+        "examples": 15,
+        "precision": 0.6363636363636364,
+        "recall": 0.875,
+        "f1_positive": 0.7368421052631579,
+        "macro_f1": 0.6411483253588517,
+        "balanced_accuracy": 0.6517857142857143,
+        "accuracy": 0.6666666666666666,
+        "confusion": {
+          "tn": 3,
+          "fp": 4,
+          "fn": 1,
+          "tp": 7
+        }
+      },
+      "selection_score": 0.6411483253588517
+    },
+    {
+      "kind": "word",
+      "external_weight": 2.0,
+      "threshold": 0.2,
+      "owasp_validation": {
+        "examples": 63,
+        "precision": 0.9090909090909091,
+        "recall": 0.45454545454545453,
+        "f1_positive": 0.6060606060606061,
+        "macro_f1": 0.7331378299120235,
+        "balanced_accuracy": 0.7150776053215078,
+        "accuracy": 0.7936507936507936,
+        "confusion": {
+          "tn": 40,
+          "fp": 1,
+          "fn": 12,
+          "tp": 10
+        }
+      },
+      "pyvul_validation": {
+        "examples": 15,
+        "precision": 0.7142857142857143,
+        "recall": 0.625,
+        "f1_positive": 0.6666666666666666,
+        "macro_f1": 0.6666666666666666,
+        "balanced_accuracy": 0.6696428571428572,
+        "accuracy": 0.6666666666666666,
+        "confusion": {
+          "tn": 5,
+          "fp": 2,
+          "fn": 3,
+          "tp": 5
+        }
+      },
+      "selection_score": 0.6666666666666666
+    },
+    {
+      "kind": "char",
+      "external_weight": 0.5,
+      "threshold": 0.0,
+      "owasp_validation": {
+        "examples": 63,
+        "precision": 0.95,
+        "recall": 0.8636363636363636,
+        "f1_positive": 0.9047619047619048,
+        "macro_f1": 0.9285714285714286,
+        "balanced_accuracy": 0.9196230598669624,
+        "accuracy": 0.9365079365079365,
+        "confusion": {
+          "tn": 40,
+          "fp": 1,
+          "fn": 3,
+          "tp": 19
+        }
+      },
+      "pyvul_validation": {
+        "examples": 15,
+        "precision": 0.5714285714285714,
+        "recall": 1.0,
+        "f1_positive": 0.7272727272727273,
+        "macro_f1": 0.48863636363636365,
+        "balanced_accuracy": 0.5714285714285714,
+        "accuracy": 0.6,
+        "confusion": {
+          "tn": 1,
+          "fp": 6,
+          "fn": 0,
+          "tp": 8
+        }
+      },
+      "selection_score": 0.48863636363636365
+    },
+    {
+      "kind": "char",
+      "external_weight": 0.5,
+      "threshold": 0.2,
+      "owasp_validation": {
+        "examples": 63,
+        "precision": 0.9230769230769231,
+        "recall": 0.5454545454545454,
+        "f1_positive": 0.6857142857142857,
+        "macro_f1": 0.7824175824175824,
+        "balanced_accuracy": 0.7605321507760532,
+        "accuracy": 0.8253968253968254,
+        "confusion": {
+          "tn": 40,
+          "fp": 1,
+          "fn": 10,
+          "tp": 12
+        }
+      },
+      "pyvul_validation": {
+        "examples": 15,
+        "precision": 0.5,
+        "recall": 0.375,
+        "f1_positive": 0.42857142857142855,
+        "macro_f1": 0.4642857142857143,
+        "balanced_accuracy": 0.4732142857142857,
+        "accuracy": 0.4666666666666667,
+        "confusion": {
+          "tn": 4,
+          "fp": 3,
+          "fn": 5,
+          "tp": 3
+        }
+      },
+      "selection_score": 0.4642857142857143
+    },
+    {
+      "kind": "char",
+      "external_weight": 1.0,
+      "threshold": 0.0,
+      "owasp_validation": {
+        "examples": 63,
+        "precision": 0.95,
+        "recall": 0.8636363636363636,
+        "f1_positive": 0.9047619047619048,
+        "macro_f1": 0.9285714285714286,
+        "balanced_accuracy": 0.9196230598669624,
+        "accuracy": 0.9365079365079365,
+        "confusion": {
+          "tn": 40,
+          "fp": 1,
+          "fn": 3,
+          "tp": 19
+        }
+      },
+      "pyvul_validation": {
+        "examples": 15,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1_positive": 0.8,
+        "macro_f1": 0.7,
+        "balanced_accuracy": 0.7142857142857143,
+        "accuracy": 0.7333333333333333,
+        "confusion": {
+          "tn": 3,
+          "fp": 4,
+          "fn": 0,
+          "tp": 8
+        }
+      },
+      "selection_score": 0.7
+    },
+    {
+      "kind": "char",
+      "external_weight": 1.0,
+      "threshold": 0.2,
+      "owasp_validation": {
+        "examples": 63,
+        "precision": 0.9230769230769231,
+        "recall": 0.5454545454545454,
+        "f1_positive": 0.6857142857142857,
+        "macro_f1": 0.7824175824175824,
+        "balanced_accuracy": 0.7605321507760532,
+        "accuracy": 0.8253968253968254,
+        "confusion": {
+          "tn": 40,
+          "fp": 1,
+          "fn": 10,
+          "tp": 12
+        }
+      },
+      "pyvul_validation": {
+        "examples": 15,
+        "precision": 0.6,
+        "recall": 0.375,
+        "f1_positive": 0.46153846153846156,
+        "macro_f1": 0.5248868778280543,
+        "balanced_accuracy": 0.5446428571428572,
+        "accuracy": 0.5333333333333333,
+        "confusion": {
+          "tn": 5,
+          "fp": 2,
+          "fn": 5,
+          "tp": 3
+        }
+      },
+      "selection_score": 0.5248868778280543
+    },
+    {
+      "kind": "char",
+      "external_weight": 2.0,
+      "threshold": 0.0,
+      "owasp_validation": {
+        "examples": 63,
+        "precision": 0.9473684210526315,
+        "recall": 0.8181818181818182,
+        "f1_positive": 0.8780487804878049,
+        "macro_f1": 0.9096126255380201,
+        "balanced_accuracy": 0.8968957871396896,
+        "accuracy": 0.9206349206349206,
+        "confusion": {
+          "tn": 40,
+          "fp": 1,
+          "fn": 4,
+          "tp": 18
+        }
+      },
+      "pyvul_validation": {
+        "examples": 15,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1_positive": 0.8,
+        "macro_f1": 0.7,
+        "balanced_accuracy": 0.7142857142857143,
+        "accuracy": 0.7333333333333333,
+        "confusion": {
+          "tn": 3,
+          "fp": 4,
+          "fn": 0,
+          "tp": 8
+        }
+      },
+      "selection_score": 0.7
+    },
+    {
+      "kind": "char",
+      "external_weight": 2.0,
+      "threshold": 0.2,
+      "owasp_validation": {
+        "examples": 63,
+        "precision": 0.9230769230769231,
+        "recall": 0.5454545454545454,
+        "f1_positive": 0.6857142857142857,
+        "macro_f1": 0.7824175824175824,
+        "balanced_accuracy": 0.7605321507760532,
+        "accuracy": 0.8253968253968254,
+        "confusion": {
+          "tn": 40,
+          "fp": 1,
+          "fn": 10,
+          "tp": 12
+        }
+      },
+      "pyvul_validation": {
+        "examples": 15,
+        "precision": 0.8,
+        "recall": 0.5,
+        "f1_positive": 0.6153846153846154,
+        "macro_f1": 0.660633484162896,
+        "balanced_accuracy": 0.6785714285714286,
+        "accuracy": 0.6666666666666666,
+        "confusion": {
+          "tn": 6,
+          "fp": 1,
+          "fn": 4,
+          "tp": 4
+        }
+      },
+      "selection_score": 0.660633484162896
+    }
+  ],
+  "selected": {
+    "kind": "char",
+    "external_weight": 1.0,
+    "threshold": 0.0,
+    "owasp_validation": {
+      "examples": 63,
+      "precision": 0.95,
+      "recall": 0.8636363636363636,
+      "f1_positive": 0.9047619047619048,
+      "macro_f1": 0.9285714285714286,
+      "balanced_accuracy": 0.9196230598669624,
+      "accuracy": 0.9365079365079365,
+      "confusion": {
+        "tn": 40,
+        "fp": 1,
+        "fn": 3,
+        "tp": 19
+      }
+    },
+    "pyvul_validation": {
+      "examples": 15,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1_positive": 0.8,
+      "macro_f1": 0.7,
+      "balanced_accuracy": 0.7142857142857143,
+      "accuracy": 0.7333333333333333,
+      "confusion": {
+        "tn": 3,
+        "fp": 4,
+        "fn": 0,
+        "tp": 8
+      }
+    },
+    "selection_score": 0.7
+  },
+  "test": {
+    "OWASP_test": {
+      "examples": 53,
+      "precision": 0.95,
+      "recall": 0.95,
+      "f1_positive": 0.95,
+      "macro_f1": 0.9598484848484848,
+      "balanced_accuracy": 0.9598484848484848,
+      "accuracy": 0.9622641509433962,
+      "confusion": {
+        "tn": 32,
+        "fp": 1,
+        "fn": 1,
+        "tp": 19
+      }
+    },
+    "PyVul_test": {
+      "examples": 15,
+      "precision": 0.5,
+      "recall": 0.625,
+      "f1_positive": 0.5555555555555556,
+      "macro_f1": 0.4444444444444444,
+      "balanced_accuracy": 0.45535714285714285,
+      "accuracy": 0.4666666666666667,
+      "confusion": {
+        "tn": 2,
+        "fp": 5,
+        "fn": 3,
+        "tp": 5
+      }
+    },
+    "CodeDNA": {
+      "examples": 21,
+      "precision": 0.5,
+      "recall": 0.7777777777777778,
+      "f1_positive": 0.6086956521739131,
+      "macro_f1": 0.5675057208237986,
+      "balanced_accuracy": 0.5972222222222222,
+      "accuracy": 0.5714285714285714,
+      "confusion": {
+        "tn": 5,
+        "fp": 7,
+        "fn": 2,
+        "tp": 7
+      }
+    }
+  },
+  "training_counts": {
+    "OWASP": 401,
+    "PyVul": 65
+  }
+}

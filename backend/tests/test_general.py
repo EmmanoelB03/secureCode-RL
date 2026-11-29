@@ -50,6 +50,19 @@ def test_command_rewritten_without_shell():
     assert not analyze(new)['alerts']
 
 
+def test_command_example_skips_inapplicable_policy_and_repairs_all_sinks():
+    code = (EXAMPLES / '03_command_injection.py').read_text()
+    body = client.post('/api/v1/repair', json={'code': code}).json()
+    assert body['status'] == 'validated'
+    assert body['changed'] and not body['alerts'] and not body['unfixed']
+    assert all(action['outcome'] != 'incompatible' for action in body['actions'])
+    assert [action['source'] for action in body['actions']] == ['regras gerais', 'regras gerais']
+    assert "subprocess.run(['ping', '-c', '1', str(host)])" in body['modified']
+    assert "subprocess.run(['ls', '-la', diretorio], capture_output=True, text=True).stdout" in body['modified']
+    assert "cmd = ['tar', '-czf', 'backup.tar.gz', str(nome_arquivo)]" in body['modified']
+    assert 'shell=False' in body['modified']
+
+
 @pytest.mark.parametrize('code,reason', [
     ('import os\ndef f(a):\n    os.system(f"cat {a} | wc -l")\n', 'shell'),
     ('def f(c, t):\n    c.execute(f"SELECT * FROM {t}")\n', 'tabela'),

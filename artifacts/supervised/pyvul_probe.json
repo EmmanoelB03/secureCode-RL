@@ -1,0 +1,1550 @@
+{
+  "source": "hongthanh909/Dataset_PyVul",
+  "commit": "d62d9fa7297a1e300675a597cf69e625ca242ee2",
+  "note": "Exploratory code chunks; before/after pairs and multiple chunks may share fix commits.",
+  "model_sha256": "c22a6b3dcd4bff531c1b81d3484309ae138564be1b4694e3b5c4f6b307690f64",
+  "summary": {
+    "examples": 98,
+    "groups": 34,
+    "splits": {
+      "train": 68,
+      "validation": 15,
+      "test": 15
+    },
+    "labels": {
+      "SAFE": 46,
+      "CWE-78": 27,
+      "CWE-89": 25
+    },
+    "raw_ml": {
+      "examples": 80,
+      "precision": 0.5357142857142857,
+      "recall": 0.36585365853658536,
+      "f1_positive": 0.43478260869565216,
+      "macro_f1": 0.5031055900621118,
+      "balanced_accuracy": 0.516260162601626,
+      "accuracy": 0.5125,
+      "confusion": {
+        "tn": 26,
+        "fp": 13,
+        "fn": 26,
+        "tp": 15
+      }
+    },
+    "ast": {
+      "examples": 98,
+      "precision": 0.5833333333333334,
+      "recall": 0.1346153846153846,
+      "f1_positive": 0.21875,
+      "macro_f1": 0.4199810606060606,
+      "balanced_accuracy": 0.5129598662207357,
+      "accuracy": 0.4897959183673469,
+      "confusion": {
+        "tn": 41,
+        "fp": 5,
+        "fn": 45,
+        "tp": 7
+      }
+    },
+    "hybrid_decided": {
+      "examples": 13,
+      "precision": 0.5833333333333334,
+      "recall": 1.0,
+      "f1_positive": 0.7368421052631579,
+      "macro_f1": 0.5112781954887218,
+      "balanced_accuracy": 0.5833333333333334,
+      "accuracy": 0.6153846153846154,
+      "confusion": {
+        "tn": 1,
+        "fp": 5,
+        "fn": 0,
+        "tp": 7
+      }
+    },
+    "hybrid_coverage": 0.1326530612244898,
+    "supported_count": 80,
+    "unsupported_by_label": {
+      "SAFE": 7,
+      "CWE-89": 3,
+      "CWE-78": 8
+    },
+    "inconclusive_by_label": {
+      "SAFE": 33,
+      "CWE-78": 14,
+      "CWE-89": 20
+    },
+    "duplicates_in_training": 0
+  },
+  "predictions": [
+    {
+      "id": "GHSA_CWE78_0001_702d87e618e4c450:after",
+      "split": "train",
+      "group": "yt-dlp/yt-dlp@ff07792676f404ffff6ee61b5638c9dc1a33a37a",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "7f3db3af0e70b9aa5877f7e08be1fff87909689382b226fe17fa2f7ce2ba803e"
+    },
+    {
+      "id": "GHSA_CWE78_0001_702d87e618e4c450:before",
+      "split": "train",
+      "group": "yt-dlp/yt-dlp@ff07792676f404ffff6ee61b5638c9dc1a33a37a",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "06979653934860f45a363de2bb17bc9e481160966eff01b66caf181b1a5502eb"
+    },
+    {
+      "id": "GHSA_CWE89_0001_1639324288f79876_AFTER_CHUNK_001",
+      "split": "train",
+      "group": "parsl/parsl@013a928461e70f38a33258bd525a351ed828e974",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "8fb978769fe7dd49b27a864f62fb45e6344521ef2608d16c0ab198066550012f"
+    },
+    {
+      "id": "GHSA_CWE89_0001_1639324288f79876_BEFORE_CHUNK_001",
+      "split": "train",
+      "group": "parsl/parsl@013a928461e70f38a33258bd525a351ed828e974",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "4552e507a3b11c136f46a812c1c8875e24c62d57f8d0d31689343b910e83b7c4"
+    },
+    {
+      "id": "GHSA_CWE89_0001_808f31b2334dfb58:after",
+      "split": "train",
+      "group": "pyload/pyload@134edcdf6e2a10c393743c254da3d9d90b74258f",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "409eeb6c0d71f917492def904619533745ef719e3bb6c767df39cb5ef8b8df88"
+    },
+    {
+      "id": "GHSA_CWE89_0001_808f31b2334dfb58:before",
+      "split": "train",
+      "group": "pyload/pyload@134edcdf6e2a10c393743c254da3d9d90b74258f",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "12212f9428b0b42a1234d1bf5174b333b70766740df8e92396c82982fa0e8ec1"
+    },
+    {
+      "id": "GHSA_CWE89_0001_8a40dd38f28fd2f2:after",
+      "split": "train",
+      "group": "scitokens/scitokens@3dba108853f2f4a6c0f2325c03779bf083c41cf2",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "77478ea16f2b8fd37a470ea2b8af6cd9f086b7de305a4b94e33b35710ead70c0"
+    },
+    {
+      "id": "GHSA_CWE89_0001_8a40dd38f28fd2f2:before",
+      "split": "train",
+      "group": "scitokens/scitokens@3dba108853f2f4a6c0f2325c03779bf083c41cf2",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "bc277c0fe6e14da8fd193d4d43c176e477c7473e2a531fcf4afa47eca88e3107"
+    },
+    {
+      "id": "GHSA_CWE89_0002_28fce66a93221afc:after",
+      "split": "train",
+      "group": "scitokens/scitokens@3dba108853f2f4a6c0f2325c03779bf083c41cf2",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "1e609b28e20bd7e9329874814c622454e192349bd1056750392ab24763b49238"
+    },
+    {
+      "id": "GHSA_CWE89_0002_28fce66a93221afc:before",
+      "split": "train",
+      "group": "scitokens/scitokens@3dba108853f2f4a6c0f2325c03779bf083c41cf2",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "b13594eab380ca675a366bf4c34fe76da8b952d36018908c53037b9cb5a56a5f"
+    },
+    {
+      "id": "GHSA_CWE89_0002_73246e6c65286277_AFTER_CHUNK_001",
+      "split": "train",
+      "group": "parsl/parsl@013a928461e70f38a33258bd525a351ed828e974",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "c70b98827ab1f1ac99ddd8a589b66ccd1e28572d40424f1a82bc4be6890810b8"
+    },
+    {
+      "id": "GHSA_CWE89_0002_73246e6c65286277_BEFORE_CHUNK_001",
+      "split": "train",
+      "group": "parsl/parsl@013a928461e70f38a33258bd525a351ed828e974",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "2542dcebbfa42f88dec9896fb9e42f42c8ba0836d0c65d918ddd7bda255a2b26"
+    },
+    {
+      "id": "PYVUL_CWE78_000010:before",
+      "split": "train",
+      "group": "paddlepaddle/paddle@5ed9478fdef96a06eeec9093f9e768c97b094af3",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "de9ef058054a53a3efb376a5788d0b7bf7a8faaaf3d58b1ba8ec48b002ac0054"
+    },
+    {
+      "id": "PYVUL_CWE78_000013:after",
+      "split": "train",
+      "group": "yt-dlp/yt-dlp@de015e930747165dbb8fcd360f8775fd973b7d6e",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "947bafff1e5a7dd7e30249c183e6f765612ce9d603eab6180cfc4ea54dc4f74e"
+    },
+    {
+      "id": "PYVUL_CWE78_000013:before",
+      "split": "train",
+      "group": "yt-dlp/yt-dlp@de015e930747165dbb8fcd360f8775fd973b7d6e",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "b8c0117962013a9278a2e68f1e605a14c73992b92cf01ca5a914aa80b71e681a"
+    },
+    {
+      "id": "PYVUL_CWE78_000014:after",
+      "split": "train",
+      "group": "yt-dlp/yt-dlp@de015e930747165dbb8fcd360f8775fd973b7d6e",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "058251cfa1acf405ef350f77603c16b5fdcbe25829428c8175cad8210f199c85"
+    },
+    {
+      "id": "PYVUL_CWE78_000014:before",
+      "split": "train",
+      "group": "yt-dlp/yt-dlp@de015e930747165dbb8fcd360f8775fd973b7d6e",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "9943ee0d8626ea64a63f283e7b4ac4dbd6f16175ae9b0ccf6b6c1a22509f5821"
+    },
+    {
+      "id": "PYVUL_CWE78_000015:after",
+      "split": "train",
+      "group": "langchain-ai/langchain@a2f191a32229256dd41deadf97786fe41ce04cbb",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "0392d6837c228c4516360b43002b4c1e284c4db011a0396a81a00b55ba99f16a"
+    },
+    {
+      "id": "PYVUL_CWE78_000015:before",
+      "split": "train",
+      "group": "langchain-ai/langchain@a2f191a32229256dd41deadf97786fe41ce04cbb",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "65c00df0197c6a2e6ec771a00b66b3e75991456af4fd64a08459b72426f9d81b"
+    },
+    {
+      "id": "PYVUL_CWE78_000016:after",
+      "split": "train",
+      "group": "abilian/abilian-devtools@9d71b0d3b6b467589d58aacc932ca3dc7e524ce2",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 1,
+      "ast": 1,
+      "hybrid_status": "completed",
+      "hybrid_positive": true,
+      "duplicate_in_training": false,
+      "source_sha256": "15d0b0c90fae02c8bfc7fa0af57a9f3aad03a7b97a2e2d51d7f9774ac8c717a2"
+    },
+    {
+      "id": "PYVUL_CWE78_000016:before",
+      "split": "train",
+      "group": "abilian/abilian-devtools@9d71b0d3b6b467589d58aacc932ca3dc7e524ce2",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 1,
+      "ast": 1,
+      "hybrid_status": "completed",
+      "hybrid_positive": true,
+      "duplicate_in_training": false,
+      "source_sha256": "e509be2f570fb16ecfae5e1c47fa5dcb958b8ca1b91b3476e6620bd4708291f1"
+    },
+    {
+      "id": "PYVUL_CWE78_000017:after",
+      "split": "train",
+      "group": "abilian/abilian-devtools@9d71b0d3b6b467589d58aacc932ca3dc7e524ce2",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "2b82c9a22e40aec2cbcaf056d5373abb79224bca7f3768aec99b3c16bb487801"
+    },
+    {
+      "id": "PYVUL_CWE78_000017:before",
+      "split": "train",
+      "group": "abilian/abilian-devtools@9d71b0d3b6b467589d58aacc932ca3dc7e524ce2",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "e768a9c6c83abcadaa51643753af2172c43dcdbd95cf230f53c574b47a4177af"
+    },
+    {
+      "id": "PYVUL_CWE78_000023_AFTER_CHUNK_001",
+      "split": "train",
+      "group": "pgadmin-org/pgadmin4@35f05e49b3632a0a674b9b36535a7fe2d93dd0c2",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "fad27318fd67d4d9619fadd4159d004f7e21060adefe4418138145eb83803d03"
+    },
+    {
+      "id": "PYVUL_CWE78_000023_BEFORE_CHUNK_001",
+      "split": "train",
+      "group": "pgadmin-org/pgadmin4@35f05e49b3632a0a674b9b36535a7fe2d93dd0c2",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "800a87111badd512442770291ab276aa4bfccdef49add42aafc176e0f6e60432"
+    },
+    {
+      "id": "PYVUL_CWE78_000023_BEFORE_CHUNK_002",
+      "split": "train",
+      "group": "pgadmin-org/pgadmin4@35f05e49b3632a0a674b9b36535a7fe2d93dd0c2",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "4b18fd856e381baa5df69de5d2de7ad8c39ebde17cc906b397c5734364b4ebe5"
+    },
+    {
+      "id": "PYVUL_CWE78_000027_AFTER_CHUNK_001",
+      "split": "train",
+      "group": "mlflow/mlflow@6dde93758d42455cb90ef324407919ed67668b9b",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "c70ffeb354a23ce8ed39b57db883745ce0c7031ba103994386fb290609356b18"
+    },
+    {
+      "id": "PYVUL_CWE78_000027_AFTER_CHUNK_002",
+      "split": "train",
+      "group": "mlflow/mlflow@6dde93758d42455cb90ef324407919ed67668b9b",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "bb0e2981937eed30a98be610904d8a1a4980926d57510a50e9151c09d315bcbe"
+    },
+    {
+      "id": "PYVUL_CWE78_000027_BEFORE_CHUNK_001",
+      "split": "train",
+      "group": "mlflow/mlflow@6dde93758d42455cb90ef324407919ed67668b9b",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "384dd1b9b11e26e710c2e3cdb5c7f8109eb30ebb7d3bf66b0727f63b22adf108"
+    },
+    {
+      "id": "PYVUL_CWE78_000027_BEFORE_CHUNK_002",
+      "split": "train",
+      "group": "mlflow/mlflow@6dde93758d42455cb90ef324407919ed67668b9b",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "ff0c45c266a77658828347cf8323be959a39985411a2e15566a89c7f7724ba65"
+    },
+    {
+      "id": "PYVUL_CWE78_000028_AFTER_CHUNK_001",
+      "split": "train",
+      "group": "mlflow/mlflow@6dde93758d42455cb90ef324407919ed67668b9b",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "3216fd693610bd26631301f551ef986e46c519289595e33e633656dba4dd3649"
+    },
+    {
+      "id": "PYVUL_CWE78_000028_AFTER_CHUNK_002",
+      "split": "train",
+      "group": "mlflow/mlflow@6dde93758d42455cb90ef324407919ed67668b9b",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "da7278a1f02fb8dd20c34550a53ec564ef33136e57adcb9809e29f8d47a34e38"
+    },
+    {
+      "id": "PYVUL_CWE78_000028_BEFORE_CHUNK_001",
+      "split": "train",
+      "group": "mlflow/mlflow@6dde93758d42455cb90ef324407919ed67668b9b",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "67f6ad0f79fda436456caaefb8e846ac9ad445fff9f368e752fc25f441fab3cf"
+    },
+    {
+      "id": "PYVUL_CWE78_000028_BEFORE_CHUNK_002",
+      "split": "train",
+      "group": "mlflow/mlflow@6dde93758d42455cb90ef324407919ed67668b9b",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "431b9d569e776d9ddc6584df18a17380a0f2da4660828a0518e2427653653dde"
+    },
+    {
+      "id": "PYVUL_CWE78_000029:after",
+      "split": "train",
+      "group": "ray-project/ray@193ff8c80067aed4037755cc10f15eb6986dfe95",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "4b11b6455a1c2087f961cebda71944b66e45efc6ef3b3df8a1fd0c9fe521f0c4"
+    },
+    {
+      "id": "PYVUL_CWE78_000029:before",
+      "split": "train",
+      "group": "ray-project/ray@193ff8c80067aed4037755cc10f15eb6986dfe95",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "529220ac9b1f7ebd55f92076a4f040df0752ebef37d1ecf915796718b5a55c85"
+    },
+    {
+      "id": "PYVUL_CWE78_000030_AFTER_CHUNK_001",
+      "split": "train",
+      "group": "ray-project/ray@193ff8c80067aed4037755cc10f15eb6986dfe95",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "ff9672a5ce697d27aa410a1b4685d3dd02ca13e30d8b91c6e8403c9a38e8a787"
+    },
+    {
+      "id": "PYVUL_CWE78_000030_AFTER_CHUNK_002",
+      "split": "train",
+      "group": "ray-project/ray@193ff8c80067aed4037755cc10f15eb6986dfe95",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "c6a3f4cf189854a0d7363bee3ae1967618815141cd25b42baa0b19384c9ec893"
+    },
+    {
+      "id": "PYVUL_CWE78_000030_BEFORE_CHUNK_001",
+      "split": "train",
+      "group": "ray-project/ray@193ff8c80067aed4037755cc10f15eb6986dfe95",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "63f14206189f2b55f90b903611231333eae8a603d63e249fc893724140b771fa"
+    },
+    {
+      "id": "PYVUL_CWE78_000030_BEFORE_CHUNK_002",
+      "split": "train",
+      "group": "ray-project/ray@193ff8c80067aed4037755cc10f15eb6986dfe95",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "0a4e322a15f8cf25b1d1d7d8838a2230ce1063a55d2ccb0e9914fa6d61642896"
+    },
+    {
+      "id": "PYVUL_CWE78_000031:after",
+      "split": "train",
+      "group": "ray-project/ray@193ff8c80067aed4037755cc10f15eb6986dfe95",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "b859be20a4c2ef1f2a00000c8d3f6daff2885e944ce6637a7fe463571af6e2c6"
+    },
+    {
+      "id": "PYVUL_CWE78_000031:before",
+      "split": "train",
+      "group": "ray-project/ray@193ff8c80067aed4037755cc10f15eb6986dfe95",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "82faa90fc44eed1ac05ddbc99d211443d66ab4043624021b7b314b2a39681855"
+    },
+    {
+      "id": "PYVUL_CWE78_000032_AFTER_CHUNK_001",
+      "split": "train",
+      "group": "huggingface/transformers@2272ab57a99bcac972b5252b87c31e24d0b25538",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "e987b62b8c987c37748d9d66176c6bcdb7a5e6578f51869844f81861df38e7fe"
+    },
+    {
+      "id": "PYVUL_CWE78_000032_AFTER_CHUNK_002",
+      "split": "train",
+      "group": "huggingface/transformers@2272ab57a99bcac972b5252b87c31e24d0b25538",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "e0ff30912e8f83f4d1aa3b4d5ffd39b4f03f12a2989b03fb23949ae4ccf9bdfb"
+    },
+    {
+      "id": "PYVUL_CWE78_000032_BEFORE_CHUNK_001",
+      "split": "train",
+      "group": "huggingface/transformers@2272ab57a99bcac972b5252b87c31e24d0b25538",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "24cb1bb399549a71bb2cfd1c22ec552b38f491ee6f4e0c4fe370536c3a8136c1"
+    },
+    {
+      "id": "PYVUL_CWE78_000032_BEFORE_CHUNK_002",
+      "split": "train",
+      "group": "huggingface/transformers@2272ab57a99bcac972b5252b87c31e24d0b25538",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "5876d7e8651be74424e261d642840227d2faf3eaca006f7b45f2f3622ffeac1a"
+    },
+    {
+      "id": "PYVUL_CWE89_000014_AFTER_CHUNK_001",
+      "split": "train",
+      "group": "django/django@0bd57a879a0d54920bb9038a732645fb917040e9",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "c36cc71b1f5dc202ef4b53057d88d120898c29c9aa8964e54d3da31fc2712815"
+    },
+    {
+      "id": "PYVUL_CWE89_000014_BEFORE_CHUNK_001",
+      "split": "train",
+      "group": "django/django@0bd57a879a0d54920bb9038a732645fb917040e9",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "58342fc78f2d5a1a16cd10ce4f1021b8c5dad147a2a04000f96db33b190b9592"
+    },
+    {
+      "id": "PYVUL_CWE89_000017:after",
+      "split": "train",
+      "group": "django/django@001b0634cd309e372edb6d7d95d083d02b8e37bd",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "c84bc82fa8caaf92ba66aaa560c9baca7fbb4b3b6a7fe13e3389009f01f9bf36"
+    },
+    {
+      "id": "PYVUL_CWE89_000017:before",
+      "split": "train",
+      "group": "django/django@001b0634cd309e372edb6d7d95d083d02b8e37bd",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "84823ba11146a59126538a75fb577c594347b6a309922dc540bcc89ae37f758f"
+    },
+    {
+      "id": "PYVUL_CWE89_000018:before",
+      "split": "train",
+      "group": "apache/superset@1d403dab9822a8cee6108669c53e53fad881c751",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "ce2e0757e31497c36619acc0f977a563bc57e5cef608098e9a16aed08ca54c4e"
+    },
+    {
+      "id": "PYVUL_CWE89_000019:after",
+      "split": "train",
+      "group": "apache/superset@1d403dab9822a8cee6108669c53e53fad881c751",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "0d75c6940b14cbe71062fdc708bd2a5f64af5baa3aa454b789b0f15501175ed0"
+    },
+    {
+      "id": "PYVUL_CWE89_000019:before",
+      "split": "train",
+      "group": "apache/superset@1d403dab9822a8cee6108669c53e53fad881c751",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "19172c07ba83811d214e379998a1eaba5cad3a0682f5ea8ff297c341be721f32"
+    },
+    {
+      "id": "PYVUL_CWE89_000020:before",
+      "split": "train",
+      "group": "apache/superset@1d403dab9822a8cee6108669c53e53fad881c751",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "843cf31ef9cf4848cc34437a3ee9fde7f84d4275b138011aa606e9e6cbc31cf4"
+    },
+    {
+      "id": "PYVUL_CWE89_000024_AFTER_CHUNK_001",
+      "split": "train",
+      "group": "blue-yonder/postgraas_server@7cd8d016edc74a78af0d81c948bfafbcc93c937c",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "completed",
+      "hybrid_positive": false,
+      "duplicate_in_training": false,
+      "source_sha256": "fc5db49e57f5d2a112bbcf9835ffa820336f11003ccf4b889636650172c91863"
+    },
+    {
+      "id": "PYVUL_CWE89_000024_AFTER_CHUNK_002",
+      "split": "train",
+      "group": "blue-yonder/postgraas_server@7cd8d016edc74a78af0d81c948bfafbcc93c937c",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "cf71f8863c41148039abae9b9b1e0f9b4c7f113c512361d5a66ca2b732bd9cb9"
+    },
+    {
+      "id": "PYVUL_CWE89_000024_BEFORE_CHUNK_001",
+      "split": "train",
+      "group": "blue-yonder/postgraas_server@7cd8d016edc74a78af0d81c948bfafbcc93c937c",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 0,
+      "ast": 1,
+      "hybrid_status": "completed",
+      "hybrid_positive": true,
+      "duplicate_in_training": false,
+      "source_sha256": "4c5ca21d36615b714a0ed1aa242a00be5ad2d708959f2f58c3706152ac35748f"
+    },
+    {
+      "id": "PYVUL_CWE89_000024_BEFORE_CHUNK_002",
+      "split": "train",
+      "group": "blue-yonder/postgraas_server@7cd8d016edc74a78af0d81c948bfafbcc93c937c",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": null,
+      "ast": 0,
+      "hybrid_status": "unsupported",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "575e1fed1c96eb5f86ccdc15b1cb29364e9db8c162576a4c8075ed490fb7195e"
+    },
+    {
+      "id": "PYVUL_CWE89_000025:after",
+      "split": "train",
+      "group": "blue-yonder/postgraas_server@7cd8d016edc74a78af0d81c948bfafbcc93c937c",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "97086bb3f5845f9f6a77eb164965508d0bcad15c0a48e757244cea9a0bf2aa0d"
+    },
+    {
+      "id": "PYVUL_CWE89_000025:before",
+      "split": "train",
+      "group": "blue-yonder/postgraas_server@7cd8d016edc74a78af0d81c948bfafbcc93c937c",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 0,
+      "ast": 1,
+      "hybrid_status": "completed",
+      "hybrid_positive": true,
+      "duplicate_in_training": false,
+      "source_sha256": "8eb80acbabac971fed7778e7528c7dd96bcad27fbc6e65234de7e59d70302c11"
+    },
+    {
+      "id": "PYVUL_CWE89_000028:after",
+      "split": "train",
+      "group": "django/django@4f5b58f5cd3c57fee9972ab074f8dc6895d8f387",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "4f7377b79787ca6b8908a0429c484e7ee9efbab9eb9f5195b9ec8c6e6d0fd630"
+    },
+    {
+      "id": "PYVUL_CWE89_000028:before",
+      "split": "train",
+      "group": "django/django@4f5b58f5cd3c57fee9972ab074f8dc6895d8f387",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "3baa67831eecdc51f85155ff13d76277cc005b24bff24f21bef12cebe40d95e3"
+    },
+    {
+      "id": "PYVUL_CWE89_000029:after",
+      "split": "train",
+      "group": "django/django@4f5b58f5cd3c57fee9972ab074f8dc6895d8f387",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "9a856670669a7d91244b176d7366483bfeb4e2e7256f9fb16f9617f5c6355b7e"
+    },
+    {
+      "id": "PYVUL_CWE89_000029:before",
+      "split": "train",
+      "group": "django/django@4f5b58f5cd3c57fee9972ab074f8dc6895d8f387",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "02245017da44bf345052f2b724087aebae9aac44eceac90d24d4874839f39a3e"
+    },
+    {
+      "id": "PYVUL_CWE89_000034_AFTER_CHUNK_001",
+      "split": "train",
+      "group": "rtxteam/rtx@fa2797e656e3dba18f990a2db1f0f029d41f1921",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "2d7d7ff88fb2c6baf259679ebc4e6ff51a76fa159f7520c06bd79d21c8cd7f78"
+    },
+    {
+      "id": "PYVUL_CWE89_000034_BEFORE_CHUNK_001",
+      "split": "train",
+      "group": "rtxteam/rtx@fa2797e656e3dba18f990a2db1f0f029d41f1921",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "2da16e9f7a5abc70572ffc33849241afcf1efaeba1b18280727a34324a438e4e"
+    },
+    {
+      "id": "PYVUL_CWE89_000035:after",
+      "split": "train",
+      "group": "openadaptai/openadapt@9dc1850918e81648b9885dd8a1be836d5e8d95ef",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "095ab7354880bd809b1815da0f4ae11f1ec86469db2c5f32cdd85121917686fd"
+    },
+    {
+      "id": "PYVUL_CWE89_000035:before",
+      "split": "train",
+      "group": "openadaptai/openadapt@9dc1850918e81648b9885dd8a1be836d5e8d95ef",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "ac894b288360f15d6e69cce99cc791604c868ba5fa74445464d1ce941c287c9e"
+    },
+    {
+      "id": "GHSA_CWE78_0001_30b8d6bd63167f39:after",
+      "split": "validation",
+      "group": "modoboa/modoboa@27a7aa133d3608fe8c25ae39125d1012c333cbfa",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 1,
+      "hybrid_status": "completed",
+      "hybrid_positive": true,
+      "duplicate_in_training": false,
+      "source_sha256": "e56a929a5433d1983307b4b99eb3f3ebea8696244d70d5b1d8a061ae3ec54b08"
+    },
+    {
+      "id": "GHSA_CWE78_0001_30b8d6bd63167f39:before",
+      "split": "validation",
+      "group": "modoboa/modoboa@27a7aa133d3608fe8c25ae39125d1012c333cbfa",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 0,
+      "ast": 1,
+      "hybrid_status": "completed",
+      "hybrid_positive": true,
+      "duplicate_in_training": false,
+      "source_sha256": "67ed4f352fb933d6e14345ee81e259acee69e7eff2d26425b57c96df6778b495"
+    },
+    {
+      "id": "GHSA_CWE78_0001_576efe4116b2885b:after",
+      "split": "validation",
+      "group": "python-pillow/pillow@8404ea5fe5df40fc34aa1e51403dd6fce0778b8a",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "a1dfdf5e15c4e3dae18231c5945b6a8652024ecfdd047ddd8412d20fc40fb363"
+    },
+    {
+      "id": "GHSA_CWE78_0001_576efe4116b2885b:before",
+      "split": "validation",
+      "group": "python-pillow/pillow@8404ea5fe5df40fc34aa1e51403dd6fce0778b8a",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "00d9105e22c01797a8ba670645ac621be26737857675bc605c8dad5521595fd0"
+    },
+    {
+      "id": "GHSA_CWE78_0001_7e12474f9395c42e:after",
+      "split": "validation",
+      "group": "ansys/pyansys-geometry@f82346b9432b06532e84f3278125f5879b4e9f3f",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 1,
+      "hybrid_status": "completed",
+      "hybrid_positive": true,
+      "duplicate_in_training": false,
+      "source_sha256": "82e810eab1d7761eabac07351c7e5e2d50f2281142c10723f8ba391064eb4b9e"
+    },
+    {
+      "id": "GHSA_CWE78_0001_7e12474f9395c42e:before",
+      "split": "validation",
+      "group": "ansys/pyansys-geometry@f82346b9432b06532e84f3278125f5879b4e9f3f",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 0,
+      "ast": 1,
+      "hybrid_status": "completed",
+      "hybrid_positive": true,
+      "duplicate_in_training": false,
+      "source_sha256": "70a920e87514065b89895e296d4e9c3ca6025613f02422ec847560d3bcf63f0c"
+    },
+    {
+      "id": "GHSA_CWE78_0001_e1a8a41a800f8701_AFTER_CHUNK_001",
+      "split": "validation",
+      "group": "octoprint/octoprint@c3a940962f4658a8e035a00388781b1cbd768841",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "b81cc17b0a4b1bfe2e79895cf8bd6e0d7ffd1f51d23da4c527afb396871bb776"
+    },
+    {
+      "id": "GHSA_CWE78_0001_e1a8a41a800f8701_BEFORE_CHUNK_001",
+      "split": "validation",
+      "group": "octoprint/octoprint@c3a940962f4658a8e035a00388781b1cbd768841",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "4ea91979c8249658ad13b354706e2973bdddb799d87a1c94c38f1aec0dddf8d1"
+    },
+    {
+      "id": "PYVUL_CWE89_000003:after",
+      "split": "validation",
+      "group": "django/django@5f0829a27e85d89ad8c433f5c6a7a7d17c9e9292",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "3d2844e4df8d3dd17ac002f1a60f28fa2cbf419fd1e734c5b02d4700f1ae4de9"
+    },
+    {
+      "id": "PYVUL_CWE89_000003:before",
+      "split": "validation",
+      "group": "django/django@5f0829a27e85d89ad8c433f5c6a7a7d17c9e9292",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "060c2b0ffb4f0c1d98180ddb97287d602ff8c90039e6dd214c4d7787a7ca97fc"
+    },
+    {
+      "id": "PYVUL_CWE89_000016:after",
+      "split": "validation",
+      "group": "django/django@eb31d845323618d688ad429479c6dda973056136",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "f6cd092570966306fe36cdcd0638e2ca6956e4d91ea57b00a1f8b3c97b4529b8"
+    },
+    {
+      "id": "PYVUL_CWE89_000016:before",
+      "split": "validation",
+      "group": "django/django@eb31d845323618d688ad429479c6dda973056136",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "4b5985a411ec413e872588a1fb4d588fcb9b8de837c3e91002be31fd3a01f55d"
+    },
+    {
+      "id": "PYVUL_CWE89_000022:before",
+      "split": "validation",
+      "group": "apache/superset@34101594e284ab3acce692f41aff7759ccb4bf1d",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 1,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "973f0a49f8190e68247c88b94a57c0568302aa0951d75617467fe8376b554b13"
+    },
+    {
+      "id": "PYVUL_CWE89_000023:after",
+      "split": "validation",
+      "group": "apache/superset@34101594e284ab3acce692f41aff7759ccb4bf1d",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "496c7613b29ff6840c32b4be6e40cae427a8bd361f51aae58e83b45a74d1d5b0"
+    },
+    {
+      "id": "PYVUL_CWE89_000023:before",
+      "split": "validation",
+      "group": "apache/superset@34101594e284ab3acce692f41aff7759ccb4bf1d",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "128386c251bae4c4d20d00be4e6f14a7075965bebf6b6482d36bb98d3f745fa1"
+    },
+    {
+      "id": "GHSA_CWE78_0001_dafadd70c98845a3:after",
+      "split": "test",
+      "group": "mlflow/mlflow@202fac4c83ccc8544c087c142b80196d0e60695c",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "2d50ff4a0053e879dae8f06c88c3076a77a838f902a9c008b1f4444e2b76097c"
+    },
+    {
+      "id": "GHSA_CWE78_0001_dafadd70c98845a3:before",
+      "split": "test",
+      "group": "mlflow/mlflow@202fac4c83ccc8544c087c142b80196d0e60695c",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "d2d5ccf848e6483fe2f061d794cbd31f6b7af6daeceb10fe885ac1bf31037047"
+    },
+    {
+      "id": "GHSA_CWE89_0001_9fbcd75a56a307c7:after",
+      "split": "test",
+      "group": "nicolargo/glances@39161f0d6fd723d83f534b48f24cdca722573336",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "0de25f17add7ae21a205f0fd5537c9ffabd2d407c7bc63c60108126d7e799855"
+    },
+    {
+      "id": "GHSA_CWE89_0001_9fbcd75a56a307c7:before",
+      "split": "test",
+      "group": "nicolargo/glances@39161f0d6fd723d83f534b48f24cdca722573336",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "f36e03320b875b86b7a42d03f9ec9e5cf9ae00e2b0d42713f88f337e9f9b600f"
+    },
+    {
+      "id": "PYVUL_CWE78_000005:after",
+      "split": "test",
+      "group": "tensorflow/tensorflow@8b202f08d52e8206af2bdb2112a62fafbc546ec7",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 1,
+      "hybrid_status": "completed",
+      "hybrid_positive": true,
+      "duplicate_in_training": false,
+      "source_sha256": "fd9ffd7b8dd17741202b93a74cd2b94dadd23632a1335a2847f0dd0cb1f7d6a7"
+    },
+    {
+      "id": "PYVUL_CWE78_000005:before",
+      "split": "test",
+      "group": "tensorflow/tensorflow@8b202f08d52e8206af2bdb2112a62fafbc546ec7",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 0,
+      "ast": 1,
+      "hybrid_status": "completed",
+      "hybrid_positive": true,
+      "duplicate_in_training": false,
+      "source_sha256": "262d750dad8c6697541210ac962c5f4823176c07a59cc9a8405c3dda107f14ae"
+    },
+    {
+      "id": "PYVUL_CWE78_000008:after",
+      "split": "test",
+      "group": "jupyterhub/binderhub@195caac172690456dcdc8cc7a6ca50e05abf8182",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "eea30ce52bd312a5e3aad2aa1d4b664af805d8ebded41ab5ed599cf9a7e006d6"
+    },
+    {
+      "id": "PYVUL_CWE78_000008:before",
+      "split": "test",
+      "group": "jupyterhub/binderhub@195caac172690456dcdc8cc7a6ca50e05abf8182",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "10a54dcb2feb56c93e4f801206f6f70706b9f1d50d9efe3e283ba4c41bc9d9a8"
+    },
+    {
+      "id": "PYVUL_CWE78_000009:after",
+      "split": "test",
+      "group": "paddlepaddle/paddle@c5f6862d118d7d69210f0e73bea1b055f5f21f2b",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 1,
+      "hybrid_status": "completed",
+      "hybrid_positive": true,
+      "duplicate_in_training": false,
+      "source_sha256": "7241f3027ecbb5a4cd5896554de48a76647febdd49e1c5a6b8daaed361266954"
+    },
+    {
+      "id": "PYVUL_CWE78_000009:before",
+      "split": "test",
+      "group": "paddlepaddle/paddle@c5f6862d118d7d69210f0e73bea1b055f5f21f2b",
+      "cwes": [
+        "CWE-78"
+      ],
+      "label": "CWE-78",
+      "raw_ml": 0,
+      "ast": 1,
+      "hybrid_status": "completed",
+      "hybrid_positive": true,
+      "duplicate_in_training": false,
+      "source_sha256": "ab3d19d89d9f6ad54ffb44946c61b0bcd2312bd934eefcbf1a509fc4dd84e320"
+    },
+    {
+      "id": "PYVUL_CWE89_000002:before",
+      "split": "test",
+      "group": "django/django@5e2f4ddf2940704a26a4ac782b851989668d74db",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "61e05a3894760398ec42cad87f3b2b3b86b94253cd0a02f8aed64e14852b940a"
+    },
+    {
+      "id": "PYVUL_CWE89_000006:after",
+      "split": "test",
+      "group": "django/django@6723a26e59b0b5429a0c5873941e01a2e1bdbb81",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "5bcf18d837f5178a69d58d86292abf1e74aa47bf679547f304b796ace269db74"
+    },
+    {
+      "id": "PYVUL_CWE89_000006:before",
+      "split": "test",
+      "group": "django/django@6723a26e59b0b5429a0c5873941e01a2e1bdbb81",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "c26e9449074f07a72901e440e1e62c4641082e43c15cea49db23d53a04899581"
+    },
+    {
+      "id": "PYVUL_CWE89_000010:after",
+      "split": "test",
+      "group": "django/django@29a6c98b4c13af82064f993f0acc6e8fafa4d3f5",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "SAFE",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "16f20428f36b75a9ef27c47db860cbc69eda920f297a58c608233805ecd610d3"
+    },
+    {
+      "id": "PYVUL_CWE89_000010:before",
+      "split": "test",
+      "group": "django/django@29a6c98b4c13af82064f993f0acc6e8fafa4d3f5",
+      "cwes": [
+        "CWE-89"
+      ],
+      "label": "CWE-89",
+      "raw_ml": 0,
+      "ast": 0,
+      "hybrid_status": "inconclusive",
+      "hybrid_positive": null,
+      "duplicate_in_training": false,
+      "source_sha256": "dbccfb5b3dd507d348d8a0885dc037eb94561d18541ac2cada9aa3ea3afbfe29"
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "exploratory": true,
+  "post_hoc": true,
+  "note": "Both external sources already inspected. This is not independent model selection.",
+  "owasp_sha256": "ff1e8fecc04323b4d34f2452d176871654b1c4c0382839451594a4988051d379",
+  "pyvul_train_supported": 50,
+  "holdout_counts": {
+    "OWASP_test": 53,
+    "PyVul_validation": 15,
+    "PyVul_test": 15,
+    "CodeDNA": 21
+  },
+  "candidates": [
+    {
+      "representation": "word",
+      "mixed_training": false,
+      "training_examples": 401,
+      "metrics": {
+        "OWASP_test": {
+          "examples": 53,
+          "precision": 1.0,
+          "recall": 0.95,
+          "f1_positive": 0.9743589743589743,
+          "macro_f1": 0.9797168006123229,
+          "balanced_accuracy": 0.975,
+          "accuracy": 0.9811320754716981,
+          "confusion": {
+            "tn": 33,
+            "fp": 0,
+            "fn": 1,
+            "tp": 19
+          }
+        },
+        "PyVul_validation": {
+          "examples": 15,
+          "precision": 0.75,
+          "recall": 0.375,
+          "f1_positive": 0.5,
+          "macro_f1": 0.5833333333333333,
+          "balanced_accuracy": 0.6160714285714286,
+          "accuracy": 0.6,
+          "confusion": {
+            "tn": 6,
+            "fp": 1,
+            "fn": 5,
+            "tp": 3
+          }
+        },
+        "PyVul_test": {
+          "examples": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_positive": 0.0,
+          "macro_f1": 0.3181818181818182,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.4666666666666667,
+          "confusion": {
+            "tn": 7,
+            "fp": 0,
+            "fn": 8,
+            "tp": 0
+          }
+        },
+        "CodeDNA": {
+          "examples": 21,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_positive": 0.0,
+          "macro_f1": 0.36363636363636365,
+          "balanced_accuracy": 0.5,
+          "accuracy": 0.5714285714285714,
+          "confusion": {
+            "tn": 12,
+            "fp": 0,
+            "fn": 9,
+            "tp": 0
+          }
+        }
+      }
+    },
+    {
+      "representation": "word",
+      "mixed_training": true,
+      "training_examples": 451,
+      "metrics": {
+        "OWASP_test": {
+          "examples": 53,
+          "precision": 0.95,
+          "recall": 0.95,
+          "f1_positive": 0.95,
+          "macro_f1": 0.9598484848484848,
+          "balanced_accuracy": 0.9598484848484848,
+          "accuracy": 0.9622641509433962,
+          "confusion": {
+            "tn": 32,
+            "fp": 1,
+            "fn": 1,
+            "tp": 19
+          }
+        },
+        "PyVul_validation": {
+          "examples": 15,
+          "precision": 0.6363636363636364,
+          "recall": 0.875,
+          "f1_positive": 0.7368421052631579,
+          "macro_f1": 0.6411483253588517,
+          "balanced_accuracy": 0.6517857142857143,
+          "accuracy": 0.6666666666666666,
+          "confusion": {
+            "tn": 3,
+            "fp": 4,
+            "fn": 1,
+            "tp": 7
+          }
+        },
+        "PyVul_test": {
+          "examples": 15,
+          "precision": 0.5,
+          "recall": 0.75,
+          "f1_positive": 0.6,
+          "macro_f1": 0.4,
+          "balanced_accuracy": 0.4464285714285714,
+          "accuracy": 0.4666666666666667,
+          "confusion": {
+            "tn": 1,
+            "fp": 6,
+            "fn": 2,
+            "tp": 6
+          }
+        },
+        "CodeDNA": {
+          "examples": 21,
+          "precision": 0.5,
+          "recall": 0.4444444444444444,
+          "f1_positive": 0.47058823529411764,
+          "macro_f1": 0.5552941176470588,
+          "balanced_accuracy": 0.5555555555555556,
+          "accuracy": 0.5714285714285714,
+          "confusion": {
+            "tn": 8,
+            "fp": 4,
+            "fn": 5,
+            "tp": 4
+          }
+        }
+      }
+    },
+    {
+      "representation": "char",
+      "mixed_training": false,
+      "training_examples": 401,
+      "metrics": {
+        "OWASP_test": {
+          "examples": 53,
+          "precision": 0.9047619047619048,
+          "recall": 0.95,
+          "f1_positive": 0.926829268292683,
+          "macro_f1": 0.9403377110694184,
+          "balanced_accuracy": 0.9446969696969697,
+          "accuracy": 0.9433962264150944,
+          "confusion": {
+            "tn": 31,
+            "fp": 2,
+            "fn": 1,
+            "tp": 19
+          }
+        },
+        "PyVul_validation": {
+          "examples": 15,
+          "precision": 0.5,
+          "recall": 0.375,
+          "f1_positive": 0.42857142857142855,
+          "macro_f1": 0.4642857142857143,
+          "balanced_accuracy": 0.4732142857142857,
+          "accuracy": 0.4666666666666667,
+          "confusion": {
+            "tn": 4,
+            "fp": 3,
+            "fn": 5,
+            "tp": 3
+          }
+        },
+        "PyVul_test": {
+          "examples": 15,
+          "precision": 0.5,
+          "recall": 0.25,
+          "f1_positive": 0.3333333333333333,
+          "macro_f1": 0.4444444444444444,
+          "balanced_accuracy": 0.48214285714285715,
+          "accuracy": 0.4666666666666667,
+          "confusion": {
+            "tn": 5,
+            "fp": 2,
+            "fn": 6,
+            "tp": 2
+          }
+        },
+        "CodeDNA": {
+          "examples": 21,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_positive": 0.0,
+          "macro_f1": 0.34375,
+          "balanced_accuracy": 0.4583333333333333,
+          "accuracy": 0.5238095238095238,
+          "confusion": {
+            "tn": 11,
+            "fp": 1,
+            "fn": 9,
+            "tp": 0
+          }
+        }
+      }
+    },
+    {
+      "representation": "char",
+      "mixed_training": true,
+      "training_examples": 451,
+      "metrics": {
+        "OWASP_test": {
+          "examples": 53,
+          "precision": 0.95,
+          "recall": 0.95,
+          "f1_positive": 0.95,
+          "macro_f1": 0.9598484848484848,
+          "balanced_accuracy": 0.9598484848484848,
+          "accuracy": 0.9622641509433962,
+          "confusion": {
+            "tn": 32,
+            "fp": 1,
+            "fn": 1,
+            "tp": 19
+          }
+        },
+        "PyVul_validation": {
+          "examples": 15,
+          "precision": 0.6153846153846154,
+          "recall": 1.0,
+          "f1_positive": 0.7619047619047619,
+          "macro_f1": 0.6031746031746031,
+          "balanced_accuracy": 0.6428571428571428,
+          "accuracy": 0.6666666666666666,
+          "confusion": {
+            "tn": 2,
+            "fp": 5,
+            "fn": 0,
+            "tp": 8
+          }
+        },
+        "PyVul_test": {
+          "examples": 15,
+          "precision": 0.45454545454545453,
+          "recall": 0.625,
+          "f1_positive": 0.5263157894736842,
+          "macro_f1": 0.354066985645933,
+          "balanced_accuracy": 0.3839285714285714,
+          "accuracy": 0.4,
+          "confusion": {
+            "tn": 1,
+            "fp": 6,
+            "fn": 3,
+            "tp": 5
+          }
+        },
+        "CodeDNA": {
+          "examples": 21,
+          "precision": 0.4666666666666667,
+          "recall": 0.7777777777777778,
+          "f1_positive": 0.5833333333333334,
+          "macro_f1": 0.5138888888888888,
+          "balanced_accuracy": 0.5555555555555556,
+          "accuracy": 0.5238095238095238,
+          "confusion": {
+            "tn": 4,
+            "fp": 8,
+            "fn": 2,
+            "tp": 7
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": "supervised-1",
+  "version": "supervised-2-domain-aware",
   "sklearn": "1.9.1",
   "selected": {
     "kind": "linearsvc",
@@ -487,5 +487,9 @@
   ],
   "test_used": false,
   "preprocessing_sha256": "5fdf939709acbb2c87a5fa49dc18ce312d0e1ca235bfb12b29ffce7275db5960",
-  "model_sha256": "c22a6b3dcd4bff531c1b81d3484309ae138564be1b4694e3b5c4f6b307690f64"
+  "model_sha256": "c22a6b3dcd4bff531c1b81d3484309ae138564be1b4694e3b5c4f6b307690f64",
+  "reference_sha256": "f433f4c446f1194e88dea9bd8bfc2a7e0451527fcebc21fa630ae2f06ebcdf51",
+  "reference_examples": 401,
+  "domain_threshold": 0.5,
+  "domain_note": "Exploratory threshold chosen after inspecting external examples; not independently validated."
 }
