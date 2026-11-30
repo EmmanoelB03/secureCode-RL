@@ -16,16 +16,20 @@ from backend.app.transformations.registry import applicable, CWES
 from training.baselines import RandomAgent, RuleBasedAgent
 
 
-def rollout(agent, records, max_steps=6, rewards=None):
-    env = SecureCodeEnv(records, max_steps=max_steps, rewards=rewards)
+def rollout(agent, records, max_steps=6, rewards=None, *, env_type=SecureCodeEnv):
+    env = env_type(records, max_steps=max_steps, rewards=rewards)
+    learned = isinstance(agent, QLearningAgent)
     episodes = []
     for i, row in enumerate(records):
         state, _ = env.reset(options={'index': i})
         total = 0
         unseen = 0
         while not env.done:
-            unseen += int(isinstance(agent,QLearningAgent) and agent.visits[state] == 0)
-            state, reward, _, _, _ = env.step(agent.act(state, deterministic=True))
+            if learned:
+                unseen += int(agent.visits[state] == 0)
+                state, reward, _, _, _ = env.step_with_qlearning(agent, state)
+            else:
+                state, reward, _, _, _ = env.step(agent.act(state, deterministic=True))
             total += reward
         treatable = bool(applicable(row['code']))
         episodes.append(dict(id=row.get('id'), cwe=row.get('cwe'), vulnerable=row.get('vulnerable'),

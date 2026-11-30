@@ -121,6 +121,11 @@ Os scripts de treinamento sobrescrevem artefatos das mesmas sementes. Para
 comparações com configurações novas, arquive primeiro `artifacts/`. Não ajuste
 transformações ou hiperparâmetros para melhorar os resultados deste holdout.
 
+Em **Experimentos**, o seletor de execução alterna entre a reavaliação com ações
+compatíveis e o histórico original. Para atualizar o painel após repetir o treino,
+a avaliação e os gráficos em uma cópia do projeto, execute na raiz do repositório
+`python -m scripts.export_dashboard_metrics /caminho/da/copia/artifacts/metrics`.
+
 Teste HTTP da aplicação compilada (execute na raiz, com o ambiente virtual ativo):
 
 ```bash
@@ -155,8 +160,10 @@ Checkpoint + métricas → FastAPI ← proxy SvelteKit ← navegador
 O estado discreto contém máscara dos alertas, contagem limitada, último resultado,
 passos disponíveis, validação pendente, status e máscara de aplicabilidade das três transformações. O schema 2 é
 incompatível com checkpoints v1; os checkpoints atuais foram retreinados.
-Não contém ID, CWE oficial nem rótulo. O agente aprendido seleciona ações por
-argmax da Q-Table, sem política de reparo codificada por regras.
+Não contém ID, CWE oficial nem rótulo. O agente usa a Q-Table para escolher entre
+as ações disponíveis. Uma correção exige dois passos para propor e validar a
+edição. Com uma edição pendente, o agente pode validar ou encerrar com `STOP`.
+O treino usa as mesmas restrições na exploração e na atualização de Bellman.
 
 ## Métricas e limitações
 
@@ -177,6 +184,21 @@ Testes SQLite usam somente um harness confiável em memória. Não inicie `app.p
 do benchmark nem instale suas dependências para executar este projeto.
 A aplicação entregue destina-se ao uso local; não inclui autenticação ou quotas
 para exposição pública.
+
+## Experimento de priorização de correções
+
+Com a API e o frontend ativos, abra **Priorização** no menu. Selecione uma
+combinação e uma semente para comparar as ações e os pontos validados.
+
+```bash
+python -m training.repair_priority
+```
+
+O experimento usa arquivos sintéticos com correções de cookies e aleatoriedade. O
+orçamento de dois passos permite propor e validar uma correção. A recompensa é
+proporcional ao número de pontos validados. O relatório JSON compara o Q-Learning
+com uma ordem fixa e com a regra que escolhe a correção de maior alcance. Os arquivos
+de teste incluem combinações de contagens vistas e inéditas para a política.
 
 ## Build local
 

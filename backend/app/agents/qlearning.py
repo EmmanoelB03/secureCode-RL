@@ -14,17 +14,19 @@ class QLearningAgent:
         self.seed = seed
         self.visits = np.zeros(states, dtype=np.int64)
 
-    def act(self, state, deterministic=False):
+    def act(self, state, deterministic=False, *, available_actions=None):
+        actions = np.arange(self.q.shape[1]) if available_actions is None else np.asarray(available_actions)
         if not deterministic and self.rng.random() < self.epsilon:
-            return int(self.rng.integers(self.q.shape[1]))
-        values = self.q[state]
-        tied = np.flatnonzero(values == values.max())
-        # Deterministic tie-breaking is index order, independent of code and labels.
+            return int(self.rng.choice(actions))
+        values = self.q[state, actions]
+        tied = actions[values == values.max()]
+        # Deterministic ties follow the supplied action order.
         return int(tied[0] if deterministic else self.rng.choice(tied))
 
-    def update(self, state, action, reward, next_state, done):
+    def update(self, state, action, reward, next_state, done, *, next_actions=None):
         self.visits[state] += 1
-        target = reward + (0 if done else self.gamma * self.q[next_state].max())
+        next_indices = slice(None) if next_actions is None else next_actions
+        target = reward + (0 if done else self.gamma * self.q[next_state, next_indices].max())
         self.q[state, action] += self.alpha * (target - self.q[state, action])
 
     def decay(self):

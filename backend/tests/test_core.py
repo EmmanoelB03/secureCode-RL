@@ -94,6 +94,20 @@ def test_bellman_terminal_and_checkpoint(tmp_path):
     assert loaded.act(0, deterministic=True) == 0
 
 
+def test_qlearning_restricts_action_selection_and_bellman_target():
+    agent = QLearningAgent(2, alpha=1., gamma=.5)
+    actions = (6, 4)
+    agent.q[1, 0] = 100
+    assert agent.act(1, deterministic=True, available_actions=actions) == 6
+
+    agent.q[1, 4] = 3
+    assert agent.act(1, deterministic=True, available_actions=actions) == 4
+    assert {agent.act(1, available_actions=actions) for _ in range(20)} == set(actions)
+
+    agent.update(0, 6, 2, 1, False, next_actions=actions)
+    assert agent.q[0, 6] == pytest.approx(3.5)
+
+
 def test_untrusted_text_not_executed(tmp_path):
     target = tmp_path / 'executed'
     code = f'open({str(target)!r}, "w").write("bad")\nexec(user_input)'

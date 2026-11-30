@@ -71,15 +71,15 @@ def repair(body: CodeRequest):
             raise HTTPException(503, 'Política incompatível com o ambiente.')
         state, _ = env.reset(seed=meta['seed'])
         while not env.done:
-            state, *_ = env.step(agent.act(state, deterministic=True))
-        # A pending (unvalidated) policy edit is discarded; only validated text moves forward.
-        policy_code = env.before_pending if env.pending else env.code if env.security_verified else body.code
-        actions = [dict(t, source='Q-Learning') for t in env.trace]
+            state, *_ = env.step_with_qlearning(agent, state)
+        policy_code = env.accepted_code
+        actions.extend(env.trace)
         policy_validation, policy_verified = env.validation, env.security_verified
     # The tabular policy only knows the OWASP Benchmark shapes; general rules handle the rest.
     final, extra, unfixed, general = repair_remaining(policy_code)
     actions += extra
-    remaining = analyze(final)['alerts']
+    final_analysis = analyze(final)
+    remaining = final_analysis['alerts']
     fixed = policy_verified or bool(general)
     if final == body.code:
         status = 'unsupported'
@@ -90,6 +90,7 @@ def repair(body: CodeRequest):
     else:
         status = 'unverified'
     return dict(original=body.code, modified=final, changed=final != body.code, status=status,
+                syntax_valid=final_analysis['syntax_valid'],
                 validation=policy_validation or (general[-1] if general else None),
                 general_validations=general, unfixed=unfixed,
                 actions=actions, seed=meta['seed'], alerts=remaining,
@@ -109,6 +110,11 @@ def metrics():
                 evaluation=read_json('artifacts/metrics/test.json'),
                 curves=read_json('artifacts/metrics/curves.json'),
                 cross_validation=read_json('artifacts/metrics/cross_validation.json'))
+
+
+@app.get('/api/v1/model/metrics/current')
+def current_metrics():
+    return read_json('artifacts/metrics/dashboard-current.json')
 
 
 @app.get('/api/v1/model/supervised')
@@ -133,6 +139,14 @@ def supervised_metrics():
 @app.get('/api/v1/experiments')
 def experiments():
     return [{k:v for k,v in e.items() if k != 'episodes'} for e in read_json('artifacts/metrics/test.json')['experiments']]
+
+
+@app.get('/api/v1/experiments/repair-priority')
+@lru_cache(maxsize=1)
+def repair_priority_experiment():
+    from training.repair_priority import run_experiment
+
+    return run_experiment(include_replays=True)
 
 
 @app.get('/api/v1/experiments/{experiment_id}')

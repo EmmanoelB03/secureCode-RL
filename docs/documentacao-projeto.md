@@ -103,7 +103,7 @@ O estado combina máscara dos alertas, contagem limitada, resultado da última a
 | 5 | `FIX_SECURE_COOKIE` | Implementada para o padrão restrito |
 | 6 | `FIX_RANDOM_BYTES` | Implementada para o padrão restrito |
 
-O orçamento padrão é de seis passos. A implementação atual representa 286.720 estados possíveis e sete ações. O agente usa atualização de Bellman, exploração epsilon-greedy e argmax determinístico na inferência; empates determinísticos escolhem o menor índice. Não há fallback por regras na política aprendida.
+O orçamento padrão é de seis passos. A implementação atual representa 286.720 estados possíveis e sete ações. A exploração, o argmax e a atualização de Bellman consideram as ações disponíveis. Com uma edição pendente, as opções são `VALIDATE` e `STOP`. Sem pendência, as opções são as correções aplicáveis e `STOP`, desde que haja tempo para propor e validar a edição. Empates na inferência favorecem a primeira correção aplicável na ordem do registro ou a validação quando há pendência. Uma falha de validação restaura o último texto aceito.
 
 A configuração usa alpha 0,1, gamma 0,95, epsilon inicial 1, mínimo 0,05, decaimento 0,995 e 10.000 episódios por treinamento, com sementes 42, 43 e 44. A recompensa soma custo de ação −1, validação +10 e penalidades por incompatibilidade −5, alteração indevida −6 e encerramento com pendências −8. Existem parâmetros de regressão −12, preservação funcional +3 e conclusão +15; os bônus funcionais não são concedidos pelos validadores atuais, que não certificam equivalência funcional.
 
@@ -175,7 +175,7 @@ Q-Learning e regras validam 45 casos por semente. Dos 161 positivos, 116 não t�
 | Superioridade da política aprendida | Não demonstrada; o plano pede investigação e relato fiel dos resultados |
 | Sequenciamento complexo em dados reais | Evidência limitada; múltiplas correções são cobertas por teste controlado, não por um corpus real multivulnerabilidade |
 
-Nos estados não visitados do grupo incompatível com Python 3.11, a política tabular pode repetir ações incompatíveis até consumir o orçamento. Isso contribui para o desempenho inferior em recompensa. A detecção de Command/Code Injection também tem falsos positivos relevantes. Essas limitações não impedem a demonstração acadêmica, mas restringem o alcance da conclusão.
+Na avaliação registrada nos artefatos, a política tabular repetiu ações incompatíveis no grupo que o Python 3.11 não conseguia analisar. No código atual, o agente encerra quando `STOP` é a única ação disponível. A detecção de Command/Code Injection também tem falsos positivos relevantes.
 
 ## 9. Execução e reprodução
 

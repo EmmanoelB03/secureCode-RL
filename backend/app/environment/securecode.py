@@ -8,7 +8,17 @@ from backend.app.analysis.static import analyze
 from backend.app.transformations.registry import transform, applicable, FIX_ACTIONS, CWES
 from backend.app.validation.checks import validate
 
-ACTIONS = {0: 'FIX_SQL_INJECTION', 1: 'FIX_COMMAND_INJECTION', 2: 'FIX_CODE_INJECTION', 3: 'VALIDATE', 4: 'STOP', 5: 'FIX_SECURE_COOKIE', 6: 'FIX_RANDOM_BYTES'}
+VALIDATE_ACTION = 3
+STOP_ACTION = 4
+ACTIONS = {
+    0: 'FIX_SQL_INJECTION',
+    1: 'FIX_COMMAND_INJECTION',
+    2: 'FIX_CODE_INJECTION',
+    VALIDATE_ACTION: 'VALIDATE',
+    STOP_ACTION: 'STOP',
+    5: 'FIX_SECURE_COOKIE',
+    6: 'FIX_RANDOM_BYTES',
+}
 STATE_SCHEMA = 2
 
 
@@ -55,14 +65,42 @@ class SecureCodeEnv(gym.Env):
         self.original = self.code = self.record['code']
         self.steps = self.last = 0
         self.status = 0 if analyze(self.code)['syntax_valid'] else 3
-        self.pending = self.changed = self.security_verified = False
-        self.functional_verified = False
+        self.pending = self.changed = False
         self.validation = None
         self.pending_action = None
         self.validated_changes = 0
         self.done = False
         self.trace = []
         return self.observation(), {}
+
+    @property
+    def accepted_code(self):
+        return self.before_pending if self.pending else self.code
+
+    @property
+    def security_verified(self):
+        return self.validation is not None
+
+    @property
+    def functional_verified(self):
+        return self.validation is not None and self.validation['functional_verified']
+
+    def available_actions(self):
+        if self.pending:
+            return (VALIDATE_ACTION, STOP_ACTION)
+        if self.max_steps - self.steps < 2:
+            return (STOP_ACTION,)
+        return (*applicable(self.code), STOP_ACTION)
+
+    def step_with_qlearning(self, agent, state):
+        actions = self.available_actions()
+        must_stop = actions == (STOP_ACTION,)
+        action = STOP_ACTION if must_stop else agent.act(state, deterministic=True, available_actions=actions)
+        next_state, reward, terminated, truncated, info = self.step(action)
+        source = 'regra de parada' if must_stop else 'Q-Learning'
+        self.trace[-1]['source'] = source
+        info['source'] = source
+        return next_state, reward, terminated, truncated, info
 
     def step(self, action):
         if self.done:
@@ -72,7 +110,7 @@ class SecureCodeEnv(gym.Env):
         self.steps += 1
         reward = self.rewards.cost
         outcome = 'stopped'
-        terminated = action == 4
+        terminated = action == STOP_ACTION
         if action in (0,1,2,5,6):
             result = transform(self.code, action)
             outcome = result['status']
@@ -80,38 +118,36 @@ class SecureCodeEnv(gym.Env):
                 self.before_pending = self.code
                 self.pending_action = action
                 self.code, self.pending, self.changed = result['code'], True, True
-                self.security_verified = False
                 self.last, self.status = 1, 0
                 if self.record.get('vulnerable') is False:
                     reward += self.rewards.unnecessary
             else:
                 self.last = 2
                 reward += self.rewards.incompatible
-        elif action == 3:
+        elif action == VALIDATE_ACTION:
             if not self.pending:
                 self.last = 2
                 outcome = 'incompatible'
                 reward += self.rewards.incompatible
             else:
-                self.validation = validate(self.before_pending, self.code, self.pending_action)
-                outcome = self.validation['status']
+                validation = validate(self.before_pending, self.code, self.pending_action)
+                outcome = validation['status']
                 self.pending = False
-                self.security_verified = self.validation['security_verified']
-                self.functional_verified = self.validation['functional_verified']
-                if self.security_verified:
-                    self.validated_changes += self.validation['changes']
+                if validation['security_verified']:
+                    self.validation = validation
+                    self.validated_changes += validation['changes']
                     self.last, self.status = 3, 1
                     reward += self.rewards.validated
-                    if self.functional_verified:
+                    if validation['functional_verified']:
                         reward += self.rewards.functional
                         if not applicable(self.code):
                             reward += self.rewards.complete
-                elif self.validation['regression']:
-                    self.last, self.status = 4, 3
-                    reward += self.rewards.regression
-                    self.code = self.before_pending
                 else:
+                    self.code = self.before_pending
                     self.last, self.status = 4, 2
+                    if validation['regression']:
+                        self.status = 3
+                        reward += self.rewards.regression
         truncated = self.steps >= self.max_steps and not terminated
         if (terminated or truncated) and (self.pending or applicable(self.code)):
             reward += self.rewards.unfinished

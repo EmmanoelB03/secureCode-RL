@@ -8,9 +8,28 @@ export async function api<T>(path: string, code?: string): Promise<T> {
 }
 export type Alert = { cwe: number; line: number; sink: string; message: string; owasp: string };
 export type Analysis = { classification?: { status: string; label: string; positive?: boolean; model?: string; version?: string; notice?: string }; alerts: Alert[]; syntax_valid: boolean; error: string | null; notice: string; bandit: { status: string; results: { test_id: string; issue_text: string; line_number: number }[] } };
-export type Repair = { original: string; modified: string; changed: boolean; status: string; notice: string; actions: { action: string; outcome: string; reward: number | null; source?: string; detail?: string }[]; validation: { security_verified: boolean; functional_verified: boolean; scope: string } | null; unfixed: { cwe: number; line: number; reason: string }[]; alerts: { cwe: number; line: number; sink: string }[] };
+export type Repair = { original: string; modified: string; changed: boolean; status: string; syntax_valid: boolean; notice: string; actions: { action: string; outcome: string; reward: number | null; source?: string; detail?: string }[]; validation: { security_verified: boolean; functional_verified: boolean; scope: string } | null; unfixed: { cwe: number; line: number; reason: string }[]; alerts: { cwe: number; line: number; sink: string }[] };
 export type Metrics = { examples: number; positives: number; treatable: number; validated: number; unsupported: number; mean_reward: number; mean_actions: number; unseen_state_actions: number; validated_correction_rate: number | null; treatable_correction_rate: number | null; unnecessary_change_rate: number | null; actions: Record<string, number> };
 export type Experiment = { id?: string; fold?: number; policy: string; seed: number; metrics: Metrics; by_cwe: Record<string, Metrics> };
+export type PriorityGroup = 'seen_count_pairs' | 'unseen_count_pairs';
+export type PriorityPolicy = 'q_learning' | 'fixed_order' | 'largest_repair_first';
+export type PriorityReport = {
+  max_steps: number;
+  cases: { id: string; group: PriorityGroup; code: string; cookie_sites: number; random_byte_sites: number }[];
+  results: {
+    seed: number;
+    group: PriorityGroup;
+    policy: PriorityPolicy;
+    validated_sites: number;
+    max_validatable_sites: number;
+    replays: {
+      case_id: string;
+      validated_sites: number;
+      reward: number;
+      trace: Repair['actions'];
+    }[];
+  }[];
+};
 export type Point = { episode: number; reward: number; epsilon: number; validated: number };
 export type FoldPartition = { count: number; treatable: number };
 export type Dashboard = { training: { selected_seed: number; runs: { seed: number; episodes: number; config: Record<string, unknown> }[] }; evaluation: { experiments: Experiment[]; caveat: string }; curves: Record<string, Point[]>; cross_validation: { examples: number; groups: number; folds: { fold: number; train: FoldPartition; validation: FoldPartition; test: FoldPartition }[]; pooled: Experiment[]; experiments: Experiment[] } };
