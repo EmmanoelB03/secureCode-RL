@@ -2,7 +2,7 @@ alpha: 0.1
 gamma: 0.95
 epsilon: 1.0
 epsilon_min: 0.05
-epsilon_decay: 0.995
+epsilon_decay: 0.9995
 episodes: 10000
 seeds: [42, 43, 44]
 max_steps: 6

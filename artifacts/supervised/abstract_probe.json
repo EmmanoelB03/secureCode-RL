@@ -1,0 +1,1662 @@
+{
+  "protocol": "Overfitting check: word TF-IDF (current) versus style-independent abstract tokens.\n\nProtocol, fixed before running:\n* Training: OWASP train (338) alone, or OWASP train + PyVul train (CWE-78/89).\n* Selection: per representation, maximise the minimum macro-F1 over OWASP\n  validation and PyVul validation; tie-break by mean.  Tests are not consulted.\n* Refit the chosen configuration on train + both validations, then report\n  OWASP test, PyVul test, CodeDNA and CyberNative.\n* Overfitting is read from the train-versus-validation gap of the selection fit\n  and from the in-domain versus external gap of the refit.\n\nCodeDNA, PyVul and CyberNative were inspected in earlier experiments, so the\nexternal numbers are post-hoc evidence, not an independent confirmation.",
+  "post_hoc_externals": true,
+  "results": [
+    {
+      "representation": "word",
+      "mixed_training": false,
+      "coverage": {
+        "owasp_train": "338/338",
+        "owasp_val": "63/63",
+        "owasp_test": "53/53",
+        "pyvul_train": "50/68",
+        "pyvul_val": "15/15",
+        "pyvul_test": "15/15",
+        "codedna": "21/21",
+        "cybernative": "90/90"
+      },
+      "trials": [
+        {
+          "kind": "linearsvc",
+          "C": 0.1,
+          "train": {
+            "n": 338,
+            "f1": 0.855,
+            "macro_f1": 0.88,
+            "tp": 115,
+            "fn": 4,
+            "fp": 35,
+            "tn": 184
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.684,
+              "macro_f1": 0.774,
+              "tp": 13,
+              "fn": 9,
+              "fp": 3,
+              "tn": 38
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.429,
+              "macro_f1": 0.464,
+              "tp": 3,
+              "fn": 5,
+              "fp": 3,
+              "tn": 4
+            }
+          },
+          "selection": 0.4642857142857143,
+          "mean": 0.6191045796308954
+        },
+        {
+          "kind": "linearsvc",
+          "C": 1.0,
+          "train": {
+            "n": 338,
+            "f1": 0.919,
+            "macro_f1": 0.934,
+            "tp": 119,
+            "fn": 0,
+            "fp": 21,
+            "tn": 198
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.905,
+              "macro_f1": 0.929,
+              "tp": 19,
+              "fn": 3,
+              "fp": 1,
+              "tn": 40
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.364,
+              "macro_f1": 0.498,
+              "tp": 2,
+              "fn": 6,
+              "fp": 1,
+              "tn": 6
+            }
+          },
+          "selection": 0.49760765550239233,
+          "mean": 0.7130895420369104
+        },
+        {
+          "kind": "logistic",
+          "C": 0.3,
+          "train": {
+            "n": 338,
+            "f1": 0.797,
+            "macro_f1": 0.835,
+            "tp": 104,
+            "fn": 15,
+            "fp": 38,
+            "tn": 181
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.571,
+              "macro_f1": 0.703,
+              "tp": 10,
+              "fn": 12,
+              "fp": 3,
+              "tn": 38
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.625,
+              "macro_f1": 0.598,
+              "tp": 5,
+              "fn": 3,
+              "fp": 3,
+              "tn": 4
+            }
+          },
+          "selection": 0.5982142857142857,
+          "mean": 0.6507554945054945
+        },
+        {
+          "kind": "logistic",
+          "C": 3.0,
+          "train": {
+            "n": 338,
+            "f1": 0.908,
+            "macro_f1": 0.925,
+            "tp": 118,
+            "fn": 1,
+            "fp": 23,
+            "tn": 196
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.722,
+              "macro_f1": 0.806,
+              "tp": 13,
+              "fn": 9,
+              "fp": 1,
+              "tn": 40
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.222,
+              "macro_f1": 0.444,
+              "tp": 1,
+              "fn": 7,
+              "fp": 0,
+              "tn": 7
+            }
+          },
+          "selection": 0.4444444444444444,
+          "mean": 0.625
+        }
+      ],
+      "selected": {
+        "kind": "logistic",
+        "C": 0.3
+      },
+      "refit_train": {
+        "n": 416,
+        "f1": 0.819,
+        "macro_f1": 0.848,
+        "tp": 138,
+        "fn": 11,
+        "fp": 50,
+        "tn": 217
+      },
+      "tests": {
+        "owasp_test": {
+          "n": 53,
+          "f1": 0.9,
+          "macro_f1": 0.92,
+          "tp": 18,
+          "fn": 2,
+          "fp": 2,
+          "tn": 31
+        },
+        "pyvul_test": {
+          "n": 15,
+          "f1": 0.696,
+          "macro_f1": 0.348,
+          "tp": 8,
+          "fn": 0,
+          "fp": 7,
+          "tn": 0
+        },
+        "codedna": {
+          "n": 21,
+          "f1": 0.593,
+          "macro_f1": 0.43,
+          "tp": 8,
+          "fn": 1,
+          "fp": 10,
+          "tn": 2
+        },
+        "cybernative": {
+          "n": 90,
+          "f1": 0.667,
+          "macro_f1": 0.333,
+          "tp": 45,
+          "fn": 0,
+          "fp": 45,
+          "tn": 0
+        }
+      }
+    },
+    {
+      "representation": "word",
+      "mixed_training": true,
+      "coverage": {
+        "owasp_train": "338/338",
+        "owasp_val": "63/63",
+        "owasp_test": "53/53",
+        "pyvul_train": "50/68",
+        "pyvul_val": "15/15",
+        "pyvul_test": "15/15",
+        "codedna": "21/21",
+        "cybernative": "90/90"
+      },
+      "trials": [
+        {
+          "kind": "linearsvc",
+          "C": 0.1,
+          "train": {
+            "n": 388,
+            "f1": 0.809,
+            "macro_f1": 0.83,
+            "tp": 138,
+            "fn": 7,
+            "fp": 58,
+            "tn": 185
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.684,
+              "macro_f1": 0.774,
+              "tp": 13,
+              "fn": 9,
+              "fp": 3,
+              "tn": 38
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.696,
+              "macro_f1": 0.348,
+              "tp": 8,
+              "fn": 0,
+              "fp": 7,
+              "tn": 0
+            }
+          },
+          "selection": 0.34782608695652173,
+          "mean": 0.5608747659662991
+        },
+        {
+          "kind": "linearsvc",
+          "C": 1.0,
+          "train": {
+            "n": 388,
+            "f1": 0.918,
+            "macro_f1": 0.931,
+            "tp": 145,
+            "fn": 0,
+            "fp": 26,
+            "tn": 217
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.878,
+              "macro_f1": 0.91,
+              "tp": 18,
+              "fn": 4,
+              "fp": 1,
+              "tn": 40
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.7,
+              "macro_f1": 0.55,
+              "tp": 7,
+              "fn": 1,
+              "fp": 5,
+              "tn": 2
+            }
+          },
+          "selection": 0.55,
+          "mean": 0.7298063127690101
+        },
+        {
+          "kind": "logistic",
+          "C": 0.3,
+          "train": {
+            "n": 388,
+            "f1": 0.735,
+            "macro_f1": 0.772,
+            "tp": 119,
+            "fn": 26,
+            "fp": 60,
+            "tn": 183
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.485,
+              "macro_f1": 0.651,
+              "tp": 8,
+              "fn": 14,
+              "fp": 3,
+              "tn": 38
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.696,
+              "macro_f1": 0.348,
+              "tp": 8,
+              "fn": 0,
+              "fp": 7,
+              "tn": 0
+            }
+          },
+          "selection": 0.34782608695652173,
+          "mean": 0.4994262399591993
+        },
+        {
+          "kind": "logistic",
+          "C": 3.0,
+          "train": {
+            "n": 388,
+            "f1": 0.885,
+            "macro_f1": 0.902,
+            "tp": 143,
+            "fn": 2,
+            "fp": 35,
+            "tn": 208
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.757,
+              "macro_f1": 0.828,
+              "tp": 14,
+              "fn": 8,
+              "fp": 1,
+              "tn": 40
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.727,
+              "macro_f1": 0.489,
+              "tp": 8,
+              "fn": 0,
+              "fp": 6,
+              "tn": 1
+            }
+          },
+          "selection": 0.48863636363636365,
+          "mean": 0.6582264721309665
+        }
+      ],
+      "selected": {
+        "kind": "linearsvc",
+        "C": 1.0
+      },
+      "refit_train": {
+        "n": 466,
+        "f1": 0.911,
+        "macro_f1": 0.925,
+        "tp": 175,
+        "fn": 0,
+        "fp": 34,
+        "tn": 257
+      },
+      "tests": {
+        "owasp_test": {
+          "n": 53,
+          "f1": 0.95,
+          "macro_f1": 0.96,
+          "tp": 19,
+          "fn": 1,
+          "fp": 1,
+          "tn": 32
+        },
+        "pyvul_test": {
+          "n": 15,
+          "f1": 0.6,
+          "macro_f1": 0.4,
+          "tp": 6,
+          "fn": 2,
+          "fp": 6,
+          "tn": 1
+        },
+        "codedna": {
+          "n": 21,
+          "f1": 0.632,
+          "macro_f1": 0.664,
+          "tp": 6,
+          "fn": 3,
+          "fp": 4,
+          "tn": 8
+        },
+        "cybernative": {
+          "n": 90,
+          "f1": 0.752,
+          "macro_f1": 0.646,
+          "tp": 44,
+          "fn": 1,
+          "fp": 28,
+          "tn": 17
+        }
+      }
+    },
+    {
+      "representation": "abstract",
+      "mixed_training": false,
+      "coverage": {
+        "owasp_train": "338/338",
+        "owasp_val": "63/63",
+        "owasp_test": "53/53",
+        "pyvul_train": "68/68",
+        "pyvul_val": "15/15",
+        "pyvul_test": "15/15",
+        "codedna": "21/21",
+        "cybernative": "90/90"
+      },
+      "trials": [
+        {
+          "kind": "linearsvc",
+          "C": 0.1,
+          "train": {
+            "n": 338,
+            "f1": 0.901,
+            "macro_f1": 0.919,
+            "tp": 118,
+            "fn": 1,
+            "fp": 25,
+            "tn": 194
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.829,
+              "macro_f1": 0.873,
+              "tp": 17,
+              "fn": 5,
+              "fp": 2,
+              "tn": 39
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.667,
+              "macro_f1": 0.583,
+              "tp": 6,
+              "fn": 2,
+              "fp": 4,
+              "tn": 3
+            }
+          },
+          "selection": 0.5833333333333333,
+          "mean": 0.7283955045432806
+        },
+        {
+          "kind": "linearsvc",
+          "C": 1.0,
+          "train": {
+            "n": 338,
+            "f1": 0.952,
+            "macro_f1": 0.962,
+            "tp": 119,
+            "fn": 0,
+            "fp": 12,
+            "tn": 207
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.927,
+              "macro_f1": 0.946,
+              "tp": 19,
+              "fn": 3,
+              "fp": 0,
+              "tn": 41
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.333,
+              "macro_f1": 0.444,
+              "tp": 2,
+              "fn": 6,
+              "fp": 2,
+              "tn": 5
+            }
+          },
+          "selection": 0.4444444444444444,
+          "mean": 0.6951060098836283
+        },
+        {
+          "kind": "logistic",
+          "C": 0.3,
+          "train": {
+            "n": 338,
+            "f1": 0.848,
+            "macro_f1": 0.876,
+            "tp": 112,
+            "fn": 7,
+            "fp": 33,
+            "tn": 186
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.75,
+              "macro_f1": 0.817,
+              "tp": 15,
+              "fn": 7,
+              "fp": 3,
+              "tn": 38
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.667,
+              "macro_f1": 0.583,
+              "tp": 6,
+              "fn": 2,
+              "fp": 4,
+              "tn": 3
+            }
+          },
+          "selection": 0.5833333333333333,
+          "mean": 0.7000968992248062
+        },
+        {
+          "kind": "logistic",
+          "C": 3.0,
+          "train": {
+            "n": 338,
+            "f1": 0.915,
+            "macro_f1": 0.931,
+            "tp": 118,
+            "fn": 1,
+            "fp": 21,
+            "tn": 198
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.85,
+              "macro_f1": 0.89,
+              "tp": 17,
+              "fn": 5,
+              "fp": 1,
+              "tn": 40
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.533,
+              "macro_f1": 0.533,
+              "tp": 4,
+              "fn": 4,
+              "fp": 3,
+              "tn": 4
+            }
+          },
+          "selection": 0.5333333333333333,
+          "mean": 0.7117248062015504
+        }
+      ],
+      "selected": {
+        "kind": "linearsvc",
+        "C": 0.1
+      },
+      "refit_train": {
+        "n": 416,
+        "f1": 0.897,
+        "macro_f1": 0.915,
+        "tp": 148,
+        "fn": 1,
+        "fp": 33,
+        "tn": 234
+      },
+      "tests": {
+        "owasp_test": {
+          "n": 53,
+          "f1": 0.927,
+          "macro_f1": 0.94,
+          "tp": 19,
+          "fn": 1,
+          "fp": 2,
+          "tn": 31
+        },
+        "pyvul_test": {
+          "n": 15,
+          "f1": 0.696,
+          "macro_f1": 0.348,
+          "tp": 8,
+          "fn": 0,
+          "fp": 7,
+          "tn": 0
+        },
+        "codedna": {
+          "n": 21,
+          "f1": 0.526,
+          "macro_f1": 0.568,
+          "tp": 5,
+          "fn": 4,
+          "fp": 5,
+          "tn": 7
+        },
+        "cybernative": {
+          "n": 90,
+          "f1": 0.759,
+          "macro_f1": 0.699,
+          "tp": 41,
+          "fn": 4,
+          "fp": 22,
+          "tn": 23
+        }
+      }
+    },
+    {
+      "representation": "abstract",
+      "mixed_training": true,
+      "coverage": {
+        "owasp_train": "338/338",
+        "owasp_val": "63/63",
+        "owasp_test": "53/53",
+        "pyvul_train": "68/68",
+        "pyvul_val": "15/15",
+        "pyvul_test": "15/15",
+        "codedna": "21/21",
+        "cybernative": "90/90"
+      },
+      "trials": [
+        {
+          "kind": "linearsvc",
+          "C": 0.1,
+          "train": {
+            "n": 406,
+            "f1": 0.841,
+            "macro_f1": 0.858,
+            "tp": 151,
+            "fn": 4,
+            "fp": 53,
+            "tn": 198
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.81,
+              "macro_f1": 0.857,
+              "tp": 17,
+              "fn": 5,
+              "fp": 3,
+              "tn": 38
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.696,
+              "macro_f1": 0.348,
+              "tp": 8,
+              "fn": 0,
+              "fp": 7,
+              "tn": 0
+            }
+          },
+          "selection": 0.34782608695652173,
+          "mean": 0.6024844720496895
+        },
+        {
+          "kind": "linearsvc",
+          "C": 1.0,
+          "train": {
+            "n": 406,
+            "f1": 0.942,
+            "macro_f1": 0.951,
+            "tp": 155,
+            "fn": 0,
+            "fp": 19,
+            "tn": 232
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.9,
+              "macro_f1": 0.927,
+              "tp": 18,
+              "fn": 4,
+              "fp": 0,
+              "tn": 41
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.588,
+              "macro_f1": 0.525,
+              "tp": 5,
+              "fn": 3,
+              "fp": 4,
+              "tn": 3
+            }
+          },
+          "selection": 0.5248868778280543,
+          "mean": 0.725815531937283
+        },
+        {
+          "kind": "logistic",
+          "C": 0.3,
+          "train": {
+            "n": 406,
+            "f1": 0.8,
+            "macro_f1": 0.822,
+            "tp": 142,
+            "fn": 13,
+            "fp": 58,
+            "tn": 193
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.684,
+              "macro_f1": 0.774,
+              "tp": 13,
+              "fn": 9,
+              "fp": 3,
+              "tn": 38
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.696,
+              "macro_f1": 0.348,
+              "tp": 8,
+              "fn": 0,
+              "fp": 7,
+              "tn": 0
+            }
+          },
+          "selection": 0.34782608695652173,
+          "mean": 0.5608747659662991
+        },
+        {
+          "kind": "logistic",
+          "C": 3.0,
+          "train": {
+            "n": 406,
+            "f1": 0.885,
+            "macro_f1": 0.899,
+            "tp": 154,
+            "fn": 1,
+            "fp": 39,
+            "tn": 212
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.85,
+              "macro_f1": 0.89,
+              "tp": 17,
+              "fn": 5,
+              "fp": 1,
+              "tn": 40
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.7,
+              "macro_f1": 0.55,
+              "tp": 7,
+              "fn": 1,
+              "fp": 5,
+              "tn": 2
+            }
+          },
+          "selection": 0.55,
+          "mean": 0.7200581395348837
+        }
+      ],
+      "selected": {
+        "kind": "logistic",
+        "C": 3.0
+      },
+      "refit_train": {
+        "n": 484,
+        "f1": 0.889,
+        "macro_f1": 0.903,
+        "tp": 185,
+        "fn": 0,
+        "fp": 46,
+        "tn": 253
+      },
+      "tests": {
+        "owasp_test": {
+          "n": 53,
+          "f1": 0.927,
+          "macro_f1": 0.94,
+          "tp": 19,
+          "fn": 1,
+          "fp": 2,
+          "tn": 31
+        },
+        "pyvul_test": {
+          "n": 15,
+          "f1": 0.636,
+          "macro_f1": 0.318,
+          "tp": 7,
+          "fn": 1,
+          "fp": 7,
+          "tn": 0
+        },
+        "codedna": {
+          "n": 21,
+          "f1": 0.667,
+          "macro_f1": 0.708,
+          "tp": 6,
+          "fn": 3,
+          "fp": 3,
+          "tn": 9
+        },
+        "cybernative": {
+          "n": 90,
+          "f1": 0.776,
+          "macro_f1": 0.685,
+          "tp": 45,
+          "fn": 0,
+          "fp": 26,
+          "tn": 19
+        }
+      }
+    },
+    {
+      "representation": "sinks",
+      "mixed_training": false,
+      "coverage": {
+        "owasp_train": "338/338",
+        "owasp_val": "63/63",
+        "owasp_test": "53/53",
+        "pyvul_train": "68/68",
+        "pyvul_val": "15/15",
+        "pyvul_test": "15/15",
+        "codedna": "21/21",
+        "cybernative": "90/90"
+      },
+      "trials": [
+        {
+          "kind": "linearsvc",
+          "C": 0.1,
+          "train": {
+            "n": 338,
+            "f1": 0.906,
+            "macro_f1": 0.924,
+            "tp": 115,
+            "fn": 4,
+            "fp": 20,
+            "tn": 199
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.88,
+              "macro_f1": 0.901,
+              "tp": 22,
+              "fn": 0,
+              "fp": 6,
+              "tn": 35
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.737,
+              "macro_f1": 0.641,
+              "tp": 7,
+              "fn": 1,
+              "fp": 4,
+              "tn": 3
+            }
+          },
+          "selection": 0.6411483253588517,
+          "mean": 0.7708373205741627
+        },
+        {
+          "kind": "linearsvc",
+          "C": 1.0,
+          "train": {
+            "n": 338,
+            "f1": 0.906,
+            "macro_f1": 0.924,
+            "tp": 115,
+            "fn": 4,
+            "fp": 20,
+            "tn": 199
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.88,
+              "macro_f1": 0.901,
+              "tp": 22,
+              "fn": 0,
+              "fp": 6,
+              "tn": 35
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.4,
+              "macro_f1": 0.55,
+              "tp": 2,
+              "fn": 6,
+              "fp": 0,
+              "tn": 7
+            }
+          },
+          "selection": 0.55,
+          "mean": 0.7252631578947368
+        },
+        {
+          "kind": "logistic",
+          "C": 0.3,
+          "train": {
+            "n": 338,
+            "f1": 0.906,
+            "macro_f1": 0.924,
+            "tp": 115,
+            "fn": 4,
+            "fp": 20,
+            "tn": 199
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.88,
+              "macro_f1": 0.901,
+              "tp": 22,
+              "fn": 0,
+              "fp": 6,
+              "tn": 35
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.737,
+              "macro_f1": 0.641,
+              "tp": 7,
+              "fn": 1,
+              "fp": 4,
+              "tn": 3
+            }
+          },
+          "selection": 0.6411483253588517,
+          "mean": 0.7708373205741627
+        },
+        {
+          "kind": "logistic",
+          "C": 3.0,
+          "train": {
+            "n": 338,
+            "f1": 0.906,
+            "macro_f1": 0.924,
+            "tp": 115,
+            "fn": 4,
+            "fp": 20,
+            "tn": 199
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.88,
+              "macro_f1": 0.901,
+              "tp": 22,
+              "fn": 0,
+              "fp": 6,
+              "tn": 35
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.4,
+              "macro_f1": 0.55,
+              "tp": 2,
+              "fn": 6,
+              "fp": 0,
+              "tn": 7
+            }
+          },
+          "selection": 0.55,
+          "mean": 0.7252631578947368
+        }
+      ],
+      "selected": {
+        "kind": "linearsvc",
+        "C": 0.1
+      },
+      "refit_train": {
+        "n": 416,
+        "f1": 0.892,
+        "macro_f1": 0.911,
+        "tp": 144,
+        "fn": 5,
+        "fp": 30,
+        "tn": 237
+      },
+      "tests": {
+        "owasp_test": {
+          "n": 53,
+          "f1": 0.952,
+          "macro_f1": 0.961,
+          "tp": 20,
+          "fn": 0,
+          "fp": 2,
+          "tn": 31
+        },
+        "pyvul_test": {
+          "n": 15,
+          "f1": 0.667,
+          "macro_f1": 0.444,
+          "tp": 7,
+          "fn": 1,
+          "fp": 6,
+          "tn": 1
+        },
+        "codedna": {
+          "n": 21,
+          "f1": 0.632,
+          "macro_f1": 0.664,
+          "tp": 6,
+          "fn": 3,
+          "fp": 4,
+          "tn": 8
+        },
+        "cybernative": {
+          "n": 90,
+          "f1": 0.889,
+          "macro_f1": 0.877,
+          "tp": 44,
+          "fn": 1,
+          "fp": 10,
+          "tn": 35
+        }
+      }
+    },
+    {
+      "representation": "sinks",
+      "mixed_training": true,
+      "coverage": {
+        "owasp_train": "338/338",
+        "owasp_val": "63/63",
+        "owasp_test": "53/53",
+        "pyvul_train": "68/68",
+        "pyvul_val": "15/15",
+        "pyvul_test": "15/15",
+        "codedna": "21/21",
+        "cybernative": "90/90"
+      },
+      "trials": [
+        {
+          "kind": "linearsvc",
+          "C": 0.1,
+          "train": {
+            "n": 406,
+            "f1": 0.856,
+            "macro_f1": 0.872,
+            "tp": 151,
+            "fn": 4,
+            "fp": 47,
+            "tn": 204
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.88,
+              "macro_f1": 0.901,
+              "tp": 22,
+              "fn": 0,
+              "fp": 6,
+              "tn": 35
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.7,
+              "macro_f1": 0.55,
+              "tp": 7,
+              "fn": 1,
+              "fp": 5,
+              "tn": 2
+            }
+          },
+          "selection": 0.55,
+          "mean": 0.7252631578947368
+        },
+        {
+          "kind": "linearsvc",
+          "C": 1.0,
+          "train": {
+            "n": 406,
+            "f1": 0.856,
+            "macro_f1": 0.872,
+            "tp": 151,
+            "fn": 4,
+            "fp": 47,
+            "tn": 204
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.88,
+              "macro_f1": 0.901,
+              "tp": 22,
+              "fn": 0,
+              "fp": 6,
+              "tn": 35
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.7,
+              "macro_f1": 0.55,
+              "tp": 7,
+              "fn": 1,
+              "fp": 5,
+              "tn": 2
+            }
+          },
+          "selection": 0.55,
+          "mean": 0.7252631578947368
+        },
+        {
+          "kind": "logistic",
+          "C": 0.3,
+          "train": {
+            "n": 406,
+            "f1": 0.856,
+            "macro_f1": 0.872,
+            "tp": 151,
+            "fn": 4,
+            "fp": 47,
+            "tn": 204
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.88,
+              "macro_f1": 0.901,
+              "tp": 22,
+              "fn": 0,
+              "fp": 6,
+              "tn": 35
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.7,
+              "macro_f1": 0.55,
+              "tp": 7,
+              "fn": 1,
+              "fp": 5,
+              "tn": 2
+            }
+          },
+          "selection": 0.55,
+          "mean": 0.7252631578947368
+        },
+        {
+          "kind": "logistic",
+          "C": 3.0,
+          "train": {
+            "n": 406,
+            "f1": 0.856,
+            "macro_f1": 0.872,
+            "tp": 151,
+            "fn": 4,
+            "fp": 47,
+            "tn": 204
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.88,
+              "macro_f1": 0.901,
+              "tp": 22,
+              "fn": 0,
+              "fp": 6,
+              "tn": 35
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.7,
+              "macro_f1": 0.55,
+              "tp": 7,
+              "fn": 1,
+              "fp": 5,
+              "tn": 2
+            }
+          },
+          "selection": 0.55,
+          "mean": 0.7252631578947368
+        }
+      ],
+      "selected": {
+        "kind": "linearsvc",
+        "C": 0.1
+      },
+      "refit_train": {
+        "n": 484,
+        "f1": 0.851,
+        "macro_f1": 0.873,
+        "tp": 172,
+        "fn": 13,
+        "fp": 47,
+        "tn": 252
+      },
+      "tests": {
+        "owasp_test": {
+          "n": 53,
+          "f1": 0.952,
+          "macro_f1": 0.961,
+          "tp": 20,
+          "fn": 0,
+          "fp": 2,
+          "tn": 31
+        },
+        "pyvul_test": {
+          "n": 15,
+          "f1": 0.667,
+          "macro_f1": 0.444,
+          "tp": 7,
+          "fn": 1,
+          "fp": 6,
+          "tn": 1
+        },
+        "codedna": {
+          "n": 21,
+          "f1": 0.762,
+          "macro_f1": 0.762,
+          "tp": 8,
+          "fn": 1,
+          "fp": 4,
+          "tn": 8
+        },
+        "cybernative": {
+          "n": 90,
+          "f1": 0.9,
+          "macro_f1": 0.887,
+          "tp": 45,
+          "fn": 0,
+          "fp": 10,
+          "tn": 35
+        }
+      }
+    },
+    {
+      "representation": "abstract+sinks",
+      "mixed_training": false,
+      "coverage": {
+        "owasp_train": "338/338",
+        "owasp_val": "63/63",
+        "owasp_test": "53/53",
+        "pyvul_train": "68/68",
+        "pyvul_val": "15/15",
+        "pyvul_test": "15/15",
+        "codedna": "21/21",
+        "cybernative": "90/90"
+      },
+      "trials": [
+        {
+          "kind": "linearsvc",
+          "C": 0.1,
+          "train": {
+            "n": 338,
+            "f1": 0.896,
+            "macro_f1": 0.916,
+            "tp": 116,
+            "fn": 3,
+            "fp": 24,
+            "tn": 195
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.909,
+              "macro_f1": 0.93,
+              "tp": 20,
+              "fn": 2,
+              "fp": 2,
+              "tn": 39
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.667,
+              "macro_f1": 0.583,
+              "tp": 6,
+              "fn": 2,
+              "fp": 4,
+              "tn": 3
+            }
+          },
+          "selection": 0.5833333333333333,
+          "mean": 0.7567442719881744
+        },
+        {
+          "kind": "linearsvc",
+          "C": 1.0,
+          "train": {
+            "n": 338,
+            "f1": 0.952,
+            "macro_f1": 0.962,
+            "tp": 119,
+            "fn": 0,
+            "fp": 12,
+            "tn": 207
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.93,
+              "macro_f1": 0.947,
+              "tp": 20,
+              "fn": 2,
+              "fp": 1,
+              "tn": 40
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.333,
+              "macro_f1": 0.444,
+              "tp": 2,
+              "fn": 6,
+              "fp": 2,
+              "tn": 5
+            }
+          },
+          "selection": 0.4444444444444444,
+          "mean": 0.6957442171787926
+        },
+        {
+          "kind": "logistic",
+          "C": 0.3,
+          "train": {
+            "n": 338,
+            "f1": 0.896,
+            "macro_f1": 0.916,
+            "tp": 116,
+            "fn": 3,
+            "fp": 24,
+            "tn": 195
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.889,
+              "macro_f1": 0.914,
+              "tp": 20,
+              "fn": 2,
+              "fp": 3,
+              "tn": 38
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.667,
+              "macro_f1": 0.583,
+              "tp": 6,
+              "fn": 2,
+              "fp": 4,
+              "tn": 3
+            }
+          },
+          "selection": 0.5833333333333333,
+          "mean": 0.7484567901234567
+        },
+        {
+          "kind": "logistic",
+          "C": 3.0,
+          "train": {
+            "n": 338,
+            "f1": 0.929,
+            "macro_f1": 0.943,
+            "tp": 118,
+            "fn": 1,
+            "fp": 17,
+            "tn": 202
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.884,
+              "macro_f1": 0.912,
+              "tp": 19,
+              "fn": 3,
+              "fp": 2,
+              "tn": 39
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.571,
+              "macro_f1": 0.598,
+              "tp": 4,
+              "fn": 4,
+              "fp": 2,
+              "tn": 5
+            }
+          },
+          "selection": 0.5982142857142857,
+          "mean": 0.7549771344514269
+        }
+      ],
+      "selected": {
+        "kind": "logistic",
+        "C": 3.0
+      },
+      "refit_train": {
+        "n": 416,
+        "f1": 0.923,
+        "macro_f1": 0.937,
+        "tp": 149,
+        "fn": 0,
+        "fp": 25,
+        "tn": 242
+      },
+      "tests": {
+        "owasp_test": {
+          "n": 53,
+          "f1": 0.952,
+          "macro_f1": 0.961,
+          "tp": 20,
+          "fn": 0,
+          "fp": 2,
+          "tn": 31
+        },
+        "pyvul_test": {
+          "n": 15,
+          "f1": 0.696,
+          "macro_f1": 0.348,
+          "tp": 8,
+          "fn": 0,
+          "fp": 7,
+          "tn": 0
+        },
+        "codedna": {
+          "n": 21,
+          "f1": 0.737,
+          "macro_f1": 0.76,
+          "tp": 7,
+          "fn": 2,
+          "fp": 3,
+          "tn": 9
+        },
+        "cybernative": {
+          "n": 90,
+          "f1": 0.772,
+          "macro_f1": 0.689,
+          "tp": 44,
+          "fn": 1,
+          "fp": 25,
+          "tn": 20
+        }
+      }
+    },
+    {
+      "representation": "abstract+sinks",
+      "mixed_training": true,
+      "coverage": {
+        "owasp_train": "338/338",
+        "owasp_val": "63/63",
+        "owasp_test": "53/53",
+        "pyvul_train": "68/68",
+        "pyvul_val": "15/15",
+        "pyvul_test": "15/15",
+        "codedna": "21/21",
+        "cybernative": "90/90"
+      },
+      "trials": [
+        {
+          "kind": "linearsvc",
+          "C": 0.1,
+          "train": {
+            "n": 406,
+            "f1": 0.854,
+            "macro_f1": 0.87,
+            "tp": 152,
+            "fn": 3,
+            "fp": 49,
+            "tn": 202
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.884,
+              "macro_f1": 0.912,
+              "tp": 19,
+              "fn": 3,
+              "fp": 2,
+              "tn": 39
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.696,
+              "macro_f1": 0.348,
+              "tp": 8,
+              "fn": 0,
+              "fp": 7,
+              "tn": 0
+            }
+          },
+          "selection": 0.34782608695652173,
+          "mean": 0.629783035072545
+        },
+        {
+          "kind": "linearsvc",
+          "C": 1.0,
+          "train": {
+            "n": 406,
+            "f1": 0.948,
+            "macro_f1": 0.956,
+            "tp": 155,
+            "fn": 0,
+            "fp": 17,
+            "tn": 234
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.93,
+              "macro_f1": 0.947,
+              "tp": 20,
+              "fn": 2,
+              "fp": 1,
+              "tn": 40
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.667,
+              "macro_f1": 0.667,
+              "tp": 5,
+              "fn": 3,
+              "fp": 2,
+              "tn": 5
+            }
+          },
+          "selection": 0.6666666666666666,
+          "mean": 0.8068553282899038
+        },
+        {
+          "kind": "logistic",
+          "C": 0.3,
+          "train": {
+            "n": 406,
+            "f1": 0.839,
+            "macro_f1": 0.855,
+            "tp": 151,
+            "fn": 4,
+            "fp": 54,
+            "tn": 197
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.864,
+              "macro_f1": 0.895,
+              "tp": 19,
+              "fn": 3,
+              "fp": 3,
+              "tn": 38
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.696,
+              "macro_f1": 0.348,
+              "tp": 8,
+              "fn": 0,
+              "fp": 7,
+              "tn": 0
+            }
+          },
+          "selection": 0.34782608695652173,
+          "mean": 0.6215294514605225
+        },
+        {
+          "kind": "logistic",
+          "C": 3.0,
+          "train": {
+            "n": 406,
+            "f1": 0.908,
+            "macro_f1": 0.921,
+            "tp": 153,
+            "fn": 2,
+            "fp": 29,
+            "tn": 222
+          },
+          "validation": {
+            "owasp": {
+              "n": 63,
+              "f1": 0.909,
+              "macro_f1": 0.93,
+              "tp": 20,
+              "fn": 2,
+              "fp": 2,
+              "tn": 39
+            },
+            "pyvul": {
+              "n": 15,
+              "f1": 0.7,
+              "macro_f1": 0.55,
+              "tp": 7,
+              "fn": 1,
+              "fp": 5,
+              "tn": 2
+            }
+          },
+          "selection": 0.55,
+          "mean": 0.7400776053215078
+        }
+      ],
+      "selected": {
+        "kind": "linearsvc",
+        "C": 1.0
+      },
+      "refit_train": {
+        "n": 484,
+        "f1": 0.944,
+        "macro_f1": 0.953,
+        "tp": 185,
+        "fn": 0,
+        "fp": 22,
+        "tn": 277
+      },
+      "tests": {
+        "owasp_test": {
+          "n": 53,
+          "f1": 0.976,
+          "macro_f1": 0.98,
+          "tp": 20,
+          "fn": 0,
+          "fp": 1,
+          "tn": 32
+        },
+        "pyvul_test": {
+          "n": 15,
+          "f1": 0.632,
+          "macro_f1": 0.498,
+          "tp": 6,
+          "fn": 2,
+          "fp": 5,
+          "tn": 2
+        },
+        "codedna": {
+          "n": 21,
+          "f1": 0.8,
+          "macro_f1": 0.809,
+          "tp": 8,
+          "fn": 1,
+          "fp": 3,
+          "tn": 9
+        },
+        "cybernative": {
+          "n": 90,
+          "f1": 0.804,
+          "macro_f1": 0.74,
+          "tp": 45,
+          "fn": 0,
+          "fp": 22,
+          "tn": 23
+        }
+      }
+    }
+  ]
+}

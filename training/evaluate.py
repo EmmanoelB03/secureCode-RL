@@ -18,7 +18,7 @@ from training.baselines import RandomAgent, RuleBasedAgent
 
 def rollout(agent, records, max_steps=6, rewards=None, *, env_type=SecureCodeEnv):
     env = env_type(records, max_steps=max_steps, rewards=rewards)
-    learned = isinstance(agent, QLearningAgent)
+    learned = hasattr(agent, 'visits')  # tabular or linear Q-Learning
     episodes = []
     for i, row in enumerate(records):
         state, _ = env.reset(options={'index': i})

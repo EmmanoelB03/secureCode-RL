@@ -2,11 +2,13 @@ from backend.app.agents.qlearning import QLearningAgent
 from backend.app.environment.securecode import SecureCodeEnv, Rewards
 
 
-def fit(records, config, seed, *, env_type=SecureCodeEnv):
+def fit(records, config, seed, *, env_type=SecureCodeEnv, agent_factory=None):
     if config['episodes'] < 1:
         raise ValueError('episodes must be positive')
     env = env_type(records, config['max_steps'], Rewards(**config['rewards']))
-    agent = QLearningAgent(env.observation_space.n, seed=seed, **{k:config[k] for k in ('alpha','gamma','epsilon','epsilon_min','epsilon_decay')})
+    params = {k: config[k] for k in ('alpha', 'gamma', 'epsilon', 'epsilon_min', 'epsilon_decay')}
+    factory = agent_factory or QLearningAgent
+    agent = factory(env.observation_space.n, seed=seed, **params)
     history=[]
     for episode in range(config['episodes']):
         state,_ = env.reset(seed=seed if episode==0 else None)

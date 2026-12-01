@@ -15,9 +15,9 @@ class RuleBasedAgent:
         self.dims = dims
 
     def act(self, state, deterministic=True):
-        mask, count, last, remaining, pending, status, applicable = np.unravel_index(state, self.dims)
+        applicable, last, remaining, pending = np.unravel_index(state, self.dims)
         if pending:
             return 3
-        if applicable:
+        if applicable and remaining >= 2:
             return next(a for i,a in enumerate(FIX_ACTIONS) if applicable & (1 << i))
         return 4

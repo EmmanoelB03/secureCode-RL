@@ -35,6 +35,11 @@
     return { left, right };
   }
   let diff = $derived(repair && repair.changed ? diffLines(repair.original, repair.modified) : null);
+  // Changed lines first: the edit is often far below the license header, out of view in the full diff.
+  let changes = $derived(diff ? [
+    ...diff.left.map((l, i) => ({ ...l, n: i + 1, order: 0 })).filter(l => l.kind === 'del'),
+    ...diff.right.map((l, i) => ({ ...l, n: i + 1, order: 1 })).filter(l => l.kind === 'add'),
+  ].sort((a, b) => a.n - b.n || a.order - b.order) : []);
   function edited() { analysis = null; analyzedCorrection = false; repair = null; error = ''; }
   async function sample() {
     busy = 'sample'; error = '';
@@ -83,7 +88,7 @@
     {#if error}<p class="error" role="alert">{error}</p>{/if}
     {#if !analysis && !repair}<div class="empty-state"><div class="empty-icon">⌕</div><h3>Comece com uma análise</h3><p>Os alertas, suas categorias e as decisões do agente aparecerão aqui.</p></div>{/if}
     {#if analysis}
-      {#if analysis.classification}<article class="finding"><h3>Classificação por IA</h3><p>{analysis.classification.label}</p><small>{analysis.classification.model || ""} · {analysis.classification.version || ""}</small><p class="notice">{analysis.classification.notice || ""}</p>{#if analysis.classification.status === "completed" && analysis.syntax_valid && analysis.classification.positive !== !!analysis.alerts.length}<p class="notice">O classificador e as regras AST divergem. Revise os indícios abaixo.</p>{/if}</article>{/if}
+      {#if analysis.classification}<article class="finding"><h3>Classificação por IA</h3><p>{analysis.classification.label}</p><small>{analysis.classification.model || ""} · {analysis.classification.version || ""}</small><p class="notice">{analysis.classification.notice || ""}</p>{#if analysis.classification.evidence?.length}<p class="mono" style="font-size:.85em">Atributos usados: {analysis.classification.evidence.join(" · ")}</p>{/if}{#if analysis.classification.status === "completed" && analysis.syntax_valid && analysis.classification.positive !== !!analysis.alerts.length}<p class="notice">O classificador e as regras AST divergem. Revise os indícios abaixo.</p>{/if}</article>{/if}
       <h3>Indícios das regras AST</h3>
       {#if !analysis.syntax_valid}<p class="error">Sintaxe incompatível: {analysis.error}</p>{/if}
       {#each analysis.alerts as alert}<article class="finding"><div class="flex justify-between gap-2"><span class="status detected">Possível vulnerabilidade</span><span class="mono">L{alert.line}</span></div><h3>CWE-{alert.cwe} <span> / {alert.sink}</span></h3><p>{alert.owasp}</p><small>{alert.message}</small></article>{/each}
@@ -140,10 +145,14 @@
         {busy === 'reanalyze' ? 'Reanalisando…' : 'Reanalisar código corrigido'}
       </button>
     </div>
+    <div class="p-6">
+      <h3>Linhas alteradas ({changes.filter(c => c.kind === 'add').length} adicionadas · {changes.filter(c => c.kind === 'del').length} removidas)</h3>
+      <pre style="height:auto;max-height:320px">{#each changes as c}<span class="line {c.kind}">{c.kind === 'add' ? '+' : '−'} L{c.n}  {c.text || ' '}</span>{/each}</pre>
+    </div>
     <div class="diff-grid">
       <div><h3>Original</h3><pre>{#each diff.left as line}<span class="line {line.kind}">{line.text || ' '}</span>{/each}</pre></div>
       <div><h3>Código corrigido</h3><pre>{#each diff.right as line}<span class="line {line.kind}">{line.text || ' '}</span>{/each}</pre></div>
     </div>
   </section>
 {/if}
-<div class="scope-note"><strong>Escopo do experimento v2</strong><span>Q-Learning: SQLite · Cookies Secure (exigem HTTPS) · Bytes aleatórios do SO.</span><span>Regras gerais: SQL parametrizado · subprocess sem shell · ast.literal_eval · cookies Secure · SystemRandom; abstenção com motivo quando não há reescrita segura.</span></div>
+<div class="scope-note"><strong>Escopo do experimento v3</strong><span>Q-Learning: SQLite parametrizado · shlex.quote em comando via shell · eval → ast.literal_eval · Cookies Secure (exigem HTTPS) · Bytes aleatórios do SO.</span><span>Regras gerais: SQL parametrizado · subprocess sem shell · ast.literal_eval · cookies Secure · SystemRandom; abstenção com motivo quando não há reescrita segura.</span></div>

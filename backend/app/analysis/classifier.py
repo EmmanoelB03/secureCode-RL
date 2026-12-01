@@ -4,49 +4,42 @@ from functools import lru_cache
 import joblib
 import sklearn
 from backend.app.datasets.core import ROOT, digest
-from backend.app.analysis.static import analyze
-from training.supervised import cleaned_source
+from training.abstract_features import sink_tokens
+
+UNINFORMATIVE = {'NOSINK', 'NOPARSE'}
+
 
 @lru_cache(maxsize=1)
 def load_model():
-    folder=ROOT/'artifacts/supervised'
-    meta=json.loads((folder/'model.json').read_text())
-    if meta['sklearn']!=sklearn.__version__ or meta['preprocessing_sha256']!=digest((ROOT/'training/supervised.py').read_bytes()):
+    folder = ROOT / 'artifacts/supervised'
+    meta = json.loads((folder / 'model.json').read_text())
+    if meta.get('representation') != 'sink_features':
         raise ValueError('Modelo incompatível; execute training/fit_supervised.py')
-    if meta['model_sha256']!=digest((folder/'model.joblib').read_bytes()):
+    if (meta['sklearn'] != sklearn.__version__
+            or meta['preprocessing_sha256'] != digest((ROOT / 'training/supervised.py').read_bytes())
+            or meta['features_sha256'] != digest((ROOT / 'training/abstract_features.py').read_bytes())):
+        raise ValueError('Modelo incompatível; execute training/fit_supervised.py')
+    if meta['model_sha256'] != digest((folder / 'model.joblib').read_bytes()):
         raise ValueError('Integridade do modelo inválida')
-    return joblib.load(folder/'model.joblib'),meta
+    return joblib.load(folder / 'model.joblib'), meta
 
-@lru_cache(maxsize=1)
-def load_reference(meta_hash):
-    folder = ROOT / 'artifacts/supervised/reference.joblib'
-    if digest(folder.read_bytes()) != meta_hash:
-        raise ValueError('Integridade da referência de treino inválida')
-    return joblib.load(folder)
 
 def classify(code):
-    model,meta=load_model()
-    try:
-        text,_=cleaned_source(code)
-    except ValueError:
-        return dict(status='unsupported', label='Código incompleto ou sintaxe não suportada',
-                    version=meta['version'], notice='Não foi possível tokenizar este trecho com segurança.')
-    if not text.strip():
-        return dict(status='unsupported',label='Entrada sem tokens de código',version=meta['version'])
-    vector = model.named_steps['tfidf'].transform([text])
-    reference = load_reference(meta['reference_sha256'])
-    similarity = float((vector @ reference.T).max())
-    if similarity < meta['domain_threshold']:
-        alerts = analyze(code)['alerts']
-        if alerts:
-            return dict(status='completed', positive=True, label='Possível vulnerabilidade (regra AST)',
-                        version=meta['version'], model='AST + triagem de domínio',
-                        notice='Código distante dos exemplos de treino; a classificação estatística foi substituída por indícios AST. Revisão humana necessária.')
-        return dict(status='inconclusive', label='Análise inconclusiva fora do domínio de treino',
-                    version=meta['version'], model='AST + triagem de domínio',
-                    notice='Nenhuma regra encontrou indícios, mas o modelo não é confiável para este padrão. Revise manualmente.')
-    positive=bool(model.named_steps['clf'].predict(vector)[0])
-    return dict(status='completed',positive=positive,
-        label='Possível vulnerabilidade' if positive else 'Não identificada pelo modelo',
-        version=meta['version'],model=meta['selected']['kind'],
-        notice='Classificação experimental do arquivo; não localiza falhas nem comprova segurança. Sem validação externa.')
+    model, meta = load_model()
+    if not code.strip():
+        return dict(status='unsupported', label='Entrada sem tokens de código', version=meta['version'])
+    tokens = sink_tokens(code)
+    evidence = sorted({t for t in tokens if t not in UNINFORMATIVE})
+    if not evidence:
+        return dict(status='inconclusive', label='Análise inconclusiva: nenhum ponto sensível conhecido',
+                    version=meta['version'], model='atributos de sink',
+                    notice=('O modelo só decide quando encontra SQL, comandos, eval/exec, aleatoriedade ou '
+                            'cookies. Ausência desses pontos não comprova que o código é seguro.'))
+    positive = bool(model.predict([' '.join(tokens)])[0])
+    notice = 'Classificação experimental do arquivo pelo formato dos pontos sensíveis; não comprova segurança.'
+    if 'NOPARSE' in tokens:
+        notice += ' Sintaxe não suportada pelo parser: atributos extraídos por padrões textuais.'
+    return dict(status='completed', positive=positive,
+                label='Possível vulnerabilidade' if positive else 'Não identificada pelo modelo',
+                version=meta['version'], model='LinearSVC (atributos de sink)', evidence=evidence,
+                notice=notice)

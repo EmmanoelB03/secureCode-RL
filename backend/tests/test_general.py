@@ -138,3 +138,34 @@ def test_unfixable_example_reports_reasons():
 def test_unquoted_slots_only_in_value_positions(sql, ok):
     code = f'def f(c, a, b, v, n):\n    c.execute({sql})\n'
     assert (fix(code)[0] != code) is ok
+
+
+def test_sql_query_printed_before_execute_is_still_parameterized():
+    from backend.app.transformations.general import general_transform, validate_general
+    code = '''import sqlite3
+
+def login(conn, usuario, senha):
+    query = f"SELECT id FROM usuarios WHERE usuario = '{usuario}' AND senha = '{senha}'"
+    print(f"  [SQL] {query}")
+    return conn.execute(query).fetchone()
+
+def buscar(conn, nome):
+    query = "SELECT id FROM usuarios WHERE usuario LIKE '%" + nome + "%'"
+    logger.debug(query)
+    return conn.execute(query).fetchall()
+'''
+    result = general_transform(code, 0)
+    assert result['status'] == 'proposed'
+    assert "conn.execute(query, (usuario, senha))" in result['code']
+    assert "LIKE ?'" in result['code'] and "(f'%{nome}%',)" in result['code']
+    assert validate_general(code, result['code'], 0)['security_verified']
+
+
+def test_sql_query_reused_by_other_code_is_refused():
+    from backend.app.transformations.general import general_transform
+    code = '''def f(conn, nome):
+    query = f"SELECT id FROM t WHERE nome = '{nome}'"
+    cache[query] = 1
+    return conn.execute(query)
+'''
+    assert general_transform(code, 0)['status'] == 'incompatible'

@@ -1,4 +1,13 @@
-"""Compare repair priorities with time to propose and validate only one edit."""
+"""Compare repair priorities with time to propose and validate only one edit.
+
+Three learners face the same task:
+* ``q_learning``: tabular, state = absolute site counts (seen pairs only);
+* ``q_learning_relative``: tabular, state = which repair is larger, so unseen
+  count pairs fall into states already visited (state abstraction);
+* ``linear_q``: absolute counts, Q(s, a) = w_a · x(s) with shared weights
+  (function approximation).
+"""
+from functools import partial
 
 import json
 
@@ -7,6 +16,7 @@ import yaml
 from gymnasium.spaces import Discrete
 
 from backend.app.datasets.core import ROOT
+from backend.app.agents.linear_q import LinearQAgent
 from backend.app.environment.securecode import STOP_ACTION, VALIDATE_ACTION, SecureCodeEnv
 from backend.app.transformations.registry import transform
 from training.evaluate import rollout
@@ -51,6 +61,43 @@ class RepairPriorityEnv(SecureCodeEnv):
         return state, reward, terminated, truncated, info
 
 
+class RelativePriorityEnv(RepairPriorityEnv):
+    """Same task; the state keeps comparisons instead of counts.
+
+    (sign(cookies - random), cookies > 0, random > 0, rank of the pending
+    repair, steps left).  The pending rank says whether the proposed edit was
+    the larger one: without it the validation reward of both choices would be
+    averaged in a single state and the proposal could not be credited.
+    """
+
+    def __init__(self, records, max_steps, rewards):
+        super().__init__(records, max_steps, rewards)
+        self.dims = (3, 2, 2, 4, max_steps + 1)
+        self.observation_space = Discrete(int(np.prod(self.dims)))
+
+    def features(self):
+        source = self.before_pending if self.pending else self.code
+        cookies, random_bytes = repair_counts(source)
+        pending = 0
+        if self.pending:
+            counts = dict(zip(REPAIR_ACTIONS, (cookies, random_bytes)))
+            mine = counts.pop(self.pending_action)
+            pending = int(np.sign(mine - next(iter(counts.values())))) + 2
+        return (int(np.sign(cookies - random_bytes)) + 1, int(cookies > 0), int(random_bytes > 0),
+                pending, self.max_steps - self.steps)
+
+
+def linear_features(dims, state):
+    """x(s) for the absolute-count state, scaled to [0, 1]."""
+    cookies, random_bytes, pending_sites, remaining = np.unravel_index(state, dims)
+    return np.array([1., cookies / MAX_SITES, random_bytes / MAX_SITES, pending_sites / MAX_SITES,
+                     remaining / (dims[-1] - 1)])
+
+
+def linear_agent(dims):
+    return partial(LinearQAgent, features=partial(linear_features, dims), n_features=5)
+
+
 class PriorityRuleAgent:
     def __init__(self, dims, *, prioritize_count=False):
         self.dims = dims
@@ -89,8 +136,8 @@ def make_cases(prefix, pairs):
     return records
 
 
-def evaluate_priority(agent, records, env, *, replay_ids=()):
-    episodes = rollout(agent, records, env.max_steps, env.rewards, env_type=RepairPriorityEnv)
+def evaluate_priority(agent, records, env, *, replay_ids=(), env_type=RepairPriorityEnv):
+    episodes = rollout(agent, records, env.max_steps, env.rewards, env_type=env_type)
     limits = [max(repair_counts(record['code'])) for record in records]
     validated = [sum(entry.get('validated_sites', 0) for entry in ep['trace']) for ep in episodes]
     summary = dict(
@@ -129,14 +176,19 @@ def run_experiment(*, include_replays=False):
     results = []
     for seed in config['seeds']:
         learned, _, env = fit(training, config, seed, env_type=RepairPriorityEnv)
+        relative, _, _ = fit(training, config, seed, env_type=RelativePriorityEnv)
+        linear, _, _ = fit(training, config, seed, env_type=RepairPriorityEnv,
+                           agent_factory=linear_agent(env.dims))
         policies = {
-            'q_learning': learned,
-            'fixed_order': PriorityRuleAgent(env.dims),
-            'largest_repair_first': PriorityRuleAgent(env.dims, prioritize_count=True),
+            'q_learning': (learned, RepairPriorityEnv),
+            'q_learning_relative': (relative, RelativePriorityEnv),
+            'linear_q': (linear, RepairPriorityEnv),
+            'fixed_order': (PriorityRuleAgent(env.dims), RepairPriorityEnv),
+            'largest_repair_first': (PriorityRuleAgent(env.dims, prioritize_count=True), RepairPriorityEnv),
         }
         for group, records in evaluation.items():
-            for policy, agent in policies.items():
-                metrics = evaluate_priority(agent, records, env, replay_ids=replay_ids)
+            for policy, (agent, env_type) in policies.items():
+                metrics = evaluate_priority(agent, records, env, replay_ids=replay_ids, env_type=env_type)
                 results.append(dict(seed=seed, group=group, policy=policy, **metrics))
     report = dict(
         max_steps=config['max_steps'],

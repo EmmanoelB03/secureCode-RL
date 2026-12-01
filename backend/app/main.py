@@ -117,6 +117,20 @@ def current_metrics():
     return read_json('artifacts/metrics/dashboard-current.json')
 
 
+@app.get('/api/v1/model/metrics/{run}')
+def run_metrics(run: str):
+    """Earlier Q-Learning runs kept for comparison: v2 (available actions) and the original."""
+    if run not in ('v2', 'original'):
+        raise HTTPException(404, 'Execução não encontrada.')
+    return read_json(f'artifacts/metrics/dashboard-{run}.json')
+
+
+@app.get('/api/v1/model/comparison')
+def model_comparison():
+    """All classifier families, word TF-IDF versus sink features, under one protocol."""
+    return read_json('artifacts/supervised/model_comparison.json')
+
+
 @app.get('/api/v1/model/supervised')
 def supervised_metrics():
     """Out-of-fold file classification results: linear families, baselines and the post-hoc MLP run."""
@@ -147,6 +161,11 @@ def repair_priority_experiment():
     from training.repair_priority import run_experiment
 
     return run_experiment(include_replays=True)
+
+
+@app.get('/api/v1/experiments/multi-repair')
+def multi_repair_experiment():
+    return read_json('artifacts/metrics/multi_repair.json')
 
 
 @app.get('/api/v1/experiments/{experiment_id}')

@@ -5,7 +5,7 @@ import numpy as np
 from gymnasium import spaces
 
 from backend.app.analysis.static import analyze
-from backend.app.transformations.registry import transform, applicable, FIX_ACTIONS, CWES
+from backend.app.transformations.registry import transform, applicable, FIX_ACTIONS
 from backend.app.validation.checks import validate
 
 VALIDATE_ACTION = 3
@@ -19,7 +19,7 @@ ACTIONS = {
     5: 'FIX_SECURE_COOKIE',
     6: 'FIX_RANDOM_BYTES',
 }
-STATE_SCHEMA = 2
+STATE_SCHEMA = 3
 
 
 @dataclass(frozen=True)
@@ -42,16 +42,17 @@ class SecureCodeEnv(gym.Env):
             raise ValueError('Nonempty records and positive max_steps required')
         self.records, self.max_steps = records, max_steps
         self.rewards = rewards or Rewards()
-        self.dims = (32, 4, 5, max_steps + 1, 2, 4, 8)
+        # State v3: applicable repairs (bitmask), last outcome, steps left, pending edit.
+        # v2 also held the CWE alert mask, alert count and syntax status: ~287k states
+        # for a few hundred files, most never visited. v3 keeps only what the policy acts on.
+        self.dims = (1 << len(FIX_ACTIONS), 5, max_steps + 1, 2)
         self.observation_space = spaces.Discrete(int(np.prod(self.dims)))
         self.action_space = spaces.Discrete(len(ACTIONS))
         self.done = True
 
     def features(self):
-        result = analyze(self.code)
-        mask = sum(1 << i for i, cwe in enumerate(CWES) if any(a['cwe'] == cwe for a in result['alerts']))
-        return (mask, min(len(result['alerts']), 3), self.last, self.max_steps - self.steps,
-                int(self.pending), self.status, sum(1 << i for i,a in enumerate(FIX_ACTIONS) if a in applicable(self.code)))
+        mask = sum(1 << i for i, a in enumerate(FIX_ACTIONS) if a in applicable(self.code))
+        return (mask, self.last, self.max_steps - self.steps, int(self.pending))
 
     def observation(self):
         return int(np.ravel_multi_index(self.features(), self.dims))

@@ -1,0 +1,134 @@
+{
+  "protocol": "All tested classifier families under one protocol, for the presentation table.\n\n* Grouped 4-fold CV on the 454 OWASP files (same folds as before): per fold the\n  hyperparameter is chosen on validation macro-F1, F1 is reported on train,\n  validation and test (test after refit on train + validation).\n* Transfer: refit on OWASP train + validation (401 files) with the most chosen\n  setting, applied unchanged to CodeDNA (21) and CyberNative (90).\n* Inputs: word TF-IDF of the cleaned source (old) and sink features (served).\nExternal sources were inspected earlier: post-hoc evidence only.",
+  "results": [
+    {
+      "representation": "-",
+      "family": "ast_rules",
+      "train": null,
+      "validation": null,
+      "test": 0.8665885765283355,
+      "codedna": 0.9411764705882353,
+      "cybernative": 0.8411214953271028
+    },
+    {
+      "representation": "words",
+      "family": "majority",
+      "setting": 0,
+      "train": 0.0,
+      "validation": 0.0,
+      "test": 0.0,
+      "codedna": 0.0,
+      "cybernative": 0.0
+    },
+    {
+      "representation": "words",
+      "family": "logistic",
+      "setting": 2,
+      "train": 0.9276912435135878,
+      "validation": 0.8897524211184005,
+      "test": 0.905679209885566,
+      "codedna": 0.0,
+      "cybernative": 0.0
+    },
+    {
+      "representation": "words",
+      "family": "linearsvc",
+      "setting": 2,
+      "train": 0.97339617796059,
+      "validation": 0.9268917105015503,
+      "test": 0.9287031867743737,
+      "codedna": 0.0,
+      "cybernative": 0.4745762711864407
+    },
+    {
+      "representation": "words",
+      "family": "mlp",
+      "setting": 1,
+      "train": 0.9817204770779944,
+      "validation": 0.879099830608337,
+      "test": 0.905219125263116,
+      "codedna": 0.0,
+      "cybernative": 0.0
+    },
+    {
+      "representation": "words",
+      "family": "rbf_svm",
+      "setting": 1,
+      "train": 0.9817048125768766,
+      "validation": 0.8970492903720751,
+      "test": 0.8838473897182312,
+      "codedna": 0.0,
+      "cybernative": 0.0
+    },
+    {
+      "representation": "words",
+      "family": "complement_nb",
+      "setting": 0,
+      "train": 0.7810164888190366,
+      "validation": 0.634945998890507,
+      "test": 0.7422502219250187,
+      "codedna": 0.47058823529411764,
+      "cybernative": 0.6666666666666666
+    },
+    {
+      "representation": "sinks",
+      "family": "majority",
+      "setting": 0,
+      "train": 0.0,
+      "validation": 0.0,
+      "test": 0.0,
+      "codedna": 0.0,
+      "cybernative": 0.0
+    },
+    {
+      "representation": "sinks",
+      "family": "logistic",
+      "setting": 1,
+      "train": 0.9133550158440809,
+      "validation": 0.905719849093343,
+      "test": 0.8985261620645261,
+      "codedna": 0.631578947368421,
+      "cybernative": 0.8888888888888888
+    },
+    {
+      "representation": "sinks",
+      "family": "linearsvc",
+      "setting": 0,
+      "train": 0.9123749493988982,
+      "validation": 0.905719849093343,
+      "test": 0.9027482557603039,
+      "codedna": 0.7058823529411765,
+      "cybernative": 0.9
+    },
+    {
+      "representation": "sinks",
+      "family": "mlp",
+      "setting": 0,
+      "train": 0.9149827657619973,
+      "validation": 0.9004642832367118,
+      "test": 0.9143223763630975,
+      "codedna": 0.625,
+      "cybernative": 0.8888888888888888
+    },
+    {
+      "representation": "sinks",
+      "family": "rbf_svm",
+      "setting": 0,
+      "train": 0.9123749493988982,
+      "validation": 0.8906849620705042,
+      "test": 0.8917517291387773,
+      "codedna": 0.7619047619047619,
+      "cybernative": 0.9
+    },
+    {
+      "representation": "sinks",
+      "family": "complement_nb",
+      "setting": 0,
+      "train": 0.9123749493988982,
+      "validation": 0.9003650967506389,
+      "test": 0.9027482557603039,
+      "codedna": 0.625,
+      "cybernative": 0.8888888888888888
+    }
+  ]
+}

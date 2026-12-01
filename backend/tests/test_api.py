@@ -46,7 +46,8 @@ def test_priority_experiment_replays_two_action_cases():
         for row in report['results'] if row['group'] == case['group'] and row['seed'] == seed
     }
     assert {policy: replay['validated_sites'] for policy, replay in replays.items()} == {
-        'q_learning': 1, 'fixed_order': 1, 'largest_repair_first': 3,
+        'q_learning': 1, 'q_learning_relative': 3, 'linear_q': 3,
+        'fixed_order': 1, 'largest_repair_first': 3,
     }
     assert all(len(replay['trace']) == report['max_steps'] for replay in replays.values())
     assert all(replay['trace'][-1]['outcome'] == 'validated' for replay in replays.values())
@@ -63,10 +64,10 @@ def test_dashboard_current_metrics_include_retrained_policy():
     for run in runs:
         rows = {row['policy']: row['metrics'] for row in cv['pooled'] if row['seed'] == run['seed']}
         learned, rules = rows['q_learning'], rows['rule_based']
-        assert learned['validated'] == learned['treatable'] == 45
+        assert learned['validated'] == learned['treatable'] == 67
         assert learned['mean_reward'] == rules['mean_reward']
         assert learned['mean_actions'] == rules['mean_actions']
-        assert learned['unseen_state_actions'] == 35
+        assert learned['unseen_state_actions'] == 0
 
 
 def test_dataset_and_trained_api():

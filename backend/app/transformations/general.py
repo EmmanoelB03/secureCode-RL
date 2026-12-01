@@ -263,15 +263,38 @@ def _blocks(tree):
                                  if not isinstance(c, (ast.stmt, ast.excepthandler, ast.match_case)))
 
 
+LOGGERS = {'logging', 'logger', 'log', 'LOGGER', 'LOG'}
+
+
+def _display_only(stmts):
+    """Name nodes read only to be shown: arguments of print() or logger/logging calls."""
+    shown = set()
+    for s in stmts:
+        for call in ast.walk(s):
+            if not isinstance(call, ast.Call):
+                continue
+            func = call.func
+            display = (isinstance(func, ast.Name) and func.id == 'print') or (
+                isinstance(func, ast.Attribute) and isinstance(func.value, ast.Name) and func.value.id in LOGGERS)
+            if display:
+                shown |= {id(n) for a in list(call.args) + [k.value for k in call.keywords] for n in ast.walk(a)}
+    return shown
+
+
 def _resolve(name, block, i):
-    """Latest `name = ...` before block[i], if `name` is read exactly once afterwards (in block[i])."""
+    """Latest `name = ...` before block[i], if `name` is read exactly once afterwards (in block[i]).
+
+    Reads that only display the query (print/logging) do not count: after the
+    rewrite they show the placeholder form, which changes no program state.
+    """
     for j in range(i - 1, -1, -1):
         prev = block[j]
         if isinstance(prev, ast.Assign) and len(prev.targets) == 1 \
                 and isinstance(prev.targets[0], ast.Name) and prev.targets[0].id == name:
             later = block[j + 1:]
+            shown = _display_only(later)
             reads = sum(isinstance(n, ast.Name) and n.id == name and isinstance(n.ctx, ast.Load)
-                        for s in later for n in ast.walk(s))
+                        and id(n) not in shown for s in later for n in ast.walk(s))
             writes = any(isinstance(n, ast.Name) and n.id == name and isinstance(n.ctx, ast.Store)
                          for s in block[j + 1:i + 1] for n in ast.walk(s))
             return (prev, j) if reads == 1 and not writes else (None, j)

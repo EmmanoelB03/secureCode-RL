@@ -1,87 +1,46 @@
 {
-  "version": "supervised-2-domain-aware",
+  "version": "supervised-3-sink-features",
+  "representation": "sink_features",
   "sklearn": "1.9.1",
   "selected": {
     "kind": "linearsvc",
-    "C": 1.0,
+    "representation": "sink_features",
+    "C": 0.1,
     "class_weight": "balanced",
-    "validation_macro_f1": 0.9285714285714286
+    "train_f1": 0.905511811023622,
+    "validation_f1": 0.88,
+    "validation_macro_f1": 0.9005263157894736
   },
   "candidates": [
     {
-      "kind": "logistic",
-      "C": 0.1,
-      "class_weight": null,
-      "validation_macro_f1": 0.3942307692307692
-    },
-    {
-      "kind": "logistic",
+      "kind": "linearsvc",
+      "representation": "sink_features",
       "C": 0.1,
       "class_weight": "balanced",
-      "validation_macro_f1": 0.6230053191489362
+      "train_f1": 0.905511811023622,
+      "validation_f1": 0.88,
+      "validation_macro_f1": 0.9005263157894736
     },
     {
-      "kind": "logistic",
-      "C": 1.0,
-      "class_weight": null,
-      "validation_macro_f1": 0.5153846153846154
-    },
-    {
-      "kind": "logistic",
+      "kind": "linearsvc",
+      "representation": "sink_features",
       "C": 1.0,
       "class_weight": "balanced",
-      "validation_macro_f1": 0.7739234449760766
+      "train_f1": 0.905511811023622,
+      "validation_f1": 0.88,
+      "validation_macro_f1": 0.9005263157894736
     },
     {
-      "kind": "logistic",
-      "C": 10.0,
-      "class_weight": null,
-      "validation_macro_f1": 0.7331378299120235
-    },
-    {
-      "kind": "logistic",
+      "kind": "linearsvc",
+      "representation": "sink_features",
       "C": 10.0,
       "class_weight": "balanced",
-      "validation_macro_f1": 0.8278165806255694
-    },
-    {
-      "kind": "linearsvc",
-      "C": 0.1,
-      "class_weight": null,
-      "validation_macro_f1": 0.5153846153846154
-    },
-    {
-      "kind": "linearsvc",
-      "C": 0.1,
-      "class_weight": "balanced",
-      "validation_macro_f1": 0.7739234449760766
-    },
-    {
-      "kind": "linearsvc",
-      "C": 1.0,
-      "class_weight": null,
-      "validation_macro_f1": 0.8492822966507176
-    },
-    {
-      "kind": "linearsvc",
-      "C": 1.0,
-      "class_weight": "balanced",
-      "validation_macro_f1": 0.9285714285714286
-    },
-    {
-      "kind": "linearsvc",
-      "C": 10.0,
-      "class_weight": null,
-      "validation_macro_f1": 0.9267441860465117
-    },
-    {
-      "kind": "linearsvc",
-      "C": 10.0,
-      "class_weight": "balanced",
-      "validation_macro_f1": 0.9267441860465117
+      "train_f1": 0.905511811023622,
+      "validation_f1": 0.88,
+      "validation_macro_f1": 0.9005263157894736
     }
   ],
-  "selection": "demonstrative validation macro-F1 only; refit train+validation",
+  "selection": "validation macro-F1 only; refit train+validation; smallest C on ties",
   "training_ids": [
     "BenchmarkTest00025",
     "BenchmarkTest00027",
@@ -486,10 +445,37 @@
     "BenchmarkTest01134"
   ],
   "test_used": false,
+  "feature_weights": {
+    "RAND_WEAK": 1.2526,
+    "COOKIE_INSECURE": 0.9377,
+    "INJ_DYN": 0.3015,
+    "INJ_DYN_TAINT": 0.3015,
+    "SINK_SQL_DYN": 0.2687,
+    "SINK_SQL_DYN_TAINT": 0.2687,
+    "INJ_TAINT": 0.1734,
+    "SINK_CMD": 0.11,
+    "SINK_CMD_DYN": 0.11,
+    "SINK_CMD_DYN_TAINT": 0.11,
+    "INJ_OPAQUE": 0.0096,
+    "INJ_OPAQUE_TAINT": 0.0096,
+    "SINK_EVAL_OPAQUE": 0.0096,
+    "SINK_EVAL_OPAQUE_TAINT": 0.0096,
+    "SINK_SQL": -0.0132,
+    "SINK_EVAL": -0.0613,
+    "INJ_STATIC_TAINT": -0.083,
+    "SINK_EVAL_STATIC": -0.083,
+    "SINK_EVAL_STATIC_TAINT": -0.083,
+    "NOPARSE": -0.2227,
+    "INJ_CLEAN": -0.2435,
+    "INJ_STATIC_CLEAN": -0.2435,
+    "SAFE_API": -0.2435,
+    "SINK_SQL_STATIC": -0.2435,
+    "SINK_SQL_STATIC_CLEAN": -0.2435,
+    "INJ_STATIC": -0.2826,
+    "COOKIE_SECURE": -0.387,
+    "RAND_STRONG": -0.9866
+  },
   "preprocessing_sha256": "5fdf939709acbb2c87a5fa49dc18ce312d0e1ca235bfb12b29ffce7275db5960",
-  "model_sha256": "c22a6b3dcd4bff531c1b81d3484309ae138564be1b4694e3b5c4f6b307690f64",
-  "reference_sha256": "f433f4c446f1194e88dea9bd8bfc2a7e0451527fcebc21fa630ae2f06ebcdf51",
-  "reference_examples": 401,
-  "domain_threshold": 0.5,
-  "domain_note": "Exploratory threshold chosen after inspecting external examples; not independently validated."
+  "features_sha256": "9382a4a943bcce146054b772a9df85fd33d8d73964b1fe2d25eb09109ddc3b3b",
+  "model_sha256": "13dc4f99fe9e9ed9b1e8abd580be832a6e559b33e0fb91a2449acdf550532335"
 }

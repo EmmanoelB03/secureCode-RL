@@ -44,12 +44,32 @@ def test_unfamiliar_code_does_not_claim_safety():
     assert 'positive' not in result
 
 
-def test_unfamiliar_injection_uses_static_evidence():
+def test_unfamiliar_injection_is_classified_by_sink_shape():
     code = 'def sort_inventory(conn, column):\n    return conn.execute(f"SELECT * FROM items ORDER BY {column}", ())\n'
     result = classify(code)
     assert result['status'] == 'completed'
     assert result['positive'] is True
-    assert 'AST' in result['model']
+    assert 'INJ_DYN_TAINT' in result['evidence']
+
+
+def test_parameterized_query_is_not_flagged():
+    code = 'def find(conn, name):\n    return conn.execute("SELECT * FROM users WHERE name = ?", (name,))\n'
+    result = classify(code)
+    assert result['status'] == 'completed'
+    assert result['positive'] is False
+
+
+def test_style_does_not_change_decision():
+    a = 'def f(c, user):\n    c.execute(f"SELECT * FROM t WHERE id = {user}")\n'
+    b = 'def lookup_record(database_cursor, requested_identifier):\n    # different names and comments\n    database_cursor.execute(f"SELECT * FROM t WHERE id = {requested_identifier}")\n'
+    assert classify(a)['positive'] is classify(b)['positive'] is True
+
+
+def test_weak_and_strong_random():
+    weak = 'import random\ndef token():\n    return str(random.randint(0, 2**32))\n'
+    strong = 'import secrets\ndef token():\n    return secrets.token_hex(16)\n'
+    assert classify(weak)['positive'] is True
+    assert classify(strong)['positive'] is False
 
 
 def test_dynamic_sql_and_allowlisted_ordering():

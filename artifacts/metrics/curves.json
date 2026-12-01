@@ -9,2099 +9,2099 @@
     },
     {
       "episode": 101,
-      "reward": -18.3,
-      "epsilon": 0.6057704364907278,
-      "validated": 0.0,
-      "steps": 6
+      "reward": -1.67,
+      "epsilon": 0.951217530242334,
+      "validated": 0.09,
+      "steps": 1
     },
     {
       "episode": 201,
-      "reward": -9.35,
-      "epsilon": 0.3669578217261671,
-      "validated": 0.0,
+      "reward": -1.36,
+      "epsilon": 0.9048147898403268,
+      "validated": 0.09,
       "steps": 2
     },
     {
       "episode": 301,
-      "reward": -4.71,
-      "epsilon": 0.222292199840747,
-      "validated": 0.08,
+      "reward": -2.43,
+      "epsilon": 0.8606756897186528,
+      "validated": 0.04,
       "steps": 1
     },
     {
       "episode": 401,
-      "reward": -2.37,
-      "epsilon": 0.1346580429260134,
-      "validated": 0.12,
+      "reward": -1.68,
+      "epsilon": 0.8186898039137951,
+      "validated": 0.07,
       "steps": 1
     },
     {
       "episode": 501,
-      "reward": -1.64,
-      "epsilon": 0.0815718614402782,
-      "validated": 0.08,
-      "steps": 2
+      "reward": -1.65,
+      "epsilon": 0.7787520933134615,
+      "validated": 0.05,
+      "steps": 1
     },
     {
       "episode": 601,
-      "reward": -1.18,
-      "epsilon": 0.05,
-      "validated": 0.14,
+      "reward": -1.74,
+      "epsilon": 0.7407626428726788,
+      "validated": 0.09,
       "steps": 1
     },
     {
       "episode": 701,
-      "reward": -0.28,
-      "epsilon": 0.05,
-      "validated": 0.12,
+      "reward": -2.26,
+      "epsilon": 0.7046264116491338,
+      "validated": 0.05,
       "steps": 1
     },
     {
       "episode": 801,
-      "reward": -0.72,
-      "epsilon": 0.05,
+      "reward": -0.99,
+      "epsilon": 0.6702529950324074,
       "validated": 0.09,
       "steps": 1
     },
     {
       "episode": 901,
-      "reward": -0.96,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 3
+      "reward": -0.71,
+      "epsilon": 0.637556398572254,
+      "validated": 0.08,
+      "steps": 2
     },
     {
       "episode": 1001,
-      "reward": -0.72,
-      "epsilon": 0.05,
-      "validated": 0.12,
+      "reward": -2.24,
+      "epsilon": 0.606454822840097,
+      "validated": 0.11,
       "steps": 1
     },
     {
       "episode": 1101,
-      "reward": -1.02,
-      "epsilon": 0.05,
-      "validated": 0.08,
+      "reward": -1.33,
+      "epsilon": 0.5768704587855094,
+      "validated": 0.07,
       "steps": 1
     },
     {
       "episode": 1201,
-      "reward": -0.4,
-      "epsilon": 0.05,
-      "validated": 0.09,
+      "reward": -1.0,
+      "epsilon": 0.548729293075715,
+      "validated": 0.11,
       "steps": 1
     },
     {
       "episode": 1301,
-      "reward": -0.84,
-      "epsilon": 0.05,
-      "validated": 0.08,
+      "reward": -0.98,
+      "epsilon": 0.5219609229311034,
+      "validated": 0.09,
       "steps": 1
     },
     {
       "episode": 1401,
-      "reward": 0.14,
-      "epsilon": 0.05,
-      "validated": 0.15,
+      "reward": -0.39,
+      "epsilon": 0.4964983799935336,
+      "validated": 0.19,
       "steps": 1
     },
     {
       "episode": 1501,
-      "reward": -0.68,
-      "epsilon": 0.05,
-      "validated": 0.07,
+      "reward": -0.85,
+      "epsilon": 0.4722779627867691,
+      "validated": 0.1,
       "steps": 1
     },
     {
       "episode": 1601,
-      "reward": -0.66,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
+      "reward": -1.34,
+      "epsilon": 0.4492390773499115,
+      "validated": 0.09,
+      "steps": 3
     },
     {
       "episode": 1701,
-      "reward": -0.75,
-      "epsilon": 0.05,
-      "validated": 0.12,
+      "reward": -0.93,
+      "epsilon": 0.4273240856451275,
+      "validated": 0.13,
       "steps": 1
     },
     {
       "episode": 1801,
-      "reward": -0.62,
-      "epsilon": 0.05,
-      "validated": 0.07,
+      "reward": -0.73,
+      "epsilon": 0.406478161360422,
+      "validated": 0.09,
       "steps": 1
     },
     {
       "episode": 1901,
-      "reward": -0.52,
-      "epsilon": 0.05,
-      "validated": 0.12,
+      "reward": -1.24,
+      "epsilon": 0.3866491527467055,
+      "validated": 0.1,
       "steps": 1
     },
     {
       "episode": 2001,
-      "reward": -0.68,
-      "epsilon": 0.05,
-      "validated": 0.13,
-      "steps": 2
+      "reward": 0.09,
+      "epsilon": 0.3677874521460121,
+      "validated": 0.17,
+      "steps": 1
     },
     {
       "episode": 2101,
-      "reward": -0.97,
-      "epsilon": 0.05,
-      "validated": 0.1,
+      "reward": -0.52,
+      "epsilon": 0.3498458718844501,
+      "validated": 0.18,
       "steps": 1
     },
     {
       "episode": 2201,
-      "reward": -0.56,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
+      "reward": -1.06,
+      "epsilon": 0.3327795262194029,
+      "validated": 0.11,
+      "steps": 2
     },
     {
       "episode": 2301,
-      "reward": -0.83,
-      "epsilon": 0.05,
-      "validated": 0.07,
+      "reward": -0.4,
+      "epsilon": 0.3165457190456343,
+      "validated": 0.14,
       "steps": 1
     },
     {
       "episode": 2401,
-      "reward": -0.78,
-      "epsilon": 0.05,
-      "validated": 0.05,
-      "steps": 3
+      "reward": -1.07,
+      "epsilon": 0.3011038370793723,
+      "validated": 0.11,
+      "steps": 2
     },
     {
       "episode": 2501,
-      "reward": -0.6,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 2601,
-      "reward": -0.4,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 2701,
-      "reward": -0.34,
-      "epsilon": 0.05,
-      "validated": 0.12,
-      "steps": 1
-    },
-    {
-      "episode": 2801,
-      "reward": -1.37,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 2901,
-      "reward": -0.85,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 3001,
-      "reward": -0.92,
-      "epsilon": 0.05,
-      "validated": 0.05,
-      "steps": 1
-    },
-    {
-      "episode": 3101,
-      "reward": -0.52,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 3201,
-      "reward": -0.76,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 3301,
-      "reward": 0.16,
-      "epsilon": 0.05,
-      "validated": 0.16,
-      "steps": 1
-    },
-    {
-      "episode": 3401,
-      "reward": -0.2,
-      "epsilon": 0.05,
-      "validated": 0.13,
-      "steps": 1
-    },
-    {
-      "episode": 3501,
-      "reward": -1.14,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 1
-    },
-    {
-      "episode": 3601,
-      "reward": -0.6,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 3701,
-      "reward": -0.42,
-      "epsilon": 0.05,
-      "validated": 0.12,
-      "steps": 1
-    },
-    {
-      "episode": 3801,
-      "reward": -0.48,
-      "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 1
-    },
-    {
-      "episode": 3901,
-      "reward": -0.57,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 4001,
-      "reward": -0.5,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 4101,
-      "reward": -0.77,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 3
-    },
-    {
-      "episode": 4201,
-      "reward": -0.7,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 4301,
-      "reward": -0.77,
-      "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 1
-    },
-    {
-      "episode": 4401,
-      "reward": -0.52,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 1
-    },
-    {
-      "episode": 4501,
-      "reward": -0.36,
-      "epsilon": 0.05,
+      "reward": -0.33,
+      "epsilon": 0.2864152482531308,
       "validated": 0.14,
       "steps": 2
     },
     {
-      "episode": 4601,
-      "reward": -0.36,
-      "epsilon": 0.05,
+      "episode": 2601,
+      "reward": -0.49,
+      "epsilon": 0.2724432050670881,
       "validated": 0.14,
       "steps": 1
     },
     {
+      "episode": 2701,
+      "reward": 0.04,
+      "epsilon": 0.2591527526552211,
+      "validated": 0.16,
+      "steps": 1
+    },
+    {
+      "episode": 2801,
+      "reward": -0.41,
+      "epsilon": 0.2465106413362019,
+      "validated": 0.14,
+      "steps": 1
+    },
+    {
+      "episode": 2901,
+      "reward": -0.19,
+      "epsilon": 0.2344852434302758,
+      "validated": 0.19,
+      "steps": 1
+    },
+    {
+      "episode": 3001,
+      "reward": -0.57,
+      "epsilon": 0.2230464741340194,
+      "validated": 0.13,
+      "steps": 1
+    },
+    {
+      "episode": 3101,
+      "reward": 0.02,
+      "epsilon": 0.2121657162550226,
+      "validated": 0.2,
+      "steps": 1
+    },
+    {
+      "episode": 3201,
+      "reward": -0.68,
+      "epsilon": 0.2018157486181985,
+      "validated": 0.15,
+      "steps": 1
+    },
+    {
+      "episode": 3301,
+      "reward": 0.01,
+      "epsilon": 0.1919706779646106,
+      "validated": 0.21,
+      "steps": 1
+    },
+    {
+      "episode": 3401,
+      "reward": 0.07,
+      "epsilon": 0.1826058741724434,
+      "validated": 0.17,
+      "steps": 1
+    },
+    {
+      "episode": 3501,
+      "reward": -0.69,
+      "epsilon": 0.1736979086380541,
+      "validated": 0.11,
+      "steps": 1
+    },
+    {
+      "episode": 3601,
+      "reward": 0.16,
+      "epsilon": 0.1652244956629483,
+      "validated": 0.17,
+      "steps": 1
+    },
+    {
+      "episode": 3701,
+      "reward": -0.1,
+      "epsilon": 0.1571644367000449,
+      "validated": 0.2,
+      "steps": 2
+    },
+    {
+      "episode": 3801,
+      "reward": -0.06,
+      "epsilon": 0.1494975673197442,
+      "validated": 0.17,
+      "steps": 1
+    },
+    {
+      "episode": 3901,
+      "reward": -0.56,
+      "epsilon": 0.1422047067631241,
+      "validated": 0.1,
+      "steps": 1
+    },
+    {
+      "episode": 4001,
+      "reward": 0.07,
+      "epsilon": 0.1352676099560542,
+      "validated": 0.22,
+      "steps": 1
+    },
+    {
+      "episode": 4101,
+      "reward": -0.31,
+      "epsilon": 0.1286689218641814,
+      "validated": 0.13,
+      "steps": 3
+    },
+    {
+      "episode": 4201,
+      "reward": 0.2,
+      "epsilon": 0.1223921340745906,
+      "validated": 0.18,
+      "steps": 1
+    },
+    {
+      "episode": 4301,
+      "reward": -0.61,
+      "epsilon": 0.1164215434955208,
+      "validated": 0.13,
+      "steps": 1
+    },
+    {
+      "episode": 4401,
+      "reward": -0.08,
+      "epsilon": 0.1107422130708097,
+      "validated": 0.13,
+      "steps": 1
+    },
+    {
+      "episode": 4501,
+      "reward": 0.03,
+      "epsilon": 0.1053399344107858,
+      "validated": 0.19,
+      "steps": 1
+    },
+    {
+      "episode": 4601,
+      "reward": 0.32,
+      "epsilon": 0.1002011922461172,
+      "validated": 0.23,
+      "steps": 1
+    },
+    {
       "episode": 4701,
-      "reward": -0.58,
-      "epsilon": 0.05,
-      "validated": 0.09,
+      "reward": 0.24,
+      "epsilon": 0.0953131306156889,
+      "validated": 0.21,
       "steps": 1
     },
     {
       "episode": 4801,
-      "reward": -0.61,
-      "epsilon": 0.05,
-      "validated": 0.1,
+      "reward": 0.43,
+      "epsilon": 0.0906635207039207,
+      "validated": 0.22,
       "steps": 3
     },
     {
       "episode": 4901,
-      "reward": -0.4,
-      "epsilon": 0.05,
-      "validated": 0.13,
+      "reward": 0.2,
+      "epsilon": 0.0862407302470582,
+      "validated": 0.19,
       "steps": 1
     },
     {
       "episode": 5001,
-      "reward": -0.46,
-      "epsilon": 0.05,
-      "validated": 0.13,
+      "reward": 0.15,
+      "epsilon": 0.0820336944319021,
+      "validated": 0.2,
       "steps": 1
     },
     {
       "episode": 5101,
-      "reward": -0.88,
-      "epsilon": 0.05,
-      "validated": 0.09,
+      "reward": 0.05,
+      "epsilon": 0.0780318882141681,
+      "validated": 0.18,
       "steps": 1
     },
     {
       "episode": 5201,
-      "reward": -0.72,
-      "epsilon": 0.05,
-      "validated": 0.08,
+      "reward": -0.38,
+      "epsilon": 0.0742252999872269,
+      "validated": 0.13,
       "steps": 1
     },
     {
       "episode": 5301,
-      "reward": -0.29,
+      "reward": 0.59,
+      "epsilon": 0.0706044065353464,
+      "validated": 0.25,
+      "steps": 1
+    },
+    {
+      "episode": 5401,
+      "reward": 0.24,
+      "epsilon": 0.0671601492087778,
+      "validated": 0.2,
+      "steps": 1
+    },
+    {
+      "episode": 5501,
+      "reward": 0.44,
+      "epsilon": 0.0638839112610803,
+      "validated": 0.25,
+      "steps": 3
+    },
+    {
+      "episode": 5601,
+      "reward": -0.22,
+      "epsilon": 0.0607674962919852,
+      "validated": 0.2,
+      "steps": 1
+    },
+    {
+      "episode": 5701,
+      "reward": -0.03,
+      "epsilon": 0.0578031077418724,
+      "validated": 0.15,
+      "steps": 1
+    },
+    {
+      "episode": 5801,
+      "reward": 0.49,
+      "epsilon": 0.0549833293865554,
+      "validated": 0.22,
+      "steps": 1
+    },
+    {
+      "episode": 5901,
+      "reward": 0.04,
+      "epsilon": 0.05230110678358,
+      "validated": 0.2,
+      "steps": 1
+    },
+    {
+      "episode": 6001,
+      "reward": -0.03,
       "epsilon": 0.05,
       "validated": 0.17,
       "steps": 1
     },
     {
-      "episode": 5401,
-      "reward": -0.74,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 5501,
-      "reward": -0.04,
-      "epsilon": 0.05,
-      "validated": 0.15,
-      "steps": 2
-    },
-    {
-      "episode": 5601,
-      "reward": -0.24,
-      "epsilon": 0.05,
-      "validated": 0.14,
-      "steps": 1
-    },
-    {
-      "episode": 5701,
-      "reward": -0.64,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 5801,
-      "reward": 0.04,
-      "epsilon": 0.05,
-      "validated": 0.16,
-      "steps": 1
-    },
-    {
-      "episode": 5901,
-      "reward": -0.85,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 1
-    },
-    {
-      "episode": 6001,
-      "reward": -0.5,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
       "episode": 6101,
-      "reward": -0.38,
+      "reward": 0.84,
       "epsilon": 0.05,
-      "validated": 0.13,
+      "validated": 0.26,
       "steps": 1
     },
     {
       "episode": 6201,
-      "reward": -0.62,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 6301,
-      "reward": -0.2,
-      "epsilon": 0.05,
-      "validated": 0.13,
-      "steps": 1
-    },
-    {
-      "episode": 6401,
-      "reward": -0.65,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 3
-    },
-    {
-      "episode": 6501,
-      "reward": -0.56,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 6601,
-      "reward": -0.44,
-      "epsilon": 0.05,
-      "validated": 0.13,
-      "steps": 1
-    },
-    {
-      "episode": 6701,
-      "reward": -0.5,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 6801,
-      "reward": -0.62,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 6901,
-      "reward": -0.62,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 7001,
-      "reward": -0.52,
-      "epsilon": 0.05,
-      "validated": 0.12,
-      "steps": 3
-    },
-    {
-      "episode": 7101,
-      "reward": -0.64,
-      "epsilon": 0.05,
-      "validated": 0.12,
-      "steps": 3
-    },
-    {
-      "episode": 7201,
-      "reward": -0.96,
-      "epsilon": 0.05,
-      "validated": 0.05,
-      "steps": 1
-    },
-    {
-      "episode": 7301,
-      "reward": -0.71,
-      "epsilon": 0.05,
-      "validated": 0.14,
-      "steps": 1
-    },
-    {
-      "episode": 7401,
-      "reward": -0.6,
-      "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 1
-    },
-    {
-      "episode": 7501,
-      "reward": -0.54,
-      "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 1
-    },
-    {
-      "episode": 7601,
-      "reward": -0.38,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 7701,
-      "reward": -0.76,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 4
-    },
-    {
-      "episode": 7801,
-      "reward": -0.62,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 7901,
-      "reward": -0.52,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 8001,
-      "reward": -0.38,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 8101,
-      "reward": -0.58,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 8201,
-      "reward": -0.6,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 8301,
-      "reward": -0.8,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 2
-    },
-    {
-      "episode": 8401,
-      "reward": 0.02,
-      "epsilon": 0.05,
-      "validated": 0.18,
-      "steps": 1
-    },
-    {
-      "episode": 8501,
       "reward": 0.0,
       "epsilon": 0.05,
       "validated": 0.14,
       "steps": 1
     },
     {
-      "episode": 8601,
-      "reward": -0.56,
+      "episode": 6301,
+      "reward": 0.36,
       "epsilon": 0.05,
-      "validated": 0.1,
+      "validated": 0.21,
       "steps": 1
     },
     {
-      "episode": 8701,
-      "reward": -0.6,
+      "episode": 6401,
+      "reward": 0.54,
       "epsilon": 0.05,
-      "validated": 0.05,
-      "steps": 1
-    },
-    {
-      "episode": 8801,
-      "reward": -0.54,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 8901,
-      "reward": -0.28,
-      "epsilon": 0.05,
-      "validated": 0.12,
-      "steps": 1
-    },
-    {
-      "episode": 9001,
-      "reward": -0.24,
-      "epsilon": 0.05,
-      "validated": 0.14,
-      "steps": 1
-    },
-    {
-      "episode": 9101,
-      "reward": -0.24,
-      "epsilon": 0.05,
-      "validated": 0.12,
-      "steps": 1
-    },
-    {
-      "episode": 9201,
-      "reward": -0.42,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 9301,
-      "reward": -0.64,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 1
-    },
-    {
-      "episode": 9401,
-      "reward": -0.78,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 9501,
-      "reward": -0.6,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 9601,
-      "reward": -0.5,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 9701,
-      "reward": -0.74,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 9801,
-      "reward": -1.22,
-      "epsilon": 0.05,
-      "validated": 0.04,
-      "steps": 1
-    },
-    {
-      "episode": 9901,
-      "reward": -0.64,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 1
-    }
-  ],
-  "43": [
-    {
-      "episode": 1,
-      "reward": -19.0,
-      "epsilon": 1.0,
-      "validated": 0.0,
-      "steps": 4
-    },
-    {
-      "episode": 101,
-      "reward": -17.24,
-      "epsilon": 0.6057704364907278,
-      "validated": 0.01,
-      "steps": 6
-    },
-    {
-      "episode": 201,
-      "reward": -9.99,
-      "epsilon": 0.3669578217261671,
-      "validated": 0.04,
-      "steps": 2
-    },
-    {
-      "episode": 301,
-      "reward": -4.17,
-      "epsilon": 0.222292199840747,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 401,
-      "reward": -2.16,
-      "epsilon": 0.1346580429260134,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 501,
-      "reward": -1.83,
-      "epsilon": 0.0815718614402782,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 601,
-      "reward": -1.5,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 701,
-      "reward": -0.52,
-      "epsilon": 0.05,
-      "validated": 0.12,
-      "steps": 1
-    },
-    {
-      "episode": 801,
-      "reward": -0.98,
-      "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 1
-    },
-    {
-      "episode": 901,
-      "reward": -0.78,
-      "epsilon": 0.05,
-      "validated": 0.12,
-      "steps": 1
-    },
-    {
-      "episode": 1001,
-      "reward": -0.22,
-      "epsilon": 0.05,
-      "validated": 0.12,
-      "steps": 1
-    },
-    {
-      "episode": 1101,
-      "reward": -0.76,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 1201,
-      "reward": -1.0,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 1
-    },
-    {
-      "episode": 1301,
-      "reward": -0.8,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 1401,
-      "reward": -0.96,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 1
-    },
-    {
-      "episode": 1501,
-      "reward": -1.52,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 1601,
-      "reward": -1.18,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 1
-    },
-    {
-      "episode": 1701,
-      "reward": -0.28,
-      "epsilon": 0.05,
-      "validated": 0.12,
+      "validated": 0.23,
       "steps": 3
     },
     {
-      "episode": 1801,
-      "reward": -0.48,
+      "episode": 6501,
+      "reward": 0.52,
       "epsilon": 0.05,
-      "validated": 0.11,
+      "validated": 0.25,
       "steps": 1
     },
     {
-      "episode": 1901,
-      "reward": -0.14,
+      "episode": 6601,
+      "reward": 0.16,
       "epsilon": 0.05,
-      "validated": 0.13,
-      "steps": 2
-    },
-    {
-      "episode": 2001,
-      "reward": -1.12,
-      "epsilon": 0.05,
-      "validated": 0.06,
+      "validated": 0.17,
       "steps": 1
     },
     {
-      "episode": 2101,
-      "reward": -0.78,
+      "episode": 6701,
+      "reward": -0.08,
       "epsilon": 0.05,
-      "validated": 0.08,
+      "validated": 0.19,
       "steps": 1
     },
     {
-      "episode": 2201,
-      "reward": -0.52,
-      "epsilon": 0.05,
-      "validated": 0.16,
-      "steps": 1
-    },
-    {
-      "episode": 2301,
-      "reward": -0.72,
-      "epsilon": 0.05,
-      "validated": 0.05,
-      "steps": 1
-    },
-    {
-      "episode": 2401,
+      "episode": 6801,
       "reward": -0.1,
       "epsilon": 0.05,
       "validated": 0.15,
       "steps": 1
     },
     {
-      "episode": 2501,
-      "reward": -0.24,
+      "episode": 6901,
+      "reward": -0.04,
       "epsilon": 0.05,
-      "validated": 0.11,
+      "validated": 0.18,
       "steps": 1
     },
     {
-      "episode": 2601,
-      "reward": -0.7,
+      "episode": 7001,
+      "reward": 0.44,
       "epsilon": 0.05,
-      "validated": 0.09,
+      "validated": 0.21,
       "steps": 3
     },
     {
-      "episode": 2701,
-      "reward": -0.42,
+      "episode": 7101,
+      "reward": -0.06,
       "epsilon": 0.05,
-      "validated": 0.14,
+      "validated": 0.18,
       "steps": 3
     },
     {
-      "episode": 2801,
-      "reward": -1.04,
-      "epsilon": 0.05,
-      "validated": 0.04,
-      "steps": 1
-    },
-    {
-      "episode": 2901,
-      "reward": -0.94,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 3001,
-      "reward": -0.14,
-      "epsilon": 0.05,
-      "validated": 0.16,
-      "steps": 1
-    },
-    {
-      "episode": 3101,
-      "reward": -0.88,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 3201,
-      "reward": -0.6,
-      "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 1
-    },
-    {
-      "episode": 3301,
-      "reward": -0.72,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 3401,
-      "reward": -0.32,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 3501,
-      "reward": -0.58,
+      "episode": 7201,
+      "reward": -0.3,
       "epsilon": 0.05,
       "validated": 0.12,
       "steps": 1
     },
     {
-      "episode": 3601,
-      "reward": -0.83,
+      "episode": 7301,
+      "reward": 0.02,
       "epsilon": 0.05,
-      "validated": 0.1,
+      "validated": 0.18,
       "steps": 1
     },
     {
-      "episode": 3701,
-      "reward": -0.62,
+      "episode": 7401,
+      "reward": 0.0,
       "epsilon": 0.05,
-      "validated": 0.07,
+      "validated": 0.14,
       "steps": 1
     },
     {
-      "episode": 3801,
-      "reward": -0.02,
-      "epsilon": 0.05,
-      "validated": 0.16,
-      "steps": 1
-    },
-    {
-      "episode": 3901,
-      "reward": -0.2,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 4001,
-      "reward": -0.56,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 4101,
-      "reward": -0.64,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 4201,
-      "reward": -0.36,
+      "episode": 7501,
+      "reward": -0.05,
       "epsilon": 0.05,
       "validated": 0.17,
       "steps": 1
     },
     {
-      "episode": 4301,
-      "reward": -0.44,
+      "episode": 7601,
+      "reward": 0.08,
+      "epsilon": 0.05,
+      "validated": 0.17,
+      "steps": 1
+    },
+    {
+      "episode": 7701,
+      "reward": -0.06,
+      "epsilon": 0.05,
+      "validated": 0.14,
+      "steps": 3
+    },
+    {
+      "episode": 7801,
+      "reward": -0.02,
+      "epsilon": 0.05,
+      "validated": 0.13,
+      "steps": 1
+    },
+    {
+      "episode": 7901,
+      "reward": 0.38,
+      "epsilon": 0.05,
+      "validated": 0.18,
+      "steps": 1
+    },
+    {
+      "episode": 8001,
+      "reward": -0.2,
+      "epsilon": 0.05,
+      "validated": 0.14,
+      "steps": 1
+    },
+    {
+      "episode": 8101,
+      "reward": -0.07,
+      "epsilon": 0.05,
+      "validated": 0.15,
+      "steps": 1
+    },
+    {
+      "episode": 8201,
+      "reward": -0.23,
+      "epsilon": 0.05,
+      "validated": 0.17,
+      "steps": 1
+    },
+    {
+      "episode": 8301,
+      "reward": -0.04,
+      "epsilon": 0.05,
+      "validated": 0.18,
+      "steps": 1
+    },
+    {
+      "episode": 8401,
+      "reward": 0.51,
+      "epsilon": 0.05,
+      "validated": 0.25,
+      "steps": 1
+    },
+    {
+      "episode": 8501,
+      "reward": 0.82,
+      "epsilon": 0.05,
+      "validated": 0.25,
+      "steps": 1
+    },
+    {
+      "episode": 8601,
+      "reward": 0.38,
+      "epsilon": 0.05,
+      "validated": 0.24,
+      "steps": 1
+    },
+    {
+      "episode": 8701,
+      "reward": -0.62,
       "epsilon": 0.05,
       "validated": 0.1,
       "steps": 1
     },
     {
-      "episode": 4401,
-      "reward": -0.84,
+      "episode": 8801,
+      "reward": 0.0,
       "epsilon": 0.05,
-      "validated": 0.08,
+      "validated": 0.2,
       "steps": 1
     },
     {
-      "episode": 4501,
-      "reward": -1.07,
+      "episode": 8901,
+      "reward": 0.28,
       "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 3
+      "validated": 0.2,
+      "steps": 1
     },
     {
-      "episode": 4601,
-      "reward": 0.04,
+      "episode": 9001,
+      "reward": 0.78,
+      "epsilon": 0.05,
+      "validated": 0.26,
+      "steps": 1
+    },
+    {
+      "episode": 9101,
+      "reward": -0.06,
+      "epsilon": 0.05,
+      "validated": 0.18,
+      "steps": 1
+    },
+    {
+      "episode": 9201,
+      "reward": 0.18,
+      "epsilon": 0.05,
+      "validated": 0.2,
+      "steps": 1
+    },
+    {
+      "episode": 9301,
+      "reward": -0.1,
       "epsilon": 0.05,
       "validated": 0.16,
       "steps": 1
     },
     {
-      "episode": 4701,
-      "reward": -0.74,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 4801,
-      "reward": -0.6,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 4901,
-      "reward": -0.12,
-      "epsilon": 0.05,
-      "validated": 0.14,
-      "steps": 3
-    },
-    {
-      "episode": 5001,
-      "reward": -0.85,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 5101,
-      "reward": 0.08,
+      "episode": 9401,
+      "reward": -0.1,
       "epsilon": 0.05,
       "validated": 0.15,
       "steps": 1
     },
     {
-      "episode": 5201,
-      "reward": -0.46,
+      "episode": 9501,
+      "reward": 0.22,
       "epsilon": 0.05,
-      "validated": 0.09,
+      "validated": 0.19,
       "steps": 1
     },
     {
-      "episode": 5301,
-      "reward": -0.9,
+      "episode": 9601,
+      "reward": 0.16,
       "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 3
-    },
-    {
-      "episode": 5401,
-      "reward": -0.72,
-      "epsilon": 0.05,
-      "validated": 0.05,
+      "validated": 0.17,
       "steps": 1
     },
     {
-      "episode": 5501,
-      "reward": -0.7,
+      "episode": 9701,
+      "reward": -0.15,
       "epsilon": 0.05,
-      "validated": 0.09,
+      "validated": 0.17,
       "steps": 1
     },
     {
-      "episode": 5601,
-      "reward": -0.88,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 1
-    },
-    {
-      "episode": 5701,
-      "reward": -0.3,
-      "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 1
-    },
-    {
-      "episode": 5801,
-      "reward": -0.4,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 5901,
-      "reward": -0.64,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 6001,
-      "reward": -0.64,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 6101,
-      "reward": -0.68,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 6201,
-      "reward": -0.76,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 6301,
-      "reward": -0.38,
+      "episode": 9801,
+      "reward": -0.74,
       "epsilon": 0.05,
       "validated": 0.1,
       "steps": 1
     },
     {
-      "episode": 6401,
-      "reward": -0.84,
-      "epsilon": 0.05,
-      "validated": 0.05,
-      "steps": 1
-    },
-    {
-      "episode": 6501,
-      "reward": -0.68,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
-    },
-    {
-      "episode": 6601,
-      "reward": -0.52,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 6701,
-      "reward": -0.34,
-      "epsilon": 0.05,
-      "validated": 0.12,
-      "steps": 1
-    },
-    {
-      "episode": 6801,
-      "reward": -0.32,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 6901,
+      "episode": 9901,
       "reward": -0.22,
       "epsilon": 0.05,
       "validated": 0.12,
       "steps": 1
-    },
+    }
+  ],
+  "43": [
     {
-      "episode": 7001,
-      "reward": -0.78,
-      "epsilon": 0.05,
-      "validated": 0.09,
+      "episode": 1,
+      "reward": -1.0,
+      "epsilon": 1.0,
+      "validated": 0.0,
       "steps": 1
     },
     {
-      "episode": 7101,
-      "reward": -0.38,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 7201,
-      "reward": 0.02,
-      "epsilon": 0.05,
-      "validated": 0.15,
-      "steps": 1
-    },
-    {
-      "episode": 7301,
-      "reward": -0.34,
-      "epsilon": 0.05,
-      "validated": 0.15,
-      "steps": 1
-    },
-    {
-      "episode": 7401,
-      "reward": -0.78,
-      "epsilon": 0.05,
-      "validated": 0.05,
-      "steps": 1
-    },
-    {
-      "episode": 7501,
-      "reward": -0.18,
-      "epsilon": 0.05,
-      "validated": 0.14,
-      "steps": 1
-    },
-    {
-      "episode": 7601,
-      "reward": 0.44,
-      "epsilon": 0.05,
-      "validated": 0.21,
-      "steps": 1
-    },
-    {
-      "episode": 7701,
-      "reward": -0.52,
-      "epsilon": 0.05,
-      "validated": 0.09,
+      "episode": 101,
+      "reward": -1.92,
+      "epsilon": 0.951217530242334,
+      "validated": 0.08,
       "steps": 3
     },
     {
-      "episode": 7801,
-      "reward": 0.02,
-      "epsilon": 0.05,
-      "validated": 0.15,
+      "episode": 201,
+      "reward": -1.13,
+      "epsilon": 0.9048147898403268,
+      "validated": 0.12,
       "steps": 1
     },
     {
-      "episode": 7901,
-      "reward": -0.66,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 8001,
-      "reward": -0.08,
-      "epsilon": 0.05,
-      "validated": 0.13,
-      "steps": 1
-    },
-    {
-      "episode": 8101,
-      "reward": -0.53,
-      "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 1
-    },
-    {
-      "episode": 8201,
-      "reward": -0.42,
-      "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 1
-    },
-    {
-      "episode": 8301,
-      "reward": -0.74,
-      "epsilon": 0.05,
+      "episode": 301,
+      "reward": -1.76,
+      "epsilon": 0.8606756897186528,
       "validated": 0.07,
       "steps": 1
     },
     {
-      "episode": 8401,
-      "reward": -0.34,
-      "epsilon": 0.05,
+      "episode": 401,
+      "reward": -1.36,
+      "epsilon": 0.8186898039137951,
+      "validated": 0.08,
+      "steps": 1
+    },
+    {
+      "episode": 501,
+      "reward": -2.03,
+      "epsilon": 0.7787520933134615,
+      "validated": 0.05,
+      "steps": 1
+    },
+    {
+      "episode": 601,
+      "reward": -1.47,
+      "epsilon": 0.7407626428726788,
+      "validated": 0.07,
+      "steps": 3
+    },
+    {
+      "episode": 701,
+      "reward": -1.14,
+      "epsilon": 0.7046264116491338,
+      "validated": 0.1,
+      "steps": 1
+    },
+    {
+      "episode": 801,
+      "reward": -1.03,
+      "epsilon": 0.6702529950324074,
+      "validated": 0.15,
+      "steps": 1
+    },
+    {
+      "episode": 901,
+      "reward": -1.96,
+      "epsilon": 0.637556398572254,
+      "validated": 0.1,
+      "steps": 2
+    },
+    {
+      "episode": 1001,
+      "reward": -0.84,
+      "epsilon": 0.606454822840097,
       "validated": 0.09,
       "steps": 1
     },
     {
-      "episode": 8501,
-      "reward": -0.6,
-      "epsilon": 0.05,
+      "episode": 1101,
+      "reward": -1.35,
+      "epsilon": 0.5768704587855094,
+      "validated": 0.09,
+      "steps": 1
+    },
+    {
+      "episode": 1201,
+      "reward": -0.7,
+      "epsilon": 0.548729293075715,
       "validated": 0.08,
       "steps": 1
     },
     {
-      "episode": 8601,
-      "reward": -0.6,
-      "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 2
+      "episode": 1301,
+      "reward": -1.7,
+      "epsilon": 0.5219609229311034,
+      "validated": 0.03,
+      "steps": 1
     },
     {
-      "episode": 8701,
-      "reward": -0.44,
-      "epsilon": 0.05,
+      "episode": 1401,
+      "reward": -1.25,
+      "epsilon": 0.4964983799935336,
+      "validated": 0.06,
+      "steps": 3
+    },
+    {
+      "episode": 1501,
+      "reward": -0.63,
+      "epsilon": 0.4722779627867691,
+      "validated": 0.12,
+      "steps": 1
+    },
+    {
+      "episode": 1601,
+      "reward": -1.46,
+      "epsilon": 0.4492390773499115,
+      "validated": 0.08,
+      "steps": 3
+    },
+    {
+      "episode": 1701,
+      "reward": -0.95,
+      "epsilon": 0.4273240856451275,
       "validated": 0.13,
       "steps": 3
     },
     {
-      "episode": 8801,
-      "reward": -0.54,
-      "epsilon": 0.05,
+      "episode": 1801,
+      "reward": -0.57,
+      "epsilon": 0.406478161360422,
+      "validated": 0.22,
+      "steps": 1
+    },
+    {
+      "episode": 1901,
+      "reward": -0.44,
+      "epsilon": 0.3866491527467055,
+      "validated": 0.14,
+      "steps": 1
+    },
+    {
+      "episode": 2001,
+      "reward": -0.77,
+      "epsilon": 0.3677874521460121,
+      "validated": 0.09,
+      "steps": 3
+    },
+    {
+      "episode": 2101,
+      "reward": -1.42,
+      "epsilon": 0.3498458718844501,
+      "validated": 0.08,
+      "steps": 3
+    },
+    {
+      "episode": 2201,
+      "reward": -0.29,
+      "epsilon": 0.3327795262194029,
+      "validated": 0.24,
+      "steps": 3
+    },
+    {
+      "episode": 2301,
+      "reward": -0.59,
+      "epsilon": 0.3165457190456343,
+      "validated": 0.11,
+      "steps": 1
+    },
+    {
+      "episode": 2401,
+      "reward": 0.05,
+      "epsilon": 0.3011038370793723,
+      "validated": 0.2,
+      "steps": 1
+    },
+    {
+      "episode": 2501,
+      "reward": -0.53,
+      "epsilon": 0.2864152482531308,
+      "validated": 0.2,
+      "steps": 1
+    },
+    {
+      "episode": 2601,
+      "reward": -0.25,
+      "epsilon": 0.2724432050670881,
+      "validated": 0.16,
+      "steps": 3
+    },
+    {
+      "episode": 2701,
+      "reward": -0.53,
+      "epsilon": 0.2591527526552211,
+      "validated": 0.18,
+      "steps": 3
+    },
+    {
+      "episode": 2801,
+      "reward": -0.94,
+      "epsilon": 0.2465106413362019,
       "validated": 0.08,
       "steps": 1
     },
     {
-      "episode": 8901,
+      "episode": 2901,
+      "reward": -0.99,
+      "epsilon": 0.2344852434302758,
+      "validated": 0.1,
+      "steps": 1
+    },
+    {
+      "episode": 3001,
+      "reward": 0.19,
+      "epsilon": 0.2230464741340194,
+      "validated": 0.21,
+      "steps": 1
+    },
+    {
+      "episode": 3101,
+      "reward": 0.14,
+      "epsilon": 0.2121657162550226,
+      "validated": 0.16,
+      "steps": 1
+    },
+    {
+      "episode": 3201,
+      "reward": -0.71,
+      "epsilon": 0.2018157486181985,
+      "validated": 0.13,
+      "steps": 1
+    },
+    {
+      "episode": 3301,
+      "reward": -0.52,
+      "epsilon": 0.1919706779646106,
+      "validated": 0.11,
+      "steps": 1
+    },
+    {
+      "episode": 3401,
+      "reward": -0.46,
+      "epsilon": 0.1826058741724434,
+      "validated": 0.13,
+      "steps": 1
+    },
+    {
+      "episode": 3501,
+      "reward": -0.41,
+      "epsilon": 0.1736979086380541,
+      "validated": 0.18,
+      "steps": 1
+    },
+    {
+      "episode": 3601,
+      "reward": -0.4,
+      "epsilon": 0.1652244956629483,
+      "validated": 0.16,
+      "steps": 1
+    },
+    {
+      "episode": 3701,
+      "reward": -0.15,
+      "epsilon": 0.1571644367000449,
+      "validated": 0.21,
+      "steps": 1
+    },
+    {
+      "episode": 3801,
+      "reward": 0.13,
+      "epsilon": 0.1494975673197442,
+      "validated": 0.23,
+      "steps": 1
+    },
+    {
+      "episode": 3901,
+      "reward": -0.06,
+      "epsilon": 0.1422047067631241,
+      "validated": 0.15,
+      "steps": 1
+    },
+    {
+      "episode": 4001,
+      "reward": -0.8,
+      "epsilon": 0.1352676099560542,
+      "validated": 0.11,
+      "steps": 1
+    },
+    {
+      "episode": 4101,
+      "reward": 0.14,
+      "epsilon": 0.1286689218641814,
+      "validated": 0.19,
+      "steps": 1
+    },
+    {
+      "episode": 4201,
+      "reward": 0.84,
+      "epsilon": 0.1223921340745906,
+      "validated": 0.26,
+      "steps": 1
+    },
+    {
+      "episode": 4301,
+      "reward": -0.27,
+      "epsilon": 0.1164215434955208,
+      "validated": 0.16,
+      "steps": 1
+    },
+    {
+      "episode": 4401,
+      "reward": -0.13,
+      "epsilon": 0.1107422130708097,
+      "validated": 0.16,
+      "steps": 1
+    },
+    {
+      "episode": 4501,
+      "reward": -0.28,
+      "epsilon": 0.1053399344107858,
+      "validated": 0.17,
+      "steps": 3
+    },
+    {
+      "episode": 4601,
+      "reward": 0.52,
+      "epsilon": 0.1002011922461172,
+      "validated": 0.27,
+      "steps": 1
+    },
+    {
+      "episode": 4701,
+      "reward": -0.35,
+      "epsilon": 0.0953131306156889,
+      "validated": 0.12,
+      "steps": 1
+    },
+    {
+      "episode": 4801,
+      "reward": 0.05,
+      "epsilon": 0.0906635207039207,
+      "validated": 0.18,
+      "steps": 1
+    },
+    {
+      "episode": 4901,
+      "reward": 0.19,
+      "epsilon": 0.0862407302470582,
+      "validated": 0.2,
+      "steps": 1
+    },
+    {
+      "episode": 5001,
+      "reward": 0.48,
+      "epsilon": 0.0820336944319021,
+      "validated": 0.23,
+      "steps": 3
+    },
+    {
+      "episode": 5101,
+      "reward": 0.62,
+      "epsilon": 0.0780318882141681,
+      "validated": 0.24,
+      "steps": 1
+    },
+    {
+      "episode": 5201,
+      "reward": -0.01,
+      "epsilon": 0.0742252999872269,
+      "validated": 0.19,
+      "steps": 1
+    },
+    {
+      "episode": 5301,
+      "reward": -0.17,
+      "epsilon": 0.0706044065353464,
+      "validated": 0.16,
+      "steps": 3
+    },
+    {
+      "episode": 5401,
+      "reward": 0.12,
+      "epsilon": 0.0671601492087778,
+      "validated": 0.17,
+      "steps": 1
+    },
+    {
+      "episode": 5501,
+      "reward": 0.24,
+      "epsilon": 0.0638839112610803,
+      "validated": 0.2,
+      "steps": 1
+    },
+    {
+      "episode": 5601,
+      "reward": 0.08,
+      "epsilon": 0.0607674962919852,
+      "validated": 0.15,
+      "steps": 1
+    },
+    {
+      "episode": 5701,
+      "reward": 0.26,
+      "epsilon": 0.0578031077418724,
+      "validated": 0.18,
+      "steps": 1
+    },
+    {
+      "episode": 5801,
+      "reward": 0.06,
+      "epsilon": 0.0549833293865554,
+      "validated": 0.17,
+      "steps": 1
+    },
+    {
+      "episode": 5901,
+      "reward": -0.08,
+      "epsilon": 0.05230110678358,
+      "validated": 0.13,
+      "steps": 1
+    },
+    {
+      "episode": 6001,
       "reward": 0.1,
       "epsilon": 0.05,
       "validated": 0.16,
       "steps": 1
     },
     {
-      "episode": 9001,
-      "reward": -0.72,
+      "episode": 6101,
+      "reward": 0.02,
       "epsilon": 0.05,
-      "validated": 0.06,
+      "validated": 0.15,
       "steps": 1
     },
     {
-      "episode": 9101,
-      "reward": -0.8,
+      "episode": 6201,
+      "reward": 0.12,
       "epsilon": 0.05,
-      "validated": 0.08,
+      "validated": 0.19,
       "steps": 1
     },
     {
-      "episode": 9201,
-      "reward": -0.46,
+      "episode": 6301,
+      "reward": 0.14,
       "epsilon": 0.05,
-      "validated": 0.09,
+      "validated": 0.18,
       "steps": 1
     },
     {
-      "episode": 9301,
-      "reward": -0.9,
-      "epsilon": 0.05,
-      "validated": 0.05,
-      "steps": 2
-    },
-    {
-      "episode": 9401,
-      "reward": -0.36,
+      "episode": 6401,
+      "reward": -0.45,
       "epsilon": 0.05,
       "validated": 0.11,
       "steps": 1
     },
     {
-      "episode": 9501,
-      "reward": -0.38,
+      "episode": 6501,
+      "reward": -0.39,
       "epsilon": 0.05,
-      "validated": 0.1,
+      "validated": 0.11,
       "steps": 1
     },
     {
-      "episode": 9601,
-      "reward": -0.72,
+      "episode": 6601,
+      "reward": -0.06,
       "epsilon": 0.05,
-      "validated": 0.08,
+      "validated": 0.14,
       "steps": 1
     },
     {
-      "episode": 9701,
-      "reward": -0.34,
+      "episode": 6701,
+      "reward": 0.6,
+      "epsilon": 0.05,
+      "validated": 0.26,
+      "steps": 1
+    },
+    {
+      "episode": 6801,
+      "reward": -0.11,
+      "epsilon": 0.05,
+      "validated": 0.17,
+      "steps": 1
+    },
+    {
+      "episode": 6901,
+      "reward": 0.34,
+      "epsilon": 0.05,
+      "validated": 0.19,
+      "steps": 1
+    },
+    {
+      "episode": 7001,
+      "reward": 0.11,
+      "epsilon": 0.05,
+      "validated": 0.18,
+      "steps": 1
+    },
+    {
+      "episode": 7101,
+      "reward": 0.18,
+      "epsilon": 0.05,
+      "validated": 0.17,
+      "steps": 1
+    },
+    {
+      "episode": 7201,
+      "reward": 0.47,
+      "epsilon": 0.05,
+      "validated": 0.21,
+      "steps": 1
+    },
+    {
+      "episode": 7301,
+      "reward": 0.34,
+      "epsilon": 0.05,
+      "validated": 0.2,
+      "steps": 1
+    },
+    {
+      "episode": 7401,
+      "reward": -0.3,
+      "epsilon": 0.05,
+      "validated": 0.14,
+      "steps": 1
+    },
+    {
+      "episode": 7501,
+      "reward": 0.29,
+      "epsilon": 0.05,
+      "validated": 0.22,
+      "steps": 1
+    },
+    {
+      "episode": 7601,
+      "reward": 0.77,
+      "epsilon": 0.05,
+      "validated": 0.28,
+      "steps": 1
+    },
+    {
+      "episode": 7701,
+      "reward": 0.17,
+      "epsilon": 0.05,
+      "validated": 0.19,
+      "steps": 3
+    },
+    {
+      "episode": 7801,
+      "reward": 0.52,
+      "epsilon": 0.05,
+      "validated": 0.24,
+      "steps": 1
+    },
+    {
+      "episode": 7901,
+      "reward": -0.31,
+      "epsilon": 0.05,
+      "validated": 0.19,
+      "steps": 1
+    },
+    {
+      "episode": 8001,
+      "reward": 0.62,
+      "epsilon": 0.05,
+      "validated": 0.24,
+      "steps": 1
+    },
+    {
+      "episode": 8101,
+      "reward": 0.25,
+      "epsilon": 0.05,
+      "validated": 0.22,
+      "steps": 1
+    },
+    {
+      "episode": 8201,
+      "reward": 0.12,
+      "epsilon": 0.05,
+      "validated": 0.24,
+      "steps": 3
+    },
+    {
+      "episode": 8301,
+      "reward": -0.11,
+      "epsilon": 0.05,
+      "validated": 0.16,
+      "steps": 1
+    },
+    {
+      "episode": 8401,
+      "reward": 0.28,
+      "epsilon": 0.05,
+      "validated": 0.19,
+      "steps": 1
+    },
+    {
+      "episode": 8501,
+      "reward": -0.23,
+      "epsilon": 0.05,
+      "validated": 0.16,
+      "steps": 1
+    },
+    {
+      "episode": 8601,
+      "reward": 0.28,
+      "epsilon": 0.05,
+      "validated": 0.2,
+      "steps": 1
+    },
+    {
+      "episode": 8701,
+      "reward": 0.43,
+      "epsilon": 0.05,
+      "validated": 0.22,
+      "steps": 3
+    },
+    {
+      "episode": 8801,
+      "reward": -0.09,
+      "epsilon": 0.05,
+      "validated": 0.14,
+      "steps": 1
+    },
+    {
+      "episode": 8901,
+      "reward": 0.5,
+      "epsilon": 0.05,
+      "validated": 0.23,
+      "steps": 1
+    },
+    {
+      "episode": 9001,
+      "reward": -0.53,
       "epsilon": 0.05,
       "validated": 0.12,
       "steps": 1
     },
     {
-      "episode": 9801,
-      "reward": -0.44,
+      "episode": 9101,
+      "reward": 0.22,
       "epsilon": 0.05,
-      "validated": 0.1,
+      "validated": 0.19,
+      "steps": 1
+    },
+    {
+      "episode": 9201,
+      "reward": -0.3,
+      "epsilon": 0.05,
+      "validated": 0.13,
+      "steps": 1
+    },
+    {
+      "episode": 9301,
+      "reward": -0.2,
+      "epsilon": 0.05,
+      "validated": 0.13,
+      "steps": 1
+    },
+    {
+      "episode": 9401,
+      "reward": 0.76,
+      "epsilon": 0.05,
+      "validated": 0.25,
+      "steps": 1
+    },
+    {
+      "episode": 9501,
+      "reward": 0.32,
+      "epsilon": 0.05,
+      "validated": 0.22,
+      "steps": 3
+    },
+    {
+      "episode": 9601,
+      "reward": -0.22,
+      "epsilon": 0.05,
+      "validated": 0.15,
+      "steps": 1
+    },
+    {
+      "episode": 9701,
+      "reward": 0.18,
+      "epsilon": 0.05,
+      "validated": 0.18,
+      "steps": 1
+    },
+    {
+      "episode": 9801,
+      "reward": -0.14,
+      "epsilon": 0.05,
+      "validated": 0.14,
       "steps": 3
     },
     {
       "episode": 9901,
-      "reward": -0.48,
+      "reward": 0.01,
       "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 1
+      "validated": 0.18,
+      "steps": 3
     }
   ],
   "44": [
     {
       "episode": 1,
-      "reward": -36.0,
+      "reward": -1.0,
       "epsilon": 1.0,
       "validated": 0.0,
-      "steps": 6
+      "steps": 1
     },
     {
       "episode": 101,
-      "reward": -17.43,
-      "epsilon": 0.6057704364907278,
-      "validated": 0.0,
+      "reward": -2.0,
+      "epsilon": 0.951217530242334,
+      "validated": 0.04,
       "steps": 1
     },
     {
       "episode": 201,
-      "reward": -9.74,
-      "epsilon": 0.3669578217261671,
-      "validated": 0.0,
-      "steps": 2
+      "reward": -1.95,
+      "epsilon": 0.9048147898403268,
+      "validated": 0.03,
+      "steps": 1
     },
     {
       "episode": 301,
-      "reward": -6.1,
-      "epsilon": 0.222292199840747,
-      "validated": 0.02,
-      "steps": 1
-    },
-    {
-      "episode": 401,
-      "reward": -3.73,
-      "epsilon": 0.1346580429260134,
-      "validated": 0.06,
-      "steps": 1
-    },
-    {
-      "episode": 501,
-      "reward": -1.9,
-      "epsilon": 0.0815718614402782,
-      "validated": 0.1,
-      "steps": 2
-    },
-    {
-      "episode": 601,
       "reward": -1.56,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 701,
-      "reward": -1.24,
-      "epsilon": 0.05,
+      "epsilon": 0.8606756897186528,
       "validated": 0.07,
       "steps": 1
     },
     {
-      "episode": 801,
-      "reward": -0.28,
-      "epsilon": 0.05,
-      "validated": 0.12,
+      "episode": 401,
+      "reward": -2.0,
+      "epsilon": 0.8186898039137951,
+      "validated": 0.04,
       "steps": 1
     },
     {
+      "episode": 501,
+      "reward": -1.34,
+      "epsilon": 0.7787520933134615,
+      "validated": 0.07,
+      "steps": 1
+    },
+    {
+      "episode": 601,
+      "reward": -1.83,
+      "epsilon": 0.7407626428726788,
+      "validated": 0.05,
+      "steps": 1
+    },
+    {
+      "episode": 701,
+      "reward": -1.9,
+      "epsilon": 0.7046264116491338,
+      "validated": 0.06,
+      "steps": 1
+    },
+    {
+      "episode": 801,
+      "reward": -1.08,
+      "epsilon": 0.6702529950324074,
+      "validated": 0.09,
+      "steps": 3
+    },
+    {
       "episode": 901,
-      "reward": -0.48,
-      "epsilon": 0.05,
+      "reward": -1.55,
+      "epsilon": 0.637556398572254,
       "validated": 0.11,
       "steps": 1
     },
     {
       "episode": 1001,
-      "reward": -0.46,
-      "epsilon": 0.05,
-      "validated": 0.09,
+      "reward": -0.86,
+      "epsilon": 0.606454822840097,
+      "validated": 0.12,
       "steps": 1
     },
     {
       "episode": 1101,
-      "reward": -0.72,
-      "epsilon": 0.05,
-      "validated": 0.08,
+      "reward": -1.38,
+      "epsilon": 0.5768704587855094,
+      "validated": 0.1,
       "steps": 1
     },
     {
       "episode": 1201,
-      "reward": -0.54,
-      "epsilon": 0.05,
-      "validated": 0.08,
+      "reward": -0.77,
+      "epsilon": 0.548729293075715,
+      "validated": 0.11,
       "steps": 1
     },
     {
       "episode": 1301,
-      "reward": -0.72,
-      "epsilon": 0.05,
+      "reward": -1.25,
+      "epsilon": 0.5219609229311034,
       "validated": 0.08,
       "steps": 1
     },
     {
       "episode": 1401,
-      "reward": -0.28,
-      "epsilon": 0.05,
-      "validated": 0.12,
+      "reward": -0.97,
+      "epsilon": 0.4964983799935336,
+      "validated": 0.14,
       "steps": 1
     },
     {
       "episode": 1501,
-      "reward": -0.74,
-      "epsilon": 0.05,
-      "validated": 0.07,
+      "reward": -0.79,
+      "epsilon": 0.4722779627867691,
+      "validated": 0.1,
       "steps": 1
     },
     {
       "episode": 1601,
-      "reward": -0.84,
-      "epsilon": 0.05,
-      "validated": 0.05,
+      "reward": -0.89,
+      "epsilon": 0.4492390773499115,
+      "validated": 0.09,
       "steps": 1
     },
     {
       "episode": 1701,
-      "reward": -0.5,
-      "epsilon": 0.05,
-      "validated": 0.13,
+      "reward": -0.88,
+      "epsilon": 0.4273240856451275,
+      "validated": 0.15,
       "steps": 1
     },
     {
       "episode": 1801,
-      "reward": -1.06,
-      "epsilon": 0.05,
-      "validated": 0.07,
+      "reward": -0.98,
+      "epsilon": 0.406478161360422,
+      "validated": 0.11,
       "steps": 1
     },
     {
       "episode": 1901,
-      "reward": -0.58,
-      "epsilon": 0.05,
-      "validated": 0.09,
+      "reward": -0.72,
+      "epsilon": 0.3866491527467055,
+      "validated": 0.12,
       "steps": 1
     },
     {
       "episode": 2001,
-      "reward": -0.48,
-      "epsilon": 0.05,
-      "validated": 0.11,
+      "reward": -0.46,
+      "epsilon": 0.3677874521460121,
+      "validated": 0.14,
       "steps": 1
     },
     {
       "episode": 2101,
-      "reward": -0.88,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 4
+      "reward": -0.49,
+      "epsilon": 0.3498458718844501,
+      "validated": 0.15,
+      "steps": 3
     },
     {
       "episode": 2201,
-      "reward": -0.7,
-      "epsilon": 0.05,
-      "validated": 0.1,
+      "reward": -0.78,
+      "epsilon": 0.3327795262194029,
+      "validated": 0.14,
       "steps": 1
     },
     {
       "episode": 2301,
-      "reward": -0.5,
-      "epsilon": 0.05,
-      "validated": 0.1,
+      "reward": -0.32,
+      "epsilon": 0.3165457190456343,
+      "validated": 0.15,
       "steps": 1
     },
     {
       "episode": 2401,
-      "reward": -0.38,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 2
+      "reward": 0.09,
+      "epsilon": 0.3011038370793723,
+      "validated": 0.17,
+      "steps": 1
     },
     {
       "episode": 2501,
-      "reward": -0.8,
-      "epsilon": 0.05,
-      "validated": 0.07,
+      "reward": -0.63,
+      "epsilon": 0.2864152482531308,
+      "validated": 0.14,
       "steps": 1
     },
     {
       "episode": 2601,
-      "reward": -0.32,
-      "epsilon": 0.05,
-      "validated": 0.13,
+      "reward": -0.78,
+      "epsilon": 0.2724432050670881,
+      "validated": 0.17,
       "steps": 1
     },
     {
       "episode": 2701,
-      "reward": -0.14,
-      "epsilon": 0.05,
-      "validated": 0.13,
-      "steps": 1
+      "reward": 0.06,
+      "epsilon": 0.2591527526552211,
+      "validated": 0.21,
+      "steps": 3
     },
     {
       "episode": 2801,
-      "reward": -0.43,
-      "epsilon": 0.05,
-      "validated": 0.09,
+      "reward": -0.35,
+      "epsilon": 0.2465106413362019,
+      "validated": 0.12,
       "steps": 1
     },
     {
       "episode": 2901,
-      "reward": -0.14,
-      "epsilon": 0.05,
-      "validated": 0.14,
+      "reward": -0.2,
+      "epsilon": 0.2344852434302758,
+      "validated": 0.18,
       "steps": 1
     },
     {
       "episode": 3001,
-      "reward": -0.4,
-      "epsilon": 0.05,
-      "validated": 0.12,
-      "steps": 3
-    },
-    {
-      "episode": 3101,
-      "reward": -0.86,
-      "epsilon": 0.05,
-      "validated": 0.04,
+      "reward": -0.58,
+      "epsilon": 0.2230464741340194,
+      "validated": 0.16,
       "steps": 1
     },
     {
+      "episode": 3101,
+      "reward": -0.87,
+      "epsilon": 0.2121657162550226,
+      "validated": 0.11,
+      "steps": 3
+    },
+    {
       "episode": 3201,
-      "reward": -0.98,
-      "epsilon": 0.05,
-      "validated": 0.04,
+      "reward": -0.62,
+      "epsilon": 0.2018157486181985,
+      "validated": 0.12,
       "steps": 1
     },
     {
       "episode": 3301,
-      "reward": -0.06,
-      "epsilon": 0.05,
-      "validated": 0.17,
+      "reward": -0.08,
+      "epsilon": 0.1919706779646106,
+      "validated": 0.19,
       "steps": 3
     },
     {
       "episode": 3401,
-      "reward": -0.44,
-      "epsilon": 0.05,
-      "validated": 0.14,
+      "reward": -0.04,
+      "epsilon": 0.1826058741724434,
+      "validated": 0.17,
       "steps": 1
     },
     {
       "episode": 3501,
-      "reward": -0.22,
-      "epsilon": 0.05,
-      "validated": 0.12,
+      "reward": 0.29,
+      "epsilon": 0.1736979086380541,
+      "validated": 0.23,
       "steps": 1
     },
     {
       "episode": 3601,
-      "reward": -0.38,
-      "epsilon": 0.05,
-      "validated": 0.1,
+      "reward": 0.12,
+      "epsilon": 0.1652244956629483,
+      "validated": 0.18,
       "steps": 1
     },
     {
       "episode": 3701,
-      "reward": -0.16,
-      "epsilon": 0.05,
-      "validated": 0.12,
+      "reward": -0.02,
+      "epsilon": 0.1571644367000449,
+      "validated": 0.19,
       "steps": 1
     },
     {
       "episode": 3801,
-      "reward": -0.64,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 1
-    },
-    {
-      "episode": 3901,
-      "reward": -0.83,
-      "epsilon": 0.05,
-      "validated": 0.12,
+      "reward": -0.1,
+      "epsilon": 0.1494975673197442,
+      "validated": 0.16,
       "steps": 3
     },
     {
+      "episode": 3901,
+      "reward": -0.37,
+      "epsilon": 0.1422047067631241,
+      "validated": 0.18,
+      "steps": 2
+    },
+    {
       "episode": 4001,
-      "reward": -0.36,
-      "epsilon": 0.05,
-      "validated": 0.11,
+      "reward": 0.16,
+      "epsilon": 0.1352676099560542,
+      "validated": 0.22,
       "steps": 1
     },
     {
       "episode": 4101,
-      "reward": -0.44,
-      "epsilon": 0.05,
-      "validated": 0.13,
+      "reward": -0.05,
+      "epsilon": 0.1286689218641814,
+      "validated": 0.21,
       "steps": 1
     },
     {
       "episode": 4201,
-      "reward": -0.76,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 1
+      "reward": 0.07,
+      "epsilon": 0.1223921340745906,
+      "validated": 0.16,
+      "steps": 3
     },
     {
       "episode": 4301,
-      "reward": -0.14,
-      "epsilon": 0.05,
-      "validated": 0.13,
+      "reward": 0.16,
+      "epsilon": 0.1164215434955208,
+      "validated": 0.17,
       "steps": 1
     },
     {
       "episode": 4401,
-      "reward": -0.24,
-      "epsilon": 0.05,
-      "validated": 0.11,
+      "reward": -0.28,
+      "epsilon": 0.1107422130708097,
+      "validated": 0.16,
       "steps": 1
     },
     {
       "episode": 4501,
-      "reward": -0.74,
-      "epsilon": 0.05,
-      "validated": 0.1,
+      "reward": 0.07,
+      "epsilon": 0.1053399344107858,
+      "validated": 0.19,
       "steps": 1
     },
     {
       "episode": 4601,
-      "reward": -0.34,
-      "epsilon": 0.05,
-      "validated": 0.09,
+      "reward": 0.13,
+      "epsilon": 0.1002011922461172,
+      "validated": 0.19,
       "steps": 1
     },
     {
       "episode": 4701,
-      "reward": -0.56,
-      "epsilon": 0.05,
-      "validated": 0.13,
+      "reward": 0.2,
+      "epsilon": 0.0953131306156889,
+      "validated": 0.18,
       "steps": 1
     },
     {
       "episode": 4801,
-      "reward": -0.52,
-      "epsilon": 0.05,
-      "validated": 0.09,
+      "reward": -0.06,
+      "epsilon": 0.0906635207039207,
+      "validated": 0.21,
       "steps": 1
     },
     {
       "episode": 4901,
-      "reward": -0.54,
-      "epsilon": 0.05,
-      "validated": 0.11,
+      "reward": -0.11,
+      "epsilon": 0.0862407302470582,
+      "validated": 0.13,
       "steps": 1
     },
     {
       "episode": 5001,
-      "reward": -0.76,
-      "epsilon": 0.05,
-      "validated": 0.06,
+      "reward": -0.33,
+      "epsilon": 0.0820336944319021,
+      "validated": 0.15,
       "steps": 1
     },
     {
       "episode": 5101,
-      "reward": -0.22,
-      "epsilon": 0.05,
-      "validated": 0.12,
-      "steps": 4
+      "reward": -0.09,
+      "epsilon": 0.0780318882141681,
+      "validated": 0.18,
+      "steps": 1
     },
     {
       "episode": 5201,
-      "reward": -0.4,
-      "epsilon": 0.05,
-      "validated": 0.15,
-      "steps": 2
+      "reward": 0.22,
+      "epsilon": 0.0742252999872269,
+      "validated": 0.22,
+      "steps": 1
     },
     {
       "episode": 5301,
-      "reward": -0.32,
-      "epsilon": 0.05,
-      "validated": 0.13,
+      "reward": 0.41,
+      "epsilon": 0.0706044065353464,
+      "validated": 0.24,
       "steps": 3
     },
     {
       "episode": 5401,
-      "reward": -0.88,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 1
+      "reward": 0.29,
+      "epsilon": 0.0671601492087778,
+      "validated": 0.21,
+      "steps": 3
     },
     {
       "episode": 5501,
-      "reward": -0.54,
-      "epsilon": 0.05,
-      "validated": 0.08,
+      "reward": -0.18,
+      "epsilon": 0.0638839112610803,
+      "validated": 0.15,
       "steps": 3
     },
     {
       "episode": 5601,
-      "reward": -0.46,
-      "epsilon": 0.05,
-      "validated": 0.12,
+      "reward": 0.12,
+      "epsilon": 0.0607674962919852,
+      "validated": 0.2,
       "steps": 1
     },
     {
       "episode": 5701,
-      "reward": -0.72,
-      "epsilon": 0.05,
-      "validated": 0.11,
+      "reward": 0.02,
+      "epsilon": 0.0578031077418724,
+      "validated": 0.19,
       "steps": 1
     },
     {
       "episode": 5801,
-      "reward": -0.08,
-      "epsilon": 0.05,
-      "validated": 0.13,
+      "reward": 0.72,
+      "epsilon": 0.0549833293865554,
+      "validated": 0.26,
       "steps": 1
     },
     {
       "episode": 5901,
-      "reward": -0.52,
-      "epsilon": 0.05,
-      "validated": 0.09,
+      "reward": 0.01,
+      "epsilon": 0.05230110678358,
+      "validated": 0.17,
       "steps": 3
     },
     {
       "episode": 6001,
-      "reward": -0.59,
+      "reward": 0.15,
       "epsilon": 0.05,
-      "validated": 0.13,
+      "validated": 0.2,
       "steps": 1
     },
     {
       "episode": 6101,
-      "reward": -0.9,
+      "reward": -0.2,
       "epsilon": 0.05,
-      "validated": 0.05,
+      "validated": 0.17,
       "steps": 1
     },
     {
       "episode": 6201,
-      "reward": -0.72,
+      "reward": 0.18,
       "epsilon": 0.05,
-      "validated": 0.08,
+      "validated": 0.17,
       "steps": 1
     },
     {
       "episode": 6301,
-      "reward": -0.93,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 6401,
-      "reward": -0.62,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 3
-    },
-    {
-      "episode": 6501,
-      "reward": -0.69,
-      "epsilon": 0.05,
-      "validated": 0.13,
-      "steps": 1
-    },
-    {
-      "episode": 6601,
-      "reward": -0.78,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 6701,
-      "reward": -0.22,
-      "epsilon": 0.05,
-      "validated": 0.12,
-      "steps": 1
-    },
-    {
-      "episode": 6801,
-      "reward": -0.9,
-      "epsilon": 0.05,
-      "validated": 0.05,
-      "steps": 1
-    },
-    {
-      "episode": 6901,
-      "reward": -0.56,
-      "epsilon": 0.05,
-      "validated": 0.13,
-      "steps": 1
-    },
-    {
-      "episode": 7001,
-      "reward": -0.72,
-      "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 2
-    },
-    {
-      "episode": 7101,
-      "reward": -0.79,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 1
-    },
-    {
-      "episode": 7201,
-      "reward": -0.7,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 7301,
-      "reward": -0.18,
-      "epsilon": 0.05,
-      "validated": 0.14,
-      "steps": 1
-    },
-    {
-      "episode": 7401,
-      "reward": -0.94,
-      "epsilon": 0.05,
-      "validated": 0.06,
-      "steps": 1
-    },
-    {
-      "episode": 7501,
-      "reward": -0.3,
-      "epsilon": 0.05,
-      "validated": 0.11,
-      "steps": 3
-    },
-    {
-      "episode": 7601,
-      "reward": -0.67,
-      "epsilon": 0.05,
-      "validated": 0.12,
-      "steps": 1
-    },
-    {
-      "episode": 7701,
-      "reward": -0.62,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 7801,
-      "reward": -0.66,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 7901,
-      "reward": -0.38,
-      "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
-    },
-    {
-      "episode": 8001,
-      "reward": -0.6,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 8101,
-      "reward": -0.92,
-      "epsilon": 0.05,
-      "validated": 0.07,
-      "steps": 4
-    },
-    {
-      "episode": 8201,
-      "reward": -0.6,
-      "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
-    },
-    {
-      "episode": 8301,
-      "reward": -0.64,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 8401,
-      "reward": -0.16,
+      "reward": -0.12,
       "epsilon": 0.05,
       "validated": 0.15,
       "steps": 1
     },
     {
-      "episode": 8501,
-      "reward": -0.88,
+      "episode": 6401,
+      "reward": -0.12,
       "epsilon": 0.05,
-      "validated": 0.06,
+      "validated": 0.14,
       "steps": 3
     },
     {
-      "episode": 8601,
-      "reward": -0.52,
+      "episode": 6501,
+      "reward": 0.26,
       "epsilon": 0.05,
-      "validated": 0.06,
+      "validated": 0.19,
+      "steps": 1
+    },
+    {
+      "episode": 6601,
+      "reward": 0.38,
+      "epsilon": 0.05,
+      "validated": 0.21,
+      "steps": 1
+    },
+    {
+      "episode": 6701,
+      "reward": -0.02,
+      "epsilon": 0.05,
+      "validated": 0.17,
+      "steps": 1
+    },
+    {
+      "episode": 6801,
+      "reward": -0.25,
+      "epsilon": 0.05,
+      "validated": 0.15,
+      "steps": 1
+    },
+    {
+      "episode": 6901,
+      "reward": 0.52,
+      "epsilon": 0.05,
+      "validated": 0.25,
+      "steps": 3
+    },
+    {
+      "episode": 7001,
+      "reward": -0.29,
+      "epsilon": 0.05,
+      "validated": 0.15,
+      "steps": 1
+    },
+    {
+      "episode": 7101,
+      "reward": -0.06,
+      "epsilon": 0.05,
+      "validated": 0.14,
+      "steps": 1
+    },
+    {
+      "episode": 7201,
+      "reward": 0.26,
+      "epsilon": 0.05,
+      "validated": 0.18,
+      "steps": 1
+    },
+    {
+      "episode": 7301,
+      "reward": 0.62,
+      "epsilon": 0.05,
+      "validated": 0.21,
+      "steps": 1
+    },
+    {
+      "episode": 7401,
+      "reward": -0.23,
+      "epsilon": 0.05,
+      "validated": 0.16,
+      "steps": 1
+    },
+    {
+      "episode": 7501,
+      "reward": 0.36,
+      "epsilon": 0.05,
+      "validated": 0.23,
+      "steps": 3
+    },
+    {
+      "episode": 7601,
+      "reward": 0.29,
+      "epsilon": 0.05,
+      "validated": 0.21,
+      "steps": 1
+    },
+    {
+      "episode": 7701,
+      "reward": 0.27,
+      "epsilon": 0.05,
+      "validated": 0.2,
+      "steps": 1
+    },
+    {
+      "episode": 7801,
+      "reward": 0.42,
+      "epsilon": 0.05,
+      "validated": 0.23,
+      "steps": 3
+    },
+    {
+      "episode": 7901,
+      "reward": 0.14,
+      "epsilon": 0.05,
+      "validated": 0.18,
+      "steps": 1
+    },
+    {
+      "episode": 8001,
+      "reward": 0.48,
+      "epsilon": 0.05,
+      "validated": 0.23,
+      "steps": 1
+    },
+    {
+      "episode": 8101,
+      "reward": 0.06,
+      "epsilon": 0.05,
+      "validated": 0.17,
+      "steps": 1
+    },
+    {
+      "episode": 8201,
+      "reward": 0.24,
+      "epsilon": 0.05,
+      "validated": 0.18,
+      "steps": 1
+    },
+    {
+      "episode": 8301,
+      "reward": 0.23,
+      "epsilon": 0.05,
+      "validated": 0.18,
+      "steps": 1
+    },
+    {
+      "episode": 8401,
+      "reward": 0.58,
+      "epsilon": 0.05,
+      "validated": 0.22,
+      "steps": 1
+    },
+    {
+      "episode": 8501,
+      "reward": -0.1,
+      "epsilon": 0.05,
+      "validated": 0.19,
+      "steps": 1
+    },
+    {
+      "episode": 8601,
+      "reward": 0.1,
+      "epsilon": 0.05,
+      "validated": 0.19,
       "steps": 1
     },
     {
       "episode": 8701,
-      "reward": -0.44,
+      "reward": 0.01,
       "epsilon": 0.05,
-      "validated": 0.1,
-      "steps": 1
+      "validated": 0.19,
+      "steps": 3
     },
     {
       "episode": 8801,
-      "reward": 0.04,
+      "reward": 0.92,
       "epsilon": 0.05,
-      "validated": 0.16,
+      "validated": 0.27,
       "steps": 3
     },
     {
       "episode": 8901,
-      "reward": -0.54,
+      "reward": 0.54,
       "epsilon": 0.05,
-      "validated": 0.11,
+      "validated": 0.23,
       "steps": 1
     },
     {
       "episode": 9001,
-      "reward": -0.06,
+      "reward": 0.3,
       "epsilon": 0.05,
-      "validated": 0.14,
+      "validated": 0.18,
       "steps": 1
     },
     {
       "episode": 9101,
-      "reward": -0.67,
-      "epsilon": 0.05,
-      "validated": 0.09,
-      "steps": 1
-    },
-    {
-      "episode": 9201,
-      "reward": -0.14,
+      "reward": 0.0,
       "epsilon": 0.05,
       "validated": 0.16,
       "steps": 1
     },
     {
-      "episode": 9301,
-      "reward": -0.32,
+      "episode": 9201,
+      "reward": 0.24,
       "epsilon": 0.05,
-      "validated": 0.1,
+      "validated": 0.18,
+      "steps": 1
+    },
+    {
+      "episode": 9301,
+      "reward": 0.56,
+      "epsilon": 0.05,
+      "validated": 0.24,
       "steps": 1
     },
     {
       "episode": 9401,
-      "reward": -0.66,
+      "reward": -0.05,
       "epsilon": 0.05,
-      "validated": 0.08,
-      "steps": 1
+      "validated": 0.19,
+      "steps": 3
     },
     {
       "episode": 9501,
-      "reward": -0.18,
+      "reward": 0.31,
       "epsilon": 0.05,
-      "validated": 0.14,
+      "validated": 0.23,
       "steps": 1
     },
     {
       "episode": 9601,
-      "reward": -0.52,
+      "reward": -0.02,
       "epsilon": 0.05,
-      "validated": 0.09,
+      "validated": 0.14,
       "steps": 1
     },
     {
       "episode": 9701,
-      "reward": -0.58,
+      "reward": 0.27,
       "epsilon": 0.05,
-      "validated": 0.12,
+      "validated": 0.2,
       "steps": 1
     },
     {
       "episode": 9801,
-      "reward": -0.76,
+      "reward": 0.35,
       "epsilon": 0.05,
-      "validated": 0.11,
+      "validated": 0.21,
       "steps": 1
     },
     {
       "episode": 9901,
-      "reward": -0.06,
+      "reward": 0.94,
       "epsilon": 0.05,
-      "validated": 0.14,
+      "validated": 0.29,
       "steps": 1
     }
   ]

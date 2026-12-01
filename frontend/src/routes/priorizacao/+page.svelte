@@ -7,7 +7,9 @@
     { id: 'unseen_count_pairs', label: 'Combinações inéditas' },
   ];
   const names: Record<PriorityPolicy, string> = {
-    q_learning: 'Q-Learning',
+    q_learning: 'Q-Learning (contagens)',
+    q_learning_relative: 'Q-Learning (estado relativo)',
+    linear_q: 'Q-Learning linear',
     fixed_order: 'Ordem fixa',
     largest_repair_first: 'Mais pontos corrigíveis',
   };
@@ -48,7 +50,7 @@
 <section class="intro">
   <div>
     <h1>Priorização de correções</h1>
-    <p class="lead">Compare três políticas no mesmo caso sintético. Cada uma tem dois passos para propor e validar uma correção.</p>
+    <p class="lead">Compare cinco políticas no mesmo caso sintético: três aprendem por reforço e duas são regras fixas. Cada uma tem dois passos para propor e validar uma correção.</p>
   </div>
 </section>
 

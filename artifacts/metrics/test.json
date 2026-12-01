@@ -67,17 +67,17 @@
         "examples": 53,
         "positives": 20,
         "negatives": 33,
-        "treatable": 3,
-        "validated": 0,
-        "validated_correction_rate": 0.0,
-        "treatable_correction_rate": 0.0,
-        "unnecessary_change_rate": 0.0,
+        "treatable": 8,
+        "validated": 2,
+        "validated_correction_rate": 0.1,
+        "treatable_correction_rate": 0.25,
+        "unnecessary_change_rate": 0.06060606060606061,
         "functional_regression_rate": null,
         "functional_verified_cases": 0,
         "full_success_rate": null,
         "mean_actions": 4.415094339622642,
-        "mean_reward": -24.11320754716981,
-        "unsupported": 17,
+        "mean_reward": -23.62264150943396,
+        "unsupported": 12,
         "unseen_state_actions": 0,
         "actions": {
           "FIX_SQL_INJECTION": 31,
@@ -120,17 +120,17 @@
           "examples": 4,
           "positives": 3,
           "negatives": 1,
-          "treatable": 0,
-          "validated": 0,
-          "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable": 3,
+          "validated": 2,
+          "validated_correction_rate": 0.6666666666666666,
+          "treatable_correction_rate": 0.6666666666666666,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
           "mean_actions": 5.5,
-          "mean_reward": -29.25,
-          "unsupported": 3,
+          "mean_reward": -16.5,
+          "unsupported": 0,
           "unseen_state_actions": 0,
           "actions": {
             "VALIDATE": 6,
@@ -146,17 +146,17 @@
           "examples": 5,
           "positives": 4,
           "negatives": 1,
-          "treatable": 0,
+          "treatable": 2,
           "validated": 0,
           "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable_correction_rate": 0.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
           "mean_actions": 3.4,
-          "mean_reward": -17.4,
-          "unsupported": 4,
+          "mean_reward": -22.4,
+          "unsupported": 2,
           "unseen_state_actions": 0,
           "actions": {
             "FIX_RANDOM_BYTES": 4,
@@ -313,7 +313,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -414,12 +414,12 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -457,7 +457,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -482,7 +482,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -553,7 +553,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -581,7 +581,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -614,7 +614,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -672,12 +672,12 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -720,7 +720,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -739,14 +739,14 @@
           "id": "BenchmarkTest00345",
           "cwe": 94,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
           "validated": false,
-          "changed": false,
-          "unnecessary": false,
+          "changed": true,
+          "unnecessary": true,
           "steps": 6,
-          "reward": -36.0,
-          "pending": false,
+          "reward": -45.0,
+          "pending": true,
           "functional_verified": false,
           "unseen_state_actions": 0,
           "fully_treated": false,
@@ -763,8 +763,8 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
-              "reward": -6
+              "outcome": "proposed",
+              "reward": -7
             },
             {
               "action": "FIX_RANDOM_BYTES",
@@ -773,13 +773,13 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
-              "reward": -6
+              "outcome": "incompatible",
+              "reward": -14
             }
           ]
         },
@@ -806,7 +806,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -826,7 +826,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -868,17 +868,17 @@
           "id": "BenchmarkTest00431",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
           "steps": 5,
-          "reward": -25.0,
+          "reward": -5.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
             {
               "action": "VALIDATE",
@@ -887,18 +887,18 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
-              "reward": -6
+              "outcome": "proposed",
+              "reward": -1
             },
             {
               "action": "VALIDATE",
-              "outcome": "incompatible",
-              "reward": -6
+              "outcome": "validated",
+              "reward": 9
             },
             {
               "action": "STOP",
@@ -911,14 +911,14 @@
           "id": "BenchmarkTest00432",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
+          "treatable": true,
+          "unsupported": false,
           "validated": false,
-          "changed": false,
+          "changed": true,
           "unnecessary": false,
           "steps": 5,
-          "reward": -25.0,
-          "pending": false,
+          "reward": -28.0,
+          "pending": true,
           "functional_verified": false,
           "unseen_state_actions": 0,
           "fully_treated": false,
@@ -935,8 +935,8 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
-              "reward": -6
+              "outcome": "proposed",
+              "reward": -1
             },
             {
               "action": "FIX_SECURE_COOKIE",
@@ -946,7 +946,7 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -9
             }
           ]
         },
@@ -996,7 +996,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -1044,7 +1044,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -1054,12 +1054,12 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -1073,13 +1073,13 @@
           "id": "BenchmarkTest00503",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
+          "treatable": true,
+          "unsupported": false,
           "validated": false,
           "changed": false,
           "unnecessary": false,
           "steps": 1,
-          "reward": -1.0,
+          "reward": -9.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
@@ -1088,7 +1088,7 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -9
             }
           ]
         },
@@ -1120,7 +1120,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -1219,7 +1219,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -1253,17 +1253,17 @@
           "id": "BenchmarkTest00606",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
           "steps": 6,
-          "reward": -31.0,
+          "reward": -11.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
             {
               "action": "FIX_SQL_INJECTION",
@@ -1277,8 +1277,8 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
-              "reward": -6
+              "outcome": "proposed",
+              "reward": -1
             },
             {
               "action": "FIX_SQL_INJECTION",
@@ -1287,8 +1287,8 @@
             },
             {
               "action": "VALIDATE",
-              "outcome": "incompatible",
-              "reward": -6
+              "outcome": "validated",
+              "reward": 9
             },
             {
               "action": "STOP",
@@ -1434,7 +1434,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -1485,7 +1485,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -1500,12 +1500,12 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -1528,7 +1528,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -1548,7 +1548,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -1586,7 +1586,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -1596,7 +1596,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -1695,17 +1695,17 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -1715,12 +1715,12 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -1743,7 +1743,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -1824,7 +1824,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -1862,7 +1862,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -1905,22 +1905,22 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -1975,13 +1975,13 @@
           "id": "BenchmarkTest00890",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
+          "treatable": true,
+          "unsupported": false,
           "validated": false,
           "changed": false,
           "unnecessary": false,
           "steps": 1,
-          "reward": -1.0,
+          "reward": -9.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
@@ -1990,7 +1990,7 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -9
             }
           ]
         },
@@ -2012,7 +2012,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -2027,7 +2027,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -2037,7 +2037,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -2065,7 +2065,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -2108,7 +2108,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -2123,7 +2123,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -2151,7 +2151,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -2176,7 +2176,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -2270,7 +2270,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -2280,7 +2280,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -2299,17 +2299,17 @@
           "id": "BenchmarkTest01173",
           "cwe": 78,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
-          "validated": false,
-          "changed": false,
-          "unnecessary": false,
+          "validated": true,
+          "changed": true,
+          "unnecessary": true,
           "steps": 6,
-          "reward": -36.0,
+          "reward": -22.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
             {
               "action": "VALIDATE",
@@ -2318,13 +2318,13 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
-              "reward": -6
+              "outcome": "proposed",
+              "reward": -7
             },
             {
               "action": "VALIDATE",
-              "outcome": "incompatible",
-              "reward": -6
+              "outcome": "validated",
+              "reward": 9
             },
             {
               "action": "FIX_SECURE_COOKIE",
@@ -2354,22 +2354,24 @@
         "examples": 53,
         "positives": 20,
         "negatives": 33,
-        "treatable": 3,
-        "validated": 3,
-        "validated_correction_rate": 0.15,
+        "treatable": 8,
+        "validated": 8,
+        "validated_correction_rate": 0.4,
         "treatable_correction_rate": 1.0,
-        "unnecessary_change_rate": 0.0,
+        "unnecessary_change_rate": 0.06060606060606061,
         "functional_regression_rate": null,
         "functional_verified_cases": 0,
         "full_success_rate": null,
-        "mean_actions": 1.1132075471698113,
-        "mean_reward": -0.5471698113207547,
-        "unsupported": 17,
+        "mean_actions": 1.3773584905660377,
+        "mean_reward": 0.2830188679245283,
+        "unsupported": 12,
         "unseen_state_actions": 0,
         "actions": {
           "STOP": 53,
+          "FIX_CODE_INJECTION": 3,
+          "VALIDATE": 10,
+          "FIX_COMMAND_INJECTION": 4,
           "FIX_SQL_INJECTION": 1,
-          "VALIDATE": 3,
           "FIX_SECURE_COOKIE": 2
         }
       },
@@ -2400,19 +2402,21 @@
           "examples": 4,
           "positives": 3,
           "negatives": 1,
-          "treatable": 0,
-          "validated": 0,
-          "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable": 3,
+          "validated": 3,
+          "validated_correction_rate": 1.0,
+          "treatable_correction_rate": 1.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
-          "mean_actions": 1.0,
-          "mean_reward": -1.0,
-          "unsupported": 3,
+          "mean_actions": 3.0,
+          "mean_reward": 5.5,
+          "unsupported": 0,
           "unseen_state_actions": 0,
           "actions": {
+            "FIX_COMMAND_INJECTION": 4,
+            "VALIDATE": 4,
             "STOP": 4
           }
         },
@@ -2420,19 +2424,21 @@
           "examples": 5,
           "positives": 4,
           "negatives": 1,
-          "treatable": 0,
-          "validated": 0,
-          "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable": 2,
+          "validated": 2,
+          "validated_correction_rate": 0.5,
+          "treatable_correction_rate": 1.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
-          "mean_actions": 1.0,
-          "mean_reward": -1.0,
-          "unsupported": 4,
+          "mean_actions": 2.2,
+          "mean_reward": 2.6,
+          "unsupported": 2,
           "unseen_state_actions": 0,
           "actions": {
+            "FIX_CODE_INJECTION": 3,
+            "VALIDATE": 3,
             "STOP": 5
           }
         },
@@ -2760,18 +2766,28 @@
           "id": "BenchmarkTest00345",
           "cwe": 94,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
-          "validated": false,
-          "changed": false,
-          "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "validated": true,
+          "changed": true,
+          "unnecessary": true,
+          "steps": 3,
+          "reward": 1.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -7
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -2829,18 +2845,28 @@
           "id": "BenchmarkTest00431",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -2852,18 +2878,28 @@
           "id": "BenchmarkTest00432",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -2954,18 +2990,28 @@
           "id": "BenchmarkTest00503",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -3069,18 +3115,28 @@
           "id": "BenchmarkTest00606",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -3526,18 +3582,28 @@
           "id": "BenchmarkTest00890",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -3710,18 +3776,28 @@
           "id": "BenchmarkTest01173",
           "cwe": 78,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
-          "validated": false,
-          "changed": false,
-          "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "validated": true,
+          "changed": true,
+          "unnecessary": true,
+          "steps": 3,
+          "reward": 1.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -7
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -3740,22 +3816,24 @@
         "examples": 53,
         "positives": 20,
         "negatives": 33,
-        "treatable": 3,
-        "validated": 3,
-        "validated_correction_rate": 0.15,
+        "treatable": 8,
+        "validated": 8,
+        "validated_correction_rate": 0.4,
         "treatable_correction_rate": 1.0,
-        "unnecessary_change_rate": 0.0,
+        "unnecessary_change_rate": 0.06060606060606061,
         "functional_regression_rate": null,
         "functional_verified_cases": 0,
         "full_success_rate": null,
-        "mean_actions": 1.1132075471698113,
-        "mean_reward": -0.5471698113207547,
-        "unsupported": 17,
+        "mean_actions": 1.3773584905660377,
+        "mean_reward": 0.2830188679245283,
+        "unsupported": 12,
         "unseen_state_actions": 0,
         "actions": {
           "STOP": 53,
+          "FIX_CODE_INJECTION": 3,
+          "VALIDATE": 10,
+          "FIX_COMMAND_INJECTION": 4,
           "FIX_SQL_INJECTION": 1,
-          "VALIDATE": 3,
           "FIX_SECURE_COOKIE": 2
         }
       },
@@ -3786,19 +3864,21 @@
           "examples": 4,
           "positives": 3,
           "negatives": 1,
-          "treatable": 0,
-          "validated": 0,
-          "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable": 3,
+          "validated": 3,
+          "validated_correction_rate": 1.0,
+          "treatable_correction_rate": 1.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
-          "mean_actions": 1.0,
-          "mean_reward": -1.0,
-          "unsupported": 3,
+          "mean_actions": 3.0,
+          "mean_reward": 5.5,
+          "unsupported": 0,
           "unseen_state_actions": 0,
           "actions": {
+            "FIX_COMMAND_INJECTION": 4,
+            "VALIDATE": 4,
             "STOP": 4
           }
         },
@@ -3806,19 +3886,21 @@
           "examples": 5,
           "positives": 4,
           "negatives": 1,
-          "treatable": 0,
-          "validated": 0,
-          "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable": 2,
+          "validated": 2,
+          "validated_correction_rate": 0.5,
+          "treatable_correction_rate": 1.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
-          "mean_actions": 1.0,
-          "mean_reward": -1.0,
-          "unsupported": 4,
+          "mean_actions": 2.2,
+          "mean_reward": 2.6,
+          "unsupported": 2,
           "unseen_state_actions": 0,
           "actions": {
+            "FIX_CODE_INJECTION": 3,
+            "VALIDATE": 3,
             "STOP": 5
           }
         },
@@ -3885,7 +3967,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -3908,7 +3991,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -3931,7 +4015,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -3954,7 +4039,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -3977,7 +4063,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4000,7 +4087,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4023,7 +4111,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4046,7 +4135,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4069,7 +4159,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4092,7 +4183,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4115,7 +4207,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4138,7 +4231,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4146,22 +4240,35 @@
           "id": "BenchmarkTest00345",
           "cwe": 94,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
-          "validated": false,
-          "changed": false,
-          "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "validated": true,
+          "changed": true,
+          "unnecessary": true,
+          "steps": 3,
+          "reward": 1.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -7,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4184,7 +4291,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4207,7 +4315,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4215,22 +4324,35 @@
           "id": "BenchmarkTest00431",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4238,22 +4360,35 @@
           "id": "BenchmarkTest00432",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4276,17 +4411,20 @@
             {
               "action": "FIX_SQL_INJECTION",
               "outcome": "proposed",
-              "reward": -1
+              "reward": -1,
+              "source": "Q-Learning"
             },
             {
               "action": "VALIDATE",
               "outcome": "validated",
-              "reward": 9
+              "reward": 9,
+              "source": "Q-Learning"
             },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4309,7 +4447,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4332,7 +4471,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4340,22 +4480,35 @@
           "id": "BenchmarkTest00503",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4378,7 +4531,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4401,7 +4555,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4424,7 +4579,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4447,7 +4603,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4455,22 +4612,35 @@
           "id": "BenchmarkTest00606",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4493,7 +4663,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4516,7 +4687,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4539,17 +4711,20 @@
             {
               "action": "FIX_SECURE_COOKIE",
               "outcome": "proposed",
-              "reward": -1
+              "reward": -1,
+              "source": "Q-Learning"
             },
             {
               "action": "VALIDATE",
               "outcome": "validated",
-              "reward": 9
+              "reward": 9,
+              "source": "Q-Learning"
             },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4572,7 +4747,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4595,7 +4771,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4618,7 +4795,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4641,7 +4819,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4664,7 +4843,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4687,7 +4867,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4710,7 +4891,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4733,7 +4915,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4756,7 +4939,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4779,17 +4963,20 @@
             {
               "action": "FIX_SECURE_COOKIE",
               "outcome": "proposed",
-              "reward": -1
+              "reward": -1,
+              "source": "Q-Learning"
             },
             {
               "action": "VALIDATE",
               "outcome": "validated",
-              "reward": 9
+              "reward": 9,
+              "source": "Q-Learning"
             },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4812,7 +4999,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4835,7 +5023,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4858,7 +5047,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4881,7 +5071,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4904,7 +5095,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4912,22 +5104,35 @@
           "id": "BenchmarkTest00890",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4950,7 +5155,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4973,7 +5179,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -4996,7 +5203,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -5019,7 +5227,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -5042,7 +5251,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -5065,7 +5275,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -5088,7 +5299,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -5096,22 +5308,35 @@
           "id": "BenchmarkTest01173",
           "cwe": 78,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
-          "validated": false,
-          "changed": false,
-          "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "validated": true,
+          "changed": true,
+          "unnecessary": true,
+          "steps": 3,
+          "reward": 1.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -7,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         }
@@ -5126,17 +5351,17 @@
         "examples": 53,
         "positives": 20,
         "negatives": 33,
-        "treatable": 3,
+        "treatable": 8,
         "validated": 2,
         "validated_correction_rate": 0.1,
-        "treatable_correction_rate": 0.6666666666666666,
-        "unnecessary_change_rate": 0.0,
+        "treatable_correction_rate": 0.25,
+        "unnecessary_change_rate": 0.030303030303030304,
         "functional_regression_rate": null,
         "functional_verified_cases": 0,
         "full_success_rate": null,
         "mean_actions": 3.7169811320754715,
-        "mean_reward": -18.39622641509434,
-        "unsupported": 17,
+        "mean_reward": -19.37735849056604,
+        "unsupported": 12,
         "unseen_state_actions": 0,
         "actions": {
           "VALIDATE": 29,
@@ -5178,17 +5403,17 @@
           "examples": 4,
           "positives": 3,
           "negatives": 1,
-          "treatable": 0,
+          "treatable": 3,
           "validated": 0,
           "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable_correction_rate": 0.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
           "mean_actions": 3.0,
-          "mean_reward": -13.0,
-          "unsupported": 3,
+          "mean_reward": -20.0,
+          "unsupported": 0,
           "unseen_state_actions": 0,
           "actions": {
             "FIX_SQL_INJECTION": 2,
@@ -5202,17 +5427,17 @@
           "examples": 5,
           "positives": 4,
           "negatives": 1,
-          "treatable": 0,
+          "treatable": 2,
           "validated": 0,
           "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
+          "treatable_correction_rate": 0.0,
           "unnecessary_change_rate": 0.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
           "mean_actions": 3.8,
-          "mean_reward": -19.8,
-          "unsupported": 4,
+          "mean_reward": -24.6,
+          "unsupported": 2,
           "unseen_state_actions": 0,
           "actions": {
             "FIX_SQL_INJECTION": 4,
@@ -5322,7 +5547,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -5360,7 +5585,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -5403,7 +5628,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -5418,12 +5643,12 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -5446,12 +5671,12 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -5484,7 +5709,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -5494,7 +5719,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -5504,7 +5729,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -5527,7 +5752,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -5537,7 +5762,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -5547,7 +5772,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -5580,12 +5805,12 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -5628,7 +5853,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -5761,13 +5986,13 @@
           "id": "BenchmarkTest00345",
           "cwe": 94,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
           "validated": false,
           "changed": false,
           "unnecessary": false,
           "steps": 6,
-          "reward": -36.0,
+          "reward": -44.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
@@ -5801,7 +6026,7 @@
             {
               "action": "FIX_SQL_INJECTION",
               "outcome": "incompatible",
-              "reward": -6
+              "reward": -14
             }
           ]
         },
@@ -5823,7 +6048,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -5833,7 +6058,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -5875,13 +6100,13 @@
           "id": "BenchmarkTest00431",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
+          "treatable": true,
+          "unsupported": false,
           "validated": false,
           "changed": false,
           "unnecessary": false,
           "steps": 2,
-          "reward": -7.0,
+          "reward": -15.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
@@ -5895,7 +6120,7 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -9
             }
           ]
         },
@@ -5903,13 +6128,13 @@
           "id": "BenchmarkTest00432",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
+          "treatable": true,
+          "unsupported": false,
           "validated": false,
           "changed": false,
           "unnecessary": false,
           "steps": 4,
-          "reward": -19.0,
+          "reward": -27.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
@@ -5933,7 +6158,7 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -9
             }
           ]
         },
@@ -5965,7 +6190,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -6003,7 +6228,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -6013,22 +6238,22 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -6065,13 +6290,13 @@
           "id": "BenchmarkTest00503",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
+          "treatable": true,
+          "unsupported": false,
           "validated": false,
           "changed": false,
           "unnecessary": false,
           "steps": 1,
-          "reward": -1.0,
+          "reward": -9.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
@@ -6080,7 +6305,7 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -9
             }
           ]
         },
@@ -6168,7 +6393,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -6206,17 +6431,17 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -6226,12 +6451,12 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -6240,32 +6465,32 @@
           "id": "BenchmarkTest00606",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
+          "treatable": true,
+          "unsupported": false,
           "validated": false,
-          "changed": false,
+          "changed": true,
           "unnecessary": false,
           "steps": 3,
-          "reward": -13.0,
-          "pending": false,
+          "reward": -16.0,
+          "pending": true,
           "functional_verified": false,
           "unseen_state_actions": 0,
           "fully_treated": false,
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
-              "reward": -6
+              "outcome": "proposed",
+              "reward": -1
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -9
             }
           ]
         },
@@ -6315,7 +6540,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -6358,7 +6583,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -6480,17 +6705,17 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -6513,12 +6738,12 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -6528,12 +6753,12 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -6660,7 +6885,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -6718,7 +6943,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -6812,7 +7037,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -6840,12 +7065,12 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -6855,7 +7080,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -6898,7 +7123,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -6912,13 +7137,13 @@
           "id": "BenchmarkTest00890",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
+          "treatable": true,
+          "unsupported": false,
           "validated": false,
           "changed": false,
           "unnecessary": false,
           "steps": 6,
-          "reward": -36.0,
+          "reward": -44.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
@@ -6952,7 +7177,7 @@
             {
               "action": "VALIDATE",
               "outcome": "incompatible",
-              "reward": -6
+              "reward": -14
             }
           ]
         },
@@ -7035,12 +7260,12 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -7055,7 +7280,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -7078,7 +7303,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -7129,7 +7354,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -7157,7 +7382,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -7172,7 +7397,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -7186,14 +7411,14 @@
           "id": "BenchmarkTest01173",
           "cwe": 78,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
           "validated": false,
-          "changed": false,
-          "unnecessary": false,
+          "changed": true,
+          "unnecessary": true,
           "steps": 3,
-          "reward": -13.0,
-          "pending": false,
+          "reward": -22.0,
+          "pending": true,
           "functional_verified": false,
           "unseen_state_actions": 0,
           "fully_treated": false,
@@ -7205,13 +7430,13 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
-              "reward": -6
+              "outcome": "proposed",
+              "reward": -7
             },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -9
             }
           ]
         }
@@ -7226,22 +7451,24 @@
         "examples": 53,
         "positives": 20,
         "negatives": 33,
-        "treatable": 3,
-        "validated": 3,
-        "validated_correction_rate": 0.15,
+        "treatable": 8,
+        "validated": 8,
+        "validated_correction_rate": 0.4,
         "treatable_correction_rate": 1.0,
-        "unnecessary_change_rate": 0.0,
+        "unnecessary_change_rate": 0.06060606060606061,
         "functional_regression_rate": null,
         "functional_verified_cases": 0,
         "full_success_rate": null,
-        "mean_actions": 1.1132075471698113,
-        "mean_reward": -0.5471698113207547,
-        "unsupported": 17,
+        "mean_actions": 1.3773584905660377,
+        "mean_reward": 0.2830188679245283,
+        "unsupported": 12,
         "unseen_state_actions": 0,
         "actions": {
           "STOP": 53,
+          "FIX_CODE_INJECTION": 3,
+          "VALIDATE": 10,
+          "FIX_COMMAND_INJECTION": 4,
           "FIX_SQL_INJECTION": 1,
-          "VALIDATE": 3,
           "FIX_SECURE_COOKIE": 2
         }
       },
@@ -7272,19 +7499,21 @@
           "examples": 4,
           "positives": 3,
           "negatives": 1,
-          "treatable": 0,
-          "validated": 0,
-          "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable": 3,
+          "validated": 3,
+          "validated_correction_rate": 1.0,
+          "treatable_correction_rate": 1.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
-          "mean_actions": 1.0,
-          "mean_reward": -1.0,
-          "unsupported": 3,
+          "mean_actions": 3.0,
+          "mean_reward": 5.5,
+          "unsupported": 0,
           "unseen_state_actions": 0,
           "actions": {
+            "FIX_COMMAND_INJECTION": 4,
+            "VALIDATE": 4,
             "STOP": 4
           }
         },
@@ -7292,19 +7521,21 @@
           "examples": 5,
           "positives": 4,
           "negatives": 1,
-          "treatable": 0,
-          "validated": 0,
-          "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable": 2,
+          "validated": 2,
+          "validated_correction_rate": 0.5,
+          "treatable_correction_rate": 1.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
-          "mean_actions": 1.0,
-          "mean_reward": -1.0,
-          "unsupported": 4,
+          "mean_actions": 2.2,
+          "mean_reward": 2.6,
+          "unsupported": 2,
           "unseen_state_actions": 0,
           "actions": {
+            "FIX_CODE_INJECTION": 3,
+            "VALIDATE": 3,
             "STOP": 5
           }
         },
@@ -7632,18 +7863,28 @@
           "id": "BenchmarkTest00345",
           "cwe": 94,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
-          "validated": false,
-          "changed": false,
-          "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "validated": true,
+          "changed": true,
+          "unnecessary": true,
+          "steps": 3,
+          "reward": 1.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -7
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -7701,18 +7942,28 @@
           "id": "BenchmarkTest00431",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -7724,18 +7975,28 @@
           "id": "BenchmarkTest00432",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -7826,18 +8087,28 @@
           "id": "BenchmarkTest00503",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -7941,18 +8212,28 @@
           "id": "BenchmarkTest00606",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -8398,18 +8679,28 @@
           "id": "BenchmarkTest00890",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -8582,18 +8873,28 @@
           "id": "BenchmarkTest01173",
           "cwe": 78,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
-          "validated": false,
-          "changed": false,
-          "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "validated": true,
+          "changed": true,
+          "unnecessary": true,
+          "steps": 3,
+          "reward": 1.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -7
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -8612,22 +8913,24 @@
         "examples": 53,
         "positives": 20,
         "negatives": 33,
-        "treatable": 3,
-        "validated": 3,
-        "validated_correction_rate": 0.15,
+        "treatable": 8,
+        "validated": 8,
+        "validated_correction_rate": 0.4,
         "treatable_correction_rate": 1.0,
-        "unnecessary_change_rate": 0.0,
+        "unnecessary_change_rate": 0.06060606060606061,
         "functional_regression_rate": null,
         "functional_verified_cases": 0,
         "full_success_rate": null,
-        "mean_actions": 1.1132075471698113,
-        "mean_reward": -0.5471698113207547,
-        "unsupported": 17,
+        "mean_actions": 1.3773584905660377,
+        "mean_reward": 0.2830188679245283,
+        "unsupported": 12,
         "unseen_state_actions": 0,
         "actions": {
           "STOP": 53,
+          "FIX_CODE_INJECTION": 3,
+          "VALIDATE": 10,
+          "FIX_COMMAND_INJECTION": 4,
           "FIX_SQL_INJECTION": 1,
-          "VALIDATE": 3,
           "FIX_SECURE_COOKIE": 2
         }
       },
@@ -8658,19 +8961,21 @@
           "examples": 4,
           "positives": 3,
           "negatives": 1,
-          "treatable": 0,
-          "validated": 0,
-          "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable": 3,
+          "validated": 3,
+          "validated_correction_rate": 1.0,
+          "treatable_correction_rate": 1.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
-          "mean_actions": 1.0,
-          "mean_reward": -1.0,
-          "unsupported": 3,
+          "mean_actions": 3.0,
+          "mean_reward": 5.5,
+          "unsupported": 0,
           "unseen_state_actions": 0,
           "actions": {
+            "FIX_COMMAND_INJECTION": 4,
+            "VALIDATE": 4,
             "STOP": 4
           }
         },
@@ -8678,19 +8983,21 @@
           "examples": 5,
           "positives": 4,
           "negatives": 1,
-          "treatable": 0,
-          "validated": 0,
-          "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable": 2,
+          "validated": 2,
+          "validated_correction_rate": 0.5,
+          "treatable_correction_rate": 1.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
-          "mean_actions": 1.0,
-          "mean_reward": -1.0,
-          "unsupported": 4,
+          "mean_actions": 2.2,
+          "mean_reward": 2.6,
+          "unsupported": 2,
           "unseen_state_actions": 0,
           "actions": {
+            "FIX_CODE_INJECTION": 3,
+            "VALIDATE": 3,
             "STOP": 5
           }
         },
@@ -8757,7 +9064,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -8780,7 +9088,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -8803,7 +9112,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -8826,7 +9136,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -8849,7 +9160,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -8872,7 +9184,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -8895,7 +9208,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -8918,7 +9232,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -8941,7 +9256,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -8964,7 +9280,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -8987,7 +9304,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9010,7 +9328,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9018,22 +9337,35 @@
           "id": "BenchmarkTest00345",
           "cwe": 94,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
-          "validated": false,
-          "changed": false,
-          "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "validated": true,
+          "changed": true,
+          "unnecessary": true,
+          "steps": 3,
+          "reward": 1.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -7,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9056,7 +9388,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9079,7 +9412,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9087,22 +9421,35 @@
           "id": "BenchmarkTest00431",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9110,22 +9457,35 @@
           "id": "BenchmarkTest00432",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9148,17 +9508,20 @@
             {
               "action": "FIX_SQL_INJECTION",
               "outcome": "proposed",
-              "reward": -1
+              "reward": -1,
+              "source": "Q-Learning"
             },
             {
               "action": "VALIDATE",
               "outcome": "validated",
-              "reward": 9
+              "reward": 9,
+              "source": "Q-Learning"
             },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9181,7 +9544,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9204,7 +9568,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9212,22 +9577,35 @@
           "id": "BenchmarkTest00503",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9250,7 +9628,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9273,7 +9652,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9296,7 +9676,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9319,7 +9700,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9327,22 +9709,35 @@
           "id": "BenchmarkTest00606",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9365,7 +9760,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9388,7 +9784,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9411,17 +9808,20 @@
             {
               "action": "FIX_SECURE_COOKIE",
               "outcome": "proposed",
-              "reward": -1
+              "reward": -1,
+              "source": "Q-Learning"
             },
             {
               "action": "VALIDATE",
               "outcome": "validated",
-              "reward": 9
+              "reward": 9,
+              "source": "Q-Learning"
             },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9444,7 +9844,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9467,7 +9868,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9490,7 +9892,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9513,7 +9916,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9536,7 +9940,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9559,7 +9964,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9582,7 +9988,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9605,7 +10012,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9628,7 +10036,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9651,17 +10060,20 @@
             {
               "action": "FIX_SECURE_COOKIE",
               "outcome": "proposed",
-              "reward": -1
+              "reward": -1,
+              "source": "Q-Learning"
             },
             {
               "action": "VALIDATE",
               "outcome": "validated",
-              "reward": 9
+              "reward": 9,
+              "source": "Q-Learning"
             },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9684,7 +10096,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9707,7 +10120,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9730,7 +10144,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9753,7 +10168,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9776,7 +10192,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9784,22 +10201,35 @@
           "id": "BenchmarkTest00890",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9822,7 +10252,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9845,7 +10276,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9868,7 +10300,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9891,7 +10324,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9914,7 +10348,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9937,7 +10372,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9960,7 +10396,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -9968,22 +10405,35 @@
           "id": "BenchmarkTest01173",
           "cwe": 78,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
-          "validated": false,
-          "changed": false,
-          "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "validated": true,
+          "changed": true,
+          "unnecessary": true,
+          "steps": 3,
+          "reward": 1.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -7,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         }
@@ -9998,17 +10448,17 @@
         "examples": 53,
         "positives": 20,
         "negatives": 33,
-        "treatable": 3,
+        "treatable": 8,
         "validated": 0,
         "validated_correction_rate": 0.0,
         "treatable_correction_rate": 0.0,
-        "unnecessary_change_rate": 0.0,
+        "unnecessary_change_rate": 0.030303030303030304,
         "functional_regression_rate": null,
         "functional_verified_cases": 0,
         "full_success_rate": null,
         "mean_actions": 4.226415094339623,
-        "mean_reward": -22.50943396226415,
-        "unsupported": 17,
+        "mean_reward": -23.39622641509434,
+        "unsupported": 12,
         "unseen_state_actions": 0,
         "actions": {
           "STOP": 34,
@@ -10050,17 +10500,17 @@
           "examples": 4,
           "positives": 3,
           "negatives": 1,
-          "treatable": 0,
+          "treatable": 3,
           "validated": 0,
           "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
+          "treatable_correction_rate": 0.0,
           "unnecessary_change_rate": 0.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
           "mean_actions": 4.5,
-          "mean_reward": -23.25,
-          "unsupported": 3,
+          "mean_reward": -30.0,
+          "unsupported": 0,
           "unseen_state_actions": 0,
           "actions": {
             "FIX_CODE_INJECTION": 6,
@@ -10076,17 +10526,17 @@
           "examples": 5,
           "positives": 4,
           "negatives": 1,
-          "treatable": 0,
+          "treatable": 2,
           "validated": 0,
           "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable_correction_rate": 0.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
           "mean_actions": 4.4,
-          "mean_reward": -22.4,
-          "unsupported": 4,
+          "mean_reward": -26.4,
+          "unsupported": 2,
           "unseen_state_actions": 0,
           "actions": {
             "VALIDATE": 4,
@@ -10203,7 +10653,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -10231,7 +10681,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -10251,7 +10701,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -10289,7 +10739,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -10299,12 +10749,12 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -10388,17 +10838,17 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -10464,7 +10914,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -10545,7 +10995,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -10555,7 +11005,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -10607,14 +11057,14 @@
           "id": "BenchmarkTest00345",
           "cwe": 94,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
           "validated": false,
-          "changed": false,
-          "unnecessary": false,
+          "changed": true,
+          "unnecessary": true,
           "steps": 6,
-          "reward": -36.0,
-          "pending": false,
+          "reward": -45.0,
+          "pending": true,
           "functional_verified": false,
           "unseen_state_actions": 0,
           "fully_treated": false,
@@ -10631,23 +11081,23 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
-              "reward": -6
+              "outcome": "proposed",
+              "reward": -7
             },
             {
               "action": "FIX_SECURE_COOKIE",
               "outcome": "incompatible",
-              "reward": -6
+              "reward": -14
             }
           ]
         },
@@ -10679,7 +11129,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -10716,13 +11166,13 @@
           "id": "BenchmarkTest00431",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
+          "treatable": true,
+          "unsupported": false,
           "validated": false,
           "changed": false,
           "unnecessary": false,
           "steps": 3,
-          "reward": -13.0,
+          "reward": -21.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
@@ -10730,7 +11180,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -10741,7 +11191,7 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -9
             }
           ]
         },
@@ -10749,36 +11199,36 @@
           "id": "BenchmarkTest00432",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
+          "treatable": true,
+          "unsupported": false,
           "validated": false,
-          "changed": false,
+          "changed": true,
           "unnecessary": false,
           "steps": 6,
-          "reward": -31.0,
-          "pending": false,
+          "reward": -34.0,
+          "pending": true,
           "functional_verified": false,
           "unseen_state_actions": 0,
           "fully_treated": false,
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
-              "reward": -6
+              "outcome": "proposed",
+              "reward": -1
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -10789,7 +11239,7 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -9
             }
           ]
         },
@@ -10821,17 +11271,17 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -10911,14 +11361,14 @@
           "id": "BenchmarkTest00503",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
+          "treatable": true,
+          "unsupported": false,
           "validated": false,
-          "changed": false,
+          "changed": true,
           "unnecessary": false,
           "steps": 6,
-          "reward": -31.0,
-          "pending": false,
+          "reward": -34.0,
+          "pending": true,
           "functional_verified": false,
           "unseen_state_actions": 0,
           "fully_treated": false,
@@ -10930,8 +11380,8 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
-              "reward": -6
+              "outcome": "proposed",
+              "reward": -1
             },
             {
               "action": "FIX_RANDOM_BYTES",
@@ -10945,13 +11395,13 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -9
             }
           ]
         },
@@ -10988,12 +11438,12 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11026,7 +11476,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11097,7 +11547,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11112,7 +11562,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11131,13 +11581,13 @@
           "id": "BenchmarkTest00606",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
+          "treatable": true,
+          "unsupported": false,
           "validated": false,
           "changed": false,
           "unnecessary": false,
           "steps": 3,
-          "reward": -13.0,
+          "reward": -21.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
@@ -11145,7 +11595,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11156,7 +11606,7 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -9
             }
           ]
         },
@@ -11183,7 +11633,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11216,7 +11666,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11231,7 +11681,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11259,27 +11709,27 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11386,7 +11836,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11396,17 +11846,17 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11434,7 +11884,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11449,7 +11899,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11492,22 +11942,22 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -11530,7 +11980,7 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11563,12 +12013,12 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11606,7 +12056,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11644,7 +12094,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11654,7 +12104,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11692,7 +12142,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11748,7 +12198,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11763,7 +12213,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11796,7 +12246,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11811,12 +12261,12 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             }
           ]
@@ -11859,7 +12309,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11873,13 +12323,13 @@
           "id": "BenchmarkTest00890",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
+          "treatable": true,
+          "unsupported": false,
           "validated": false,
           "changed": false,
           "unnecessary": false,
           "steps": 5,
-          "reward": -25.0,
+          "reward": -33.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
@@ -11908,7 +12358,7 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -9
             }
           ]
         },
@@ -11930,7 +12380,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11940,7 +12390,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -11973,7 +12423,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -12016,7 +12466,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -12031,7 +12481,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -12115,7 +12565,7 @@
           "trace": [
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -12148,12 +12598,12 @@
           "trace": [
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -12163,7 +12613,7 @@
             },
             {
               "action": "FIX_COMMAND_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -12182,13 +12632,13 @@
           "id": "BenchmarkTest01173",
           "cwe": 78,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
           "validated": false,
           "changed": false,
           "unnecessary": false,
           "steps": 6,
-          "reward": -36.0,
+          "reward": -44.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
@@ -12206,7 +12656,7 @@
             },
             {
               "action": "FIX_CODE_INJECTION",
-              "outcome": "unsupported",
+              "outcome": "incompatible",
               "reward": -6
             },
             {
@@ -12222,7 +12672,7 @@
             {
               "action": "FIX_SQL_INJECTION",
               "outcome": "incompatible",
-              "reward": -6
+              "reward": -14
             }
           ]
         }
@@ -12237,22 +12687,24 @@
         "examples": 53,
         "positives": 20,
         "negatives": 33,
-        "treatable": 3,
-        "validated": 3,
-        "validated_correction_rate": 0.15,
+        "treatable": 8,
+        "validated": 8,
+        "validated_correction_rate": 0.4,
         "treatable_correction_rate": 1.0,
-        "unnecessary_change_rate": 0.0,
+        "unnecessary_change_rate": 0.06060606060606061,
         "functional_regression_rate": null,
         "functional_verified_cases": 0,
         "full_success_rate": null,
-        "mean_actions": 1.1132075471698113,
-        "mean_reward": -0.5471698113207547,
-        "unsupported": 17,
+        "mean_actions": 1.3773584905660377,
+        "mean_reward": 0.2830188679245283,
+        "unsupported": 12,
         "unseen_state_actions": 0,
         "actions": {
           "STOP": 53,
+          "FIX_CODE_INJECTION": 3,
+          "VALIDATE": 10,
+          "FIX_COMMAND_INJECTION": 4,
           "FIX_SQL_INJECTION": 1,
-          "VALIDATE": 3,
           "FIX_SECURE_COOKIE": 2
         }
       },
@@ -12283,19 +12735,21 @@
           "examples": 4,
           "positives": 3,
           "negatives": 1,
-          "treatable": 0,
-          "validated": 0,
-          "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable": 3,
+          "validated": 3,
+          "validated_correction_rate": 1.0,
+          "treatable_correction_rate": 1.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
-          "mean_actions": 1.0,
-          "mean_reward": -1.0,
-          "unsupported": 3,
+          "mean_actions": 3.0,
+          "mean_reward": 5.5,
+          "unsupported": 0,
           "unseen_state_actions": 0,
           "actions": {
+            "FIX_COMMAND_INJECTION": 4,
+            "VALIDATE": 4,
             "STOP": 4
           }
         },
@@ -12303,19 +12757,21 @@
           "examples": 5,
           "positives": 4,
           "negatives": 1,
-          "treatable": 0,
-          "validated": 0,
-          "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable": 2,
+          "validated": 2,
+          "validated_correction_rate": 0.5,
+          "treatable_correction_rate": 1.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
-          "mean_actions": 1.0,
-          "mean_reward": -1.0,
-          "unsupported": 4,
+          "mean_actions": 2.2,
+          "mean_reward": 2.6,
+          "unsupported": 2,
           "unseen_state_actions": 0,
           "actions": {
+            "FIX_CODE_INJECTION": 3,
+            "VALIDATE": 3,
             "STOP": 5
           }
         },
@@ -12643,18 +13099,28 @@
           "id": "BenchmarkTest00345",
           "cwe": 94,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
-          "validated": false,
-          "changed": false,
-          "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "validated": true,
+          "changed": true,
+          "unnecessary": true,
+          "steps": 3,
+          "reward": 1.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -7
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -12712,18 +13178,28 @@
           "id": "BenchmarkTest00431",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -12735,18 +13211,28 @@
           "id": "BenchmarkTest00432",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -12837,18 +13323,28 @@
           "id": "BenchmarkTest00503",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -12952,18 +13448,28 @@
           "id": "BenchmarkTest00606",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -13409,18 +13915,28 @@
           "id": "BenchmarkTest00890",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -1
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -13593,18 +14109,28 @@
           "id": "BenchmarkTest01173",
           "cwe": 78,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
-          "validated": false,
-          "changed": false,
-          "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "validated": true,
+          "changed": true,
+          "unnecessary": true,
+          "steps": 3,
+          "reward": 1.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -7
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
@@ -13623,22 +14149,24 @@
         "examples": 53,
         "positives": 20,
         "negatives": 33,
-        "treatable": 3,
-        "validated": 3,
-        "validated_correction_rate": 0.15,
+        "treatable": 8,
+        "validated": 8,
+        "validated_correction_rate": 0.4,
         "treatable_correction_rate": 1.0,
-        "unnecessary_change_rate": 0.0,
+        "unnecessary_change_rate": 0.06060606060606061,
         "functional_regression_rate": null,
         "functional_verified_cases": 0,
         "full_success_rate": null,
-        "mean_actions": 1.1132075471698113,
-        "mean_reward": -0.5471698113207547,
-        "unsupported": 17,
+        "mean_actions": 1.3773584905660377,
+        "mean_reward": 0.2830188679245283,
+        "unsupported": 12,
         "unseen_state_actions": 0,
         "actions": {
           "STOP": 53,
+          "FIX_CODE_INJECTION": 3,
+          "VALIDATE": 10,
+          "FIX_COMMAND_INJECTION": 4,
           "FIX_SQL_INJECTION": 1,
-          "VALIDATE": 3,
           "FIX_SECURE_COOKIE": 2
         }
       },
@@ -13669,19 +14197,21 @@
           "examples": 4,
           "positives": 3,
           "negatives": 1,
-          "treatable": 0,
-          "validated": 0,
-          "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable": 3,
+          "validated": 3,
+          "validated_correction_rate": 1.0,
+          "treatable_correction_rate": 1.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
-          "mean_actions": 1.0,
-          "mean_reward": -1.0,
-          "unsupported": 3,
+          "mean_actions": 3.0,
+          "mean_reward": 5.5,
+          "unsupported": 0,
           "unseen_state_actions": 0,
           "actions": {
+            "FIX_COMMAND_INJECTION": 4,
+            "VALIDATE": 4,
             "STOP": 4
           }
         },
@@ -13689,19 +14219,21 @@
           "examples": 5,
           "positives": 4,
           "negatives": 1,
-          "treatable": 0,
-          "validated": 0,
-          "validated_correction_rate": 0.0,
-          "treatable_correction_rate": null,
-          "unnecessary_change_rate": 0.0,
+          "treatable": 2,
+          "validated": 2,
+          "validated_correction_rate": 0.5,
+          "treatable_correction_rate": 1.0,
+          "unnecessary_change_rate": 1.0,
           "functional_regression_rate": null,
           "functional_verified_cases": 0,
           "full_success_rate": null,
-          "mean_actions": 1.0,
-          "mean_reward": -1.0,
-          "unsupported": 4,
+          "mean_actions": 2.2,
+          "mean_reward": 2.6,
+          "unsupported": 2,
           "unseen_state_actions": 0,
           "actions": {
+            "FIX_CODE_INJECTION": 3,
+            "VALIDATE": 3,
             "STOP": 5
           }
         },
@@ -13768,7 +14300,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -13791,7 +14324,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -13814,7 +14348,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -13837,7 +14372,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -13860,7 +14396,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -13883,7 +14420,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -13906,7 +14444,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -13929,7 +14468,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -13952,7 +14492,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -13975,7 +14516,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -13998,7 +14540,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14021,7 +14564,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14029,22 +14573,35 @@
           "id": "BenchmarkTest00345",
           "cwe": 94,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
-          "validated": false,
-          "changed": false,
-          "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "validated": true,
+          "changed": true,
+          "unnecessary": true,
+          "steps": 3,
+          "reward": 1.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -7,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14067,7 +14624,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14090,7 +14648,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14098,22 +14657,35 @@
           "id": "BenchmarkTest00431",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14121,22 +14693,35 @@
           "id": "BenchmarkTest00432",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14159,17 +14744,20 @@
             {
               "action": "FIX_SQL_INJECTION",
               "outcome": "proposed",
-              "reward": -1
+              "reward": -1,
+              "source": "Q-Learning"
             },
             {
               "action": "VALIDATE",
               "outcome": "validated",
-              "reward": 9
+              "reward": 9,
+              "source": "Q-Learning"
             },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14192,7 +14780,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14215,7 +14804,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14223,22 +14813,35 @@
           "id": "BenchmarkTest00503",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14261,7 +14864,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14284,7 +14888,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14307,7 +14912,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14330,7 +14936,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14338,22 +14945,35 @@
           "id": "BenchmarkTest00606",
           "cwe": 78,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14376,7 +14996,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14399,7 +15020,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14422,17 +15044,20 @@
             {
               "action": "FIX_SECURE_COOKIE",
               "outcome": "proposed",
-              "reward": -1
+              "reward": -1,
+              "source": "Q-Learning"
             },
             {
               "action": "VALIDATE",
               "outcome": "validated",
-              "reward": 9
+              "reward": 9,
+              "source": "Q-Learning"
             },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14455,7 +15080,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14478,7 +15104,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14501,7 +15128,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14524,7 +15152,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14547,7 +15176,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14570,7 +15200,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14593,7 +15224,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14616,7 +15248,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14639,7 +15272,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14662,17 +15296,20 @@
             {
               "action": "FIX_SECURE_COOKIE",
               "outcome": "proposed",
-              "reward": -1
+              "reward": -1,
+              "source": "Q-Learning"
             },
             {
               "action": "VALIDATE",
               "outcome": "validated",
-              "reward": 9
+              "reward": 9,
+              "source": "Q-Learning"
             },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14695,7 +15332,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14718,7 +15356,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14741,7 +15380,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14764,7 +15404,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14787,7 +15428,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14795,22 +15437,35 @@
           "id": "BenchmarkTest00890",
           "cwe": 94,
           "vulnerable": true,
-          "treatable": false,
-          "unsupported": true,
-          "validated": false,
-          "changed": false,
+          "treatable": true,
+          "unsupported": false,
+          "validated": true,
+          "changed": true,
           "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "steps": 3,
+          "reward": 7.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_CODE_INJECTION",
+              "outcome": "proposed",
+              "reward": -1,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14833,7 +15488,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14856,7 +15512,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14879,7 +15536,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14902,7 +15560,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14925,7 +15584,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14948,7 +15608,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14971,7 +15632,8 @@
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         },
@@ -14979,22 +15641,35 @@
           "id": "BenchmarkTest01173",
           "cwe": 78,
           "vulnerable": false,
-          "treatable": false,
+          "treatable": true,
           "unsupported": false,
-          "validated": false,
-          "changed": false,
-          "unnecessary": false,
-          "steps": 1,
-          "reward": -1.0,
+          "validated": true,
+          "changed": true,
+          "unnecessary": true,
+          "steps": 3,
+          "reward": 1.0,
           "pending": false,
           "functional_verified": false,
           "unseen_state_actions": 0,
-          "fully_treated": false,
+          "fully_treated": true,
           "trace": [
+            {
+              "action": "FIX_COMMAND_INJECTION",
+              "outcome": "proposed",
+              "reward": -7,
+              "source": "Q-Learning"
+            },
+            {
+              "action": "VALIDATE",
+              "outcome": "validated",
+              "reward": 9,
+              "source": "Q-Learning"
+            },
             {
               "action": "STOP",
               "outcome": "stopped",
-              "reward": -1
+              "reward": -1,
+              "source": "regra de parada"
             }
           ]
         }

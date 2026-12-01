@@ -11,12 +11,12 @@ treino, validação e teste da mesma rodada. A validação interna não inclui o
 | CWE | Casos | Positivos | Negativos | Transformáveis | Grupos transformáveis |
 |---|---:|---:|---:|---:|---:|
 | 89 | 16 | 5 | 11 | 5 | 4 |
-| 78 | 20 | 13 | 7 | 0 | 0 |
-| 94 | 53 | 20 | 33 | 0 | 0 |
+| 78 | 20 | 13 | 7 | 20 | 8 |
+| 94 | 53 | 20 | 33 | 24 | 11 |
 | 614 | 39 | 24 | 15 | 22 | 13 |
 | 330 | 326 | 99 | 227 | 18 | 9 |
 
-Total de candidatos: 45, contra 5 na v1.
+Total de candidatos: 89, contra 5 na v1.
 Certificados locais: parametrização SQL, atributo Secure de cookie e fonte de
 aleatoriedade do SO para bytes. Cookies exigem HTTPS; nenhum certificado cobre
 equivalência funcional do programa inteiro ou o protocolo completo de autenticação.
@@ -37,41 +37,42 @@ fazendo média simples de percentuais com denominadores diferentes.
 
 | Política | Recompensa média ± DP entre sementes | Ações médias | Correções / positivos | Correções / tratáveis | Alterações indevidas |
 |---|---:|---:|---:|---:|---:|
-| q_learning | -2.905 ± 0.000 | 1.584 | 28.0% | 100.0% | 0.0% |
-| random | -21.772 ± 0.240 | 4.079 | 1.9% | 6.7% | 0.0% |
-| rule_based | -0.207 ± 0.000 | 1.198 | 28.0% | 100.0% | 0.0% |
+| q_learning | 0.278 ± 0.000 | 1.392 | 41.6% | 100.0% | 7.5% |
+| random | -22.256 ± 0.265 | 4.079 | 3.5% | 8.5% | 2.8% |
+| rule_based | 0.278 ± 0.000 | 1.392 | 41.6% | 100.0% | 7.5% |
 
 ## Resultado de cada semente
 
 | Política | Semente | Correções validadas | Tratáveis | Positivos | Negativos | Ações em estados nunca visitados (Q) |
 |---|---:|---:|---:|---:|---:|---:|
-| random | 42 | 3 | 45 | 161 | 293 | N/A |
-| rule_based | 42 | 45 | 45 | 161 | 293 | N/A |
-| q_learning | 42 | 45 | 45 | 161 | 293 | 210 |
-| random | 43 | 2 | 45 | 161 | 293 | N/A |
-| rule_based | 43 | 45 | 45 | 161 | 293 | N/A |
-| q_learning | 43 | 45 | 45 | 161 | 293 | 210 |
-| random | 44 | 4 | 45 | 161 | 293 | N/A |
-| rule_based | 44 | 45 | 45 | 161 | 293 | N/A |
-| q_learning | 44 | 45 | 45 | 161 | 293 | 210 |
+| random | 42 | 8 | 67 | 161 | 293 | N/A |
+| rule_based | 42 | 67 | 67 | 161 | 293 | N/A |
+| q_learning | 42 | 67 | 67 | 161 | 293 | 0 |
+| random | 43 | 4 | 67 | 161 | 293 | N/A |
+| rule_based | 43 | 67 | 67 | 161 | 293 | N/A |
+| q_learning | 43 | 67 | 67 | 161 | 293 | 0 |
+| random | 44 | 5 | 67 | 161 | 293 | N/A |
+| rule_based | 44 | 67 | 67 | 161 | 293 | N/A |
+| q_learning | 44 | 67 | 67 | 161 | 293 | 0 |
 
 ## Interpretação e limites
 
-O Q-Learning aprendeu a selecionar as três transformações suportadas e empatou com regras na
-cobertura de correção, mas continuou inferior em recompensa e quantidade de ações.
-Não foi introduzido fallback por regras nem ajustado o treinamento para vencer a baseline.
-Os 35 arquivos incompatíveis com Python 3.11 ficam em um único grupo: quando esse
-grupo é teste, seus estados não existem no treino e a política tabular desempata
-valores zero escolhendo uma ação incompatível até o limite. O contador de estados
-não visitados registra esse comportamento. Casos incompatíveis não são removidos.
+Estado v3: ações aplicáveis, último resultado, passos restantes e edição pendente
+(2.240 estados, contra ~287 mil na v2). Com as ações limitadas às disponíveis, nenhum
+fold tem ação em estado nunca visitado, e o Q-Learning empata com a política por regras
+em correções, ações e recompensa: no OWASP cada arquivo pede no máximo uma correção.
+Cinco transformações restritas (SQL, shlex.quote em comando via shell, eval →
+ast.literal_eval, cookie Secure e SystemRandom) cobrem 67 dos 161 positivos. As
+alterações indevidas (7,5%) são arquivos negativos com a mesma forma sintática dos
+positivos (CWE-78/94): a política não vê fluxo de dados e endurece esses trechos também.
+Ordem e generalização são avaliadas em `training/repair_priority.py` e
+`training/multi_repair.py`.
 
 O corpus foi inspecionado e já houve avaliação v1: esta é uma avaliação exploratória,
 não confirmação independente. Reparticionar dados conhecidos não os torna novos.
 Grupos são heurísticos e templates de sinks continuam compartilhados entre partições.
-As tarefas ainda são pequenas; cada caso oficial possui uma categoria rotulada, sem
-evidência de sequenciamento complexo entre várias correções no mesmo arquivo.
 Desvio entre sementes não é intervalo de confiança: os folds compartilham treinos.
-161 positivos oficiais incluem 116 sem transformação suportada; negativos: 293.
+161 positivos oficiais incluem 94 sem transformação suportada (exec, fluxos não restritos); negativos: 293.
 Regressão funcional e sucesso completo são desconhecidos (null), não zero.
 
 ## Detecção AST no corpus selecionado (separada da política)
