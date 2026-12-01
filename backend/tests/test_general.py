@@ -169,3 +169,45 @@ def test_sql_query_reused_by_other_code_is_refused():
     return conn.execute(query)
 '''
     assert general_transform(code, 0)['status'] == 'incompatible'
+
+
+def test_display_helper_and_allowlisted_order_by():
+    from backend.app.analysis.static import analyze
+    from backend.app.transformations.general import general_transform, validate_general
+    code = '''import sqlite3
+COLUNAS = {"id", "nome"}
+
+def log(sql, params=None):
+    print(f"[SQL] {sql}" + (f" params={params}" if params else ""))
+
+def produto(db, id_):
+    sql = f"SELECT nome FROM produtos WHERE id = {id_}"
+    log(sql)
+    return db.execute(sql).fetchall()
+
+def ordenar_vuln(db, ordem):
+    sql = f"SELECT nome FROM produtos ORDER BY {ordem}"
+    log(sql)
+    return db.execute(sql).fetchall()
+
+def ordenar_seguro(db, ordem):
+    if ordem not in COLUNAS:
+        ordem = "id"
+    sql = f"SELECT nome FROM produtos ORDER BY {ordem}"
+    return db.execute(sql).fetchall()
+'''
+    assert sorted(a['line'] for a in analyze(code)['alerts']) == [10, 15]
+    result = general_transform(code, 0)
+    assert "db.execute(sql, (id_,))" in result['code']
+    assert [n['line'] for n in result['notes']] == [15]
+    assert validate_general(code, result['code'], 0)['security_verified']
+
+
+def test_default_value_does_not_make_input_safe():
+    from backend.app.analysis.static import analyze
+    code = '''def f(db, ordem):
+    if not ordem:
+        ordem = "id"
+    return db.execute(f"SELECT * FROM t ORDER BY {ordem}")
+'''
+    assert [a['cwe'] for a in analyze(code)['alerts']] == [89]

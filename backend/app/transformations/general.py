@@ -266,22 +266,51 @@ def _blocks(tree):
 LOGGERS = {'logging', 'logger', 'log', 'LOGGER', 'LOG'}
 
 
-def _display_only(stmts):
-    """Name nodes read only to be shown: arguments of print() or logger/logging calls."""
+def _is_display_call(call, helpers=frozenset()):
+    func = call.func
+    return (isinstance(func, ast.Name) and (func.id == 'print' or func.id in helpers)) or (
+        isinstance(func, ast.Attribute) and isinstance(func.value, ast.Name) and func.value.id in LOGGERS)
+
+
+def _display_helpers(tree):
+    """Module functions that only pass their arguments to print/logging (e.g. ``def log(sql): print(sql)``).
+
+    Their parameters are never assigned, returned or stored, so calling them
+    cannot change the program's data.
+    """
+    helpers = set()
+    for _ in range(2):  # a helper may call another helper
+        for fn in tree.body:
+            if not isinstance(fn, (ast.FunctionDef, ast.AsyncFunctionDef)) or fn.decorator_list:
+                continue
+            body = fn.body[1:] if fn.body and isinstance(fn.body[0], ast.Expr) \
+                and isinstance(fn.body[0].value, ast.Constant) else fn.body
+            params = {a.arg for a in fn.args.args + fn.args.kwonlyargs}
+            stores = any(isinstance(n, ast.Name) and n.id in params and not isinstance(n.ctx, ast.Load)
+                         for n in ast.walk(fn))
+            if body and not stores and all(
+                    isinstance(st, ast.Pass) or (isinstance(st, ast.Return) and st.value is None)
+                    or (isinstance(st, ast.Expr) and isinstance(st.value, ast.Call)
+                        and _is_display_call(st.value, frozenset(helpers)))
+                    for st in body):
+                helpers.add(fn.name)
+    return frozenset(helpers)
+
+
+def _display_only(stmts, helpers=frozenset()):
+    """Name nodes read only to be shown: arguments of print(), logger/logging or display helpers."""
     shown = set()
     for s in stmts:
         for call in ast.walk(s):
             if not isinstance(call, ast.Call):
                 continue
-            func = call.func
-            display = (isinstance(func, ast.Name) and func.id == 'print') or (
-                isinstance(func, ast.Attribute) and isinstance(func.value, ast.Name) and func.value.id in LOGGERS)
+            display = _is_display_call(call, helpers)
             if display:
                 shown |= {id(n) for a in list(call.args) + [k.value for k in call.keywords] for n in ast.walk(a)}
     return shown
 
 
-def _resolve(name, block, i):
+def _resolve(name, block, i, helpers=frozenset()):
     """Latest `name = ...` before block[i], if `name` is read exactly once afterwards (in block[i]).
 
     Reads that only display the query (print/logging) do not count: after the
@@ -292,7 +321,7 @@ def _resolve(name, block, i):
         if isinstance(prev, ast.Assign) and len(prev.targets) == 1 \
                 and isinstance(prev.targets[0], ast.Name) and prev.targets[0].id == name:
             later = block[j + 1:]
-            shown = _display_only(later)
+            shown = _display_only(later, helpers)
             reads = sum(isinstance(n, ast.Name) and n.id == name and isinstance(n.ctx, ast.Load)
                         and id(n) not in shown for s in later for n in ast.walk(s))
             writes = any(isinstance(n, ast.Name) and n.id == name and isinstance(n.ctx, ast.Store)
@@ -307,6 +336,7 @@ def _tuple(items):
 
 def _sql_edits(tree, notes):
     style = '%s' if _imports(tree) & PERCENT_DRIVERS else '?'
+    helpers = _display_helpers(tree)
     found = []
     for call, block, i in _blocks(tree):
         if not (isinstance(call.func, ast.Attribute) and call.func.attr in ('execute', 'executemany')
@@ -314,7 +344,7 @@ def _sql_edits(tree, notes):
             continue
         arg, assign = call.args[0], None
         if isinstance(arg, ast.Name):  # query built in a variable earlier in the same block
-            assign, j = _resolve(arg.id, block, i)
+            assign, j = _resolve(arg.id, block, i, helpers)
             if assign is None:
                 if j is not None and _has_slots(_template(block[j].value)):
                     notes.append(dict(cwe=89, line=call.lineno,
@@ -538,6 +568,9 @@ def general_transform(code, action):
         return dict(status='incompatible', code=code, changes=0, notes=[], reason='Sintaxe incompatível.')
     notes = []
     edits, need = EDITORS[action](tree, notes)
+    # Only report sinks the static analyzer flags (e.g. an allowlisted ORDER BY is not a finding).
+    alerted = {a['line'] for a in analyze(code)['alerts'] if a['cwe'] == ACTION_CWE[action]}
+    notes = [n for n in notes if n['line'] in alerted]
     if not edits:
         return dict(status='incompatible', code=code, changes=0, notes=notes, reason='Nenhum padrão corrigível.')
     data = code.encode()
